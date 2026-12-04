@@ -60,6 +60,8 @@ export default function Hero() {
             <img
               src="/img/home/dm-hero.png"
               alt="Massive Designs web design and digital marketing team in Texas"
+              width="31"
+              height="31"
               className="h-9 w-9 shrink-0"
             />
             <h2 className="text-lg text-white sm:text-xl">
@@ -94,6 +96,8 @@ export default function Hero() {
             <img
               src="/img/home/banner-main.webp"
               alt="Massive Designs strategy, design, development and growth showcase"
+              width="1100"
+              height="1388"
               className="aspect-[4/5] w-full object-cover"
               fetchPriority="high"
             />

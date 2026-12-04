@@ -38,6 +38,8 @@ export default function WhyUs() {
           <img
             src="/img/about/why-us.webp"
             alt="Web design and development in progress at Massive Designs"
+            width="640"
+            height="561"
             className="h-full max-h-[520px] w-full rounded-[2rem] object-cover"
           />
         </Reveal>

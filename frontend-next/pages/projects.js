@@ -23,7 +23,7 @@ const DEFAULT_LAYOUT = { span: 'col-span-1', aspect: 'aspect-square' };
 function WebsiteTile({ project, threeUp }) {
   const wrapRef = useRef(null);
   const imgRef = useRef(null);
-  const title = project.title?.rendered || '';
+  const title = project.title?.rendered || 'Massive Designs website project';
   const href = project.acf?.project_link || '/contact/';
   const isExternal = href.startsWith('http');
 
@@ -68,7 +68,7 @@ function WebsiteTile({ project, threeUp }) {
 function ProjectTile({ project, onOpen }) {
   const category = project.project_categories?.[0];
   const layout = CATEGORY_LAYOUT[category] ?? DEFAULT_LAYOUT;
-  const title = project.title?.rendered || '';
+  const title = project.title?.rendered || `Massive Designs ${category?.replace(/-/g, ' ') || 'project'}`;
 
   const media = layout.video ? (
     <video
@@ -102,7 +102,7 @@ function ProjectTile({ project, onOpen }) {
 
 function ProjectLightbox({ project, onClose }) {
   const isVideo = project.project_categories?.[0] === 'animation';
-  const title = project.title?.rendered || '';
+  const title = project.title?.rendered || 'Massive Designs project';
 
   return (
     <Lightbox onClose={onClose}>

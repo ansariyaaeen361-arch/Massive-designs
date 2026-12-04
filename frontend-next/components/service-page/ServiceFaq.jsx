@@ -69,6 +69,8 @@ export default function ServiceFaq() {
           <img
             src="/img/services/faq.webp"
             alt="Massive Designs creative process"
+            width="900"
+            height="689"
             className="h-full max-h-[480px] w-full rounded-[2rem] object-cover"
           />
         </Reveal>

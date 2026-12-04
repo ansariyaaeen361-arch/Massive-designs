@@ -42,7 +42,13 @@ export default function Testimonials() {
               rel="noopener noreferrer"
               className="mt-8 flex max-w-sm items-center gap-4 rounded-2xl border border-white/10 bg-white/5 p-4 transition-colors hover:border-primary/40"
             >
-              <img src="/img/home/trust-pilot.webp" alt="Trustpilot" className="h-10 w-auto shrink-0" />
+              <img
+                src="/img/home/trust-pilot.webp"
+                alt="Trustpilot"
+                width="400"
+                height="378"
+                className="h-10 w-auto shrink-0"
+              />
               <span className="text-xs leading-relaxed text-white/50">
                 See our verified reviews on <span className="text-white">Trustpilot</span>
               </span>

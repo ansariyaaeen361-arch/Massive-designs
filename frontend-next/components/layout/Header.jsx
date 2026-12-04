@@ -38,7 +38,7 @@ export default function Header() {
       >
         <div className="mx-auto flex max-w-[1400px] items-center justify-between px-6 lg:px-10">
           <Link href="/" className="shrink-0" aria-label="Massive Designs home">
-            <img src="/img/logo/logo.png" alt="Massive Designs" className="h-12 w-auto lg:h-14" />
+            <img src="/img/logo/logo.png" alt="Massive Designs" width="192" height="192" className="h-12 w-auto lg:h-14" />
           </Link>
 
           <nav className="hidden lg:block">

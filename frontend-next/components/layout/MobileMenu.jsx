@@ -63,7 +63,7 @@ export default function MobileMenu({ open, onClose }) {
       >
         <div className="flex items-center justify-between">
           <Link href="/" onClick={onClose}>
-            <img src="/img/logo/logo.png" alt="Massive Designs" className="h-12 w-auto" />
+            <img src="/img/logo/logo.png" alt="Massive Designs" width="192" height="192" className="h-12 w-auto" />
           </Link>
           <button
             type="button"

@@ -56,6 +56,8 @@ export default function AboutIntro() {
             <img
               src="/img/about/computer-science.webp"
               alt="Massive Designs team working across development and design tools"
+              width="1100"
+              height="733"
               className="aspect-[3/4] w-full rounded-[2rem] object-cover"
             />
           </Reveal>

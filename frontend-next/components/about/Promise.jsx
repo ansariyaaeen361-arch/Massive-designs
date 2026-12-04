@@ -31,6 +31,8 @@ export default function Promise() {
           <img
             src="/img/about/about-second-image.webp"
             alt="Massive Designs branding and stationery mockup"
+            width="900"
+            height="675"
             className="h-full max-h-[560px] w-full rounded-[2rem] object-cover"
           />
         </Reveal>

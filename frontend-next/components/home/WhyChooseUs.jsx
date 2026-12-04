@@ -51,16 +51,22 @@ export default function WhyChooseUs() {
           <img
             src="/img/home/why-choose-one.webp"
             alt="Massive Designs brand identity and logo design on screen"
+            width="900"
+            height="464"
             className="col-span-2 h-[320px] w-full rounded-[2rem] object-cover"
           />
           <img
             src="/img/home/why-choose-two.webp"
             alt="Massive Designs developer working late on a project"
+            width="500"
+            height="303"
             className="h-40 w-full rounded-2xl object-cover sm:h-48"
           />
           <img
             src="/img/home/why-choose-three.webp"
             alt="Massive Designs website design mockups glowing on screen"
+            width="500"
+            height="303"
             className="h-40 w-full rounded-2xl object-cover sm:h-48"
           />
         </Reveal>
