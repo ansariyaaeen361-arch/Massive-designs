@@ -5,7 +5,7 @@ export const brand = {
   phoneTel: 'tel:+17869364483',
   email: 'info@massive-designs.com',
   emailLink: 'mailto:info@massive-designs.com',
-  location: '8350 Davis Boulevard North Richland Hills, TX 76182 United States',
+  location: '8350 Davis Boulevard North Richland Hills, Texas 76182, United States',
   openDays: 'Monday to Friday',
 };
 
