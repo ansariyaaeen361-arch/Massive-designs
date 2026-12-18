@@ -104,13 +104,6 @@
   }
 }
 
-/* The MentalForge chat widget auto-shows its own greeting bubble, which can
-   pop up on top of the welcome popup's full-screen overlay. Hide it for as
-   long as the popup is open so the two never overlap. */
-body.welcome-popup-open #mf-widget-host {
-  display: none !important;
-}
-
 /* ─── Light theme ────────────────────────────────────────────────────────────
    The site is written with Tailwind's `white` / `black` (text-white/70,
    bg-black, border-white/10 …). Those utilities all resolve through

@@ -63,12 +63,6 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 })(window, document, "clarity", "script", "${CLARITY_ID}");`}
         </Script>
       )}
-      <Script
-        id="mentalforge-widget"
-        src="https://api.mentalforge.ai/widget.js"
-        data-business="6a5ed1210c0425af0e149afc"
-        strategy="lazyOnload"
-      />
     </>
   );
 }
