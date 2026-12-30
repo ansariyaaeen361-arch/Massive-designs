@@ -94,11 +94,11 @@ export default function ServiceAreas() {
 
         <Reveal delay={0.15} as="div" className="mt-12 grid grid-cols-1 gap-10 border-t border-white/10 pt-10 sm:grid-cols-3">
           <div>
-            <h4 className="font-heading text-base text-white">Location</h4>
+            <h3 className="font-heading text-base text-white">Location</h3>
             <p className="mt-3 text-sm leading-relaxed text-white/50">{brand.location}</p>
           </div>
           <div>
-            <h4 className="font-heading text-base text-white">Contact</h4>
+            <h3 className="font-heading text-base text-white">Contact</h3>
             <p className="mt-3 text-sm leading-relaxed text-white/50">
               <a href={brand.emailLink} className="block transition-colors hover:text-primary">
                 {brand.email}
@@ -110,7 +110,7 @@ export default function ServiceAreas() {
             </p>
           </div>
           <div>
-            <h4 className="font-heading text-base text-white">Social</h4>
+            <h3 className="font-heading text-base text-white">Social</h3>
             <ul className="mt-3 flex items-center gap-4">
               {socialLinks.map(({ name, url }) => {
                 const Icon = socialIcons[name];

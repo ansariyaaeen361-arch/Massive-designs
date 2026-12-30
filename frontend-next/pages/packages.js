@@ -35,7 +35,7 @@ export default function Packages() {
   return (
     <>
       <Seo
-        title="Packages - Massive Designs"
+        title="Web Design Packages & Pricing | Massive Designs"
         description="Massive Designs offers scalable packages in North Richland Hills, TX for web, e-commerce, branding and logo services designed for growth and impact."
         path="/packages"
         schemaGraph={[
@@ -49,6 +49,7 @@ export default function Packages() {
             isPartOf: { '@id': `${SITE_URL}/#website` },
             about: { '@id': `${SITE_URL}/#organization` },
             mainEntity: { '@id': `${SITE_URL}/packages/#packages` },
+            breadcrumb: { '@id': `${SITE_URL}/packages/#breadcrumb` },
             inLanguage: 'en-US',
           },
           {
@@ -62,6 +63,14 @@ export default function Packages() {
               position: index + 1,
               name,
             })),
+          },
+          {
+            '@type': 'BreadcrumbList',
+            '@id': `${SITE_URL}/packages/#breadcrumb`,
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+              { '@type': 'ListItem', position: 2, name: 'Packages', item: `${SITE_URL}/packages/` },
+            ],
           },
         ]}
       />

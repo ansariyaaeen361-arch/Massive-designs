@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { HiX } from 'react-icons/hi';
 import { gsap } from '../../lib/gsap';
-import { brand } from '../../lib/brand';
 import { trackEvent } from '../../lib/analytics';
 
-const SESSION_KEY = 'md_welcome_popup_shown';
-const SHOW_DELAY_MS = 2500;
+const STORAGE_KEY = 'welcomeSeen';
+const MIN_DESKTOP_WIDTH = 768;
+const SCROLL_DEPTH_THRESHOLD = 0.5;
 
 export default function WelcomePopup() {
   const [open, setOpen] = useState(false);
@@ -14,14 +14,20 @@ export default function WelcomePopup() {
 
   useEffect(() => {
     if (window.location.pathname.startsWith('/dashboard')) return;
-    if (window.sessionStorage.getItem(SESSION_KEY)) return;
+    if (window.localStorage.getItem(STORAGE_KEY) || window.innerWidth < MIN_DESKTOP_WIDTH) return;
 
-    const timer = setTimeout(() => {
-      window.sessionStorage.setItem(SESSION_KEY, '1');
-      setOpen(true);
-    }, SHOW_DELAY_MS);
+    const handleScroll = () => {
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      const depth = scrollable > 0 ? window.scrollY / scrollable : 0;
+      if (depth >= SCROLL_DEPTH_THRESHOLD) {
+        window.localStorage.setItem(STORAGE_KEY, '1');
+        setOpen(true);
+        window.removeEventListener('scroll', handleScroll);
+      }
+    };
 
-    return () => clearTimeout(timer);
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
   useEffect(() => {
@@ -83,7 +89,7 @@ export default function WelcomePopup() {
           </p>
 
           <a
-            href={brand.phoneTel}
+            href="/contact/"
             onClick={handleCtaClick}
             className="mt-8 inline-flex w-full items-center justify-center gap-3 rounded-full bg-primary px-8 py-4 text-sm font-medium uppercase tracking-wide text-black transition-transform duration-300 hover:-translate-y-1"
           >

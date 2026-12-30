@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import Seo from '../../components/layout/Seo';
-import { getAreaPageNodes } from '../../lib/schema';
+import { getAreaPageNodes, SITE_URL } from '../../lib/schema';
 import ServiceHero from '../../components/service-page/ServiceHero';
 import FeatureGrid from '../../components/service-page/FeatureGrid';
 import ProcessSteps from '../../components/service-page/ProcessSteps';
@@ -24,13 +24,17 @@ export default function SanAntonio() {
     <>
       <Seo
         title="Web Design Company San Antonio TX"
-        description="Massive Designs builds custom, mobile-first websites for San Antonio businesses across military, medical, tourism, and local service audiences, with local SEO built in from the start."
+        description="Massive Designs builds custom, mobile-first websites with local SEO built in for San Antonio's military, medical, tourism, and service businesses."
         path="/areas-we-serve/san-antonio"
         schemaGraph={getAreaPageNodes({
           slug: 'areas-we-serve/san-antonio',
           city: 'San Antonio',
           pageName: 'Web Design & Development in San Antonio, TX | Massive Designs',
-          pageDescription: 'Massive Designs builds custom, mobile-first websites for San Antonio businesses across military, medical, tourism, and local service audiences, with local SEO built in from the start.',
+          pageDescription: 'Massive Designs builds custom, mobile-first websites with local SEO built in for San Antonio\'s military, medical, tourism, and service businesses.',
+          breadcrumb: [
+            { name: 'Areas We Serve', item: `${SITE_URL}/areas-we-serve/` },
+            { name: 'San Antonio', item: `${SITE_URL}/areas-we-serve/san-antonio/` },
+          ],
         })}
       />
       <ServiceHero

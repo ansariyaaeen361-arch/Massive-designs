@@ -6,7 +6,7 @@ import ProcessSteps from '../components/service-page/ProcessSteps';
 import ServiceCta from '../components/service-page/ServiceCta';
 import Reveal from '../components/motion/Reveal';
 import { brand } from '../lib/brand';
-import { getServicePageNodes } from '../lib/schema';
+import { getServicePageNodes, SITE_URL } from '../lib/schema';
 
 const gallery = [
   { src: '/img/services/content-marketing/content-writting-services-one.webp', alt: 'Content Marketing Strategy Graphic' },
@@ -38,6 +38,7 @@ export default function ContentMarketing() {
           pageName: 'Content Marketing in Texas | Massive Designs',
           pageDescription:
             'Massive Designs provides content marketing services for Texas businesses, creating strategic, SEO-focused content that attracts audiences, builds brand authority, and supports business growth.',
+          breadcrumb: [{ name: 'Content Marketing', item: `${SITE_URL}/content-marketing/` }],
         })}
       />
       <ServiceHero

@@ -24,7 +24,7 @@ export default function Services() {
   return (
     <>
       <Seo
-        title="Services - Massive Designs"
+        title="Web Design, SEO & Branding Services | Massive Designs"
         description="Custom website design, local SEO, content creation, branding and app development from a North Richland Hills, TX team serving businesses statewide."
         path="/services"
         schemaGraph={[
@@ -37,6 +37,7 @@ export default function Services() {
             isPartOf: { '@id': `${SITE_URL}/#website` },
             about: { '@id': `${SITE_URL}/#organization` },
             mainEntity: { '@id': `${SITE_URL}/services/#services` },
+            breadcrumb: { '@id': `${SITE_URL}/services/#breadcrumb` },
             inLanguage: 'en-US',
           },
           {
@@ -51,6 +52,14 @@ export default function Services() {
               name: service.name,
               url: `${SITE_URL}/${service.slug}/`,
             })),
+          },
+          {
+            '@type': 'BreadcrumbList',
+            '@id': `${SITE_URL}/services/#breadcrumb`,
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+              { '@type': 'ListItem', position: 2, name: 'Services', item: `${SITE_URL}/services/` },
+            ],
           },
         ]}
       />

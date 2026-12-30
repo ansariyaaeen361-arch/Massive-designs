@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import Seo from '../../components/layout/Seo';
-import { getAreaPageNodes } from '../../lib/schema';
+import { getAreaPageNodes, SITE_URL } from '../../lib/schema';
 import ServiceHero from '../../components/service-page/ServiceHero';
 import FeatureGrid from '../../components/service-page/FeatureGrid';
 import ProcessSteps from '../../components/service-page/ProcessSteps';
@@ -23,13 +23,17 @@ export default function NorthRichlandHills() {
     <>
       <Seo
         title="Web Design Company North Richland Hills TX"
-        description="Massive Designs is headquartered at 8350 Davis Boulevard, North Richland Hills, TX, building SEO-friendly websites for businesses across the Davis Boulevard corridor and the wider Mid-Cities market."
+        description="Massive Designs, headquartered in North Richland Hills, TX, builds SEO-friendly websites for businesses across the Davis Boulevard corridor and Mid-Cities market."
         path="/areas-we-serve/north-richland-hills"
         schemaGraph={getAreaPageNodes({
           slug: 'areas-we-serve/north-richland-hills',
           city: 'North Richland Hills',
           pageName: 'Web Design & Development in North Richland Hills, TX | Massive Designs',
-          pageDescription: 'Massive Designs is headquartered at 8350 Davis Boulevard, North Richland Hills, TX, building SEO-friendly websites for businesses across the Davis Boulevard corridor and the wider Mid-Cities market.',
+          pageDescription: 'Massive Designs, headquartered in North Richland Hills, TX, builds SEO-friendly websites for businesses across the Davis Boulevard corridor and Mid-Cities market.',
+          breadcrumb: [
+            { name: 'Areas We Serve', item: `${SITE_URL}/areas-we-serve/` },
+            { name: 'North Richland Hills', item: `${SITE_URL}/areas-we-serve/north-richland-hills/` },
+          ],
         })}
       />
       <ServiceHero

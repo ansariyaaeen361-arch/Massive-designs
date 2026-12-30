@@ -6,7 +6,7 @@ import ProcessSteps from '../components/service-page/ProcessSteps';
 import ServiceCta from '../components/service-page/ServiceCta';
 import Reveal from '../components/motion/Reveal';
 import { brand } from '../lib/brand';
-import { getServicePageNodes } from '../lib/schema';
+import { getServicePageNodes, SITE_URL } from '../lib/schema';
 
 const galleryLogos = [
   { src: '/img/services/branding-logos/logo-1.webp', alt: 'Bun and Guns logo' },
@@ -40,6 +40,7 @@ export default function BrandingLogoDesign() {
           pageName: 'Branding & Logo Design in Texas | Massive Designs',
           pageDescription:
             'Massive Designs provides strategic branding and logo design services for Texas businesses, including custom logos, brand identity systems, brand guidelines, and digital and print assets.',
+          breadcrumb: [{ name: 'Branding & Logo Design', item: `${SITE_URL}/branding-logo-design/` }],
         })}
       />
       <ServiceHero

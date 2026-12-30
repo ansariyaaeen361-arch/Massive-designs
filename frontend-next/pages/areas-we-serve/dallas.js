@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import Seo from '../../components/layout/Seo';
-import { getAreaPageNodes } from '../../lib/schema';
+import { getAreaPageNodes, SITE_URL } from '../../lib/schema';
 import ServiceHero from '../../components/service-page/ServiceHero';
 import FeatureGrid from '../../components/service-page/FeatureGrid';
 import ProcessSteps from '../../components/service-page/ProcessSteps';
@@ -24,13 +24,17 @@ export default function Dallas() {
     <>
       <Seo
         title="Web Design Company Dallas TX"
-        description="Massive Designs builds custom, mobile-first websites for Dallas businesses competing in one of the most Fortune-500-dense markets in Texas, with local SEO built in from the first wireframe."
+        description="Massive Designs builds custom, mobile-first websites with local SEO built in for Dallas businesses in one of Texas' most competitive markets."
         path="/areas-we-serve/dallas"
         schemaGraph={getAreaPageNodes({
           slug: 'areas-we-serve/dallas',
           city: 'Dallas',
           pageName: 'Web Design & Development in Dallas, TX | Massive Designs',
-          pageDescription: 'Massive Designs builds custom, mobile-first websites for Dallas businesses competing in one of the most Fortune-500-dense markets in Texas, with local SEO built in from the first wireframe.',
+          pageDescription: 'Massive Designs builds custom, mobile-first websites with local SEO built in for Dallas businesses in one of Texas\' most competitive markets.',
+          breadcrumb: [
+            { name: 'Areas We Serve', item: `${SITE_URL}/areas-we-serve/` },
+            { name: 'Dallas', item: `${SITE_URL}/areas-we-serve/dallas/` },
+          ],
         })}
       />
       <ServiceHero

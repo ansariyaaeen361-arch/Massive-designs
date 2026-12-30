@@ -1,5 +1,5 @@
 import Seo from '../components/layout/Seo';
-import { getWebPageNode } from '../lib/schema';
+import { getWebPageNode, SITE_URL } from '../lib/schema';
 import PageHeader from '../components/layout/PageHeader';
 import Reveal from '../components/motion/Reveal';
 import { brand } from '../lib/brand';
@@ -104,7 +104,7 @@ export default function TermsConditions() {
     <>
       <Seo
         title="Terms & Conditions - Massive Designs"
-        description="Review the Terms & Conditions of Massive Designs. Learn how our creative services (branding, web design, SEO and marketing) are governed, your obligations as a client, and the legal framework that applies."
+        description="Read the Terms & Conditions governing Massive Designs' web design, branding, SEO and marketing services, including client obligations and refund policy."
         path="/terms-conditions"
         schemaGraph={[
           getWebPageNode({
@@ -112,8 +112,9 @@ export default function TermsConditions() {
             pageName: 'Terms & Conditions - Massive Designs',
             pageDescription:
               'Review the Terms & Conditions of Massive Designs. Learn how our creative services, branding, web design, SEO and marketing, are governed, your obligations as a client, and the legal framework that applies.',
+            breadcrumb: [{ name: 'Terms & Conditions', item: `${SITE_URL}/terms-conditions/` }],
           }),
-        ]}
+        ].flat()}
       />
       <PageHeader title="Terms & Conditions" crumb="Terms & Conditions" />
 

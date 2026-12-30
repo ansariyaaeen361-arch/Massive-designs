@@ -6,7 +6,7 @@ import ProcessSteps from '../components/service-page/ProcessSteps';
 import PortfolioHoverGrid from '../components/service-page/PortfolioHoverGrid';
 import ServiceCta from '../components/service-page/ServiceCta';
 import { brand } from '../lib/brand';
-import { getServicePageNodes } from '../lib/schema';
+import { getServicePageNodes, SITE_URL } from '../lib/schema';
 
 const portfolioItems = [
   { src: '/img/web-projects/optimized/web-project-1.webp', alt: "Aguilera's Home Repair" },
@@ -46,6 +46,7 @@ export default function WebDesignDevelopment() {
           pageName: 'Web Design & Development in Texas | Massive Designs',
           pageDescription:
             'Massive Designs provides custom web design and development services for Texas businesses, with a focus on responsive design, user experience, performance, SEO, security, and scalable website solutions.',
+          breadcrumb: [{ name: 'Web Design & Development', item: `${SITE_URL}/web-design-development/` }],
         })}
       />
       <ServiceHero

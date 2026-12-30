@@ -221,7 +221,7 @@ export default function Projects({ initialProjects, initialCategories }) {
   return (
     <>
       <Seo
-        title="Projects - Massive Designs"
+        title="Our Work: Website Design Portfolio | Massive Designs"
         description="Discover Massive Design's client work in Texas web, app, brand & marketing projects built to elevate businesses and drive results."
         path="/projects"
         schemaGraph={[
@@ -235,6 +235,7 @@ export default function Projects({ initialProjects, initialCategories }) {
             isPartOf: { '@id': `${SITE_URL}/#website` },
             about: { '@id': `${SITE_URL}/#organization` },
             mainEntity: { '@id': `${SITE_URL}/projects/#projects` },
+            breadcrumb: { '@id': `${SITE_URL}/projects/#breadcrumb` },
             inLanguage: 'en-US',
           },
           {
@@ -252,6 +253,14 @@ export default function Projects({ initialProjects, initialCategories }) {
               { '@type': 'ListItem', position: 6, name: "Kendra's Meals" },
               { '@type': 'ListItem', position: 7, name: 'SR Realty Brokerage' },
               { '@type': 'ListItem', position: 8, name: 'Bonney Building' },
+            ],
+          },
+          {
+            '@type': 'BreadcrumbList',
+            '@id': `${SITE_URL}/projects/#breadcrumb`,
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+              { '@type': 'ListItem', position: 2, name: 'Projects', item: `${SITE_URL}/projects/` },
             ],
           },
         ]}

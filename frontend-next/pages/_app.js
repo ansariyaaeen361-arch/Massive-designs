@@ -40,6 +40,14 @@ export default function App({ Component, pageProps }) {
         </div>
       </ThemeProvider>
 
+      <Script src="https://www.googletagmanager.com/gtag/js?id=G-DS6CZ2QB0D" strategy="afterInteractive" />
+      <Script id="ga4-init" strategy="afterInteractive">
+        {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-DS6CZ2QB0D');`}
+      </Script>
+
       {FB_PIXEL_ID && (
         <Script id="fb-pixel" strategy="lazyOnload">
           {`!function(f,b,e,v,n,t,s)

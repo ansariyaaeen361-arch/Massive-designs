@@ -37,9 +37,20 @@ export function getOrganizationNode() {
   };
 }
 
-export function getServicePageNodes({ slug, serviceName, serviceDescription, pageName, pageDescription }) {
+export function getBreadcrumbNode({ slug, items }) {
+  return {
+    '@type': 'BreadcrumbList',
+    '@id': `${SITE_URL}/${slug}/#breadcrumb`,
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      ...items.map((item, i) => ({ '@type': 'ListItem', position: i + 2, ...item })),
+    ],
+  };
+}
+
+export function getServicePageNodes({ slug, serviceName, serviceDescription, pageName, pageDescription, breadcrumb }) {
   const serviceId = `${SITE_URL}/${slug}/#service`;
-  return [
+  const nodes = [
     {
       '@type': 'Service',
       '@id': serviceId,
@@ -58,14 +69,17 @@ export function getServicePageNodes({ slug, serviceName, serviceDescription, pag
       isPartOf: { '@id': `${SITE_URL}/#website` },
       about: { '@id': serviceId },
       mainEntity: { '@id': serviceId },
+      ...(breadcrumb ? { breadcrumb: { '@id': `${SITE_URL}/${slug}/#breadcrumb` } } : {}),
       inLanguage: 'en-US',
     },
   ];
+  if (breadcrumb) nodes.push(getBreadcrumbNode({ slug, items: breadcrumb }));
+  return nodes;
 }
 
-export function getAreaPageNodes({ slug, city, pageName, pageDescription }) {
+export function getAreaPageNodes({ slug, city, pageName, pageDescription, breadcrumb }) {
   const serviceId = `${SITE_URL}/${slug}/#service`;
-  return [
+  const nodes = [
     {
       '@type': 'Service',
       '@id': serviceId,
@@ -89,13 +103,16 @@ export function getAreaPageNodes({ slug, city, pageName, pageDescription }) {
       isPartOf: { '@id': `${SITE_URL}/#website` },
       about: { '@id': serviceId },
       mainEntity: { '@id': serviceId },
+      ...(breadcrumb ? { breadcrumb: { '@id': `${SITE_URL}/${slug}/#breadcrumb` } } : {}),
       inLanguage: 'en-US',
     },
   ];
+  if (breadcrumb) nodes.push(getBreadcrumbNode({ slug, items: breadcrumb }));
+  return nodes;
 }
 
-export function getWebPageNode({ slug, pageName, pageDescription, pageType = 'WebPage' }) {
-  return {
+export function getWebPageNode({ slug, pageName, pageDescription, pageType = 'WebPage', breadcrumb }) {
+  const node = {
     '@type': pageType,
     '@id': `${SITE_URL}/${slug}/#webpage`,
     url: `${SITE_URL}/${slug}/`,
@@ -103,8 +120,10 @@ export function getWebPageNode({ slug, pageName, pageDescription, pageType = 'We
     description: pageDescription,
     isPartOf: { '@id': `${SITE_URL}/#website` },
     about: { '@id': `${SITE_URL}/#organization` },
+    ...(breadcrumb ? { breadcrumb: { '@id': `${SITE_URL}/${slug}/#breadcrumb` } } : {}),
     inLanguage: 'en-US',
   };
+  return breadcrumb ? [node, getBreadcrumbNode({ slug, items: breadcrumb })] : node;
 }
 
 export function getWebsiteNode() {

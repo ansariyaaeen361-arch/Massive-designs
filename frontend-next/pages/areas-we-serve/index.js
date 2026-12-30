@@ -30,6 +30,7 @@ export default function AreasWeServe() {
             isPartOf: { '@id': `${SITE_URL}/#website` },
             about: { '@id': `${SITE_URL}/#organization` },
             mainEntity: { '@id': `${SITE_URL}/areas-we-serve/#areas` },
+            breadcrumb: { '@id': `${SITE_URL}/areas-we-serve/#breadcrumb` },
             inLanguage: 'en-US',
           },
           {
@@ -42,6 +43,14 @@ export default function AreasWeServe() {
               name: area.name,
               url: `${SITE_URL}${area.href}/`,
             })),
+          },
+          {
+            '@type': 'BreadcrumbList',
+            '@id': `${SITE_URL}/areas-we-serve/#breadcrumb`,
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+              { '@type': 'ListItem', position: 2, name: 'Areas We Serve', item: `${SITE_URL}/areas-we-serve/` },
+            ],
           },
         ]}
       />

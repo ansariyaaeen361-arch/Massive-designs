@@ -6,7 +6,7 @@ import ProcessSteps from '../components/service-page/ProcessSteps';
 import ServiceCta from '../components/service-page/ServiceCta';
 import Reveal from '../components/motion/Reveal';
 import { brand } from '../lib/brand';
-import { getServicePageNodes } from '../lib/schema';
+import { getServicePageNodes, SITE_URL } from '../lib/schema';
 
 const gallery = [
   { src: '/img/services/social-gallery/gallery-clients.webp', alt: 'Social Media Post Design' },
@@ -19,7 +19,7 @@ export default function SocialMediaMarketing() {
     <>
       <Seo
         title="Social Media Marketing Services in Texas | Massive Designs"
-        description="Boost your brand engagement and online presence with professional Social Media Marketing services in Texas. Massive Designs helps you grow across Facebook, Instagram, LinkedIn, and more through creative strategy and performance-driven campaigns."
+        description="Grow your brand on Facebook, Instagram and LinkedIn with Massive Designs' Texas social media marketing team and performance-driven campaigns."
         path="/social-media-marketing"
         schemaGraph={getServicePageNodes({
           slug: 'social-media-marketing',
@@ -38,6 +38,7 @@ export default function SocialMediaMarketing() {
           pageName: 'Social Media Marketing in Texas | Massive Designs',
           pageDescription:
             'Massive Designs provides social media marketing services for Texas businesses, helping brands build awareness, engage audiences, create strategic content, and strengthen their online presence.',
+          breadcrumb: [{ name: 'Social Media Marketing', item: `${SITE_URL}/social-media-marketing/` }],
         })}
       />
       <ServiceHero

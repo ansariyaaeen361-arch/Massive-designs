@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import Seo from '../components/layout/Seo';
-import { getWebPageNode } from '../lib/schema';
+import { getWebPageNode, SITE_URL } from '../lib/schema';
 import PageHeader from '../components/layout/PageHeader';
 import Reveal from '../components/motion/Reveal';
 import AmbientGlow from '../components/motion/AmbientGlow';
@@ -54,8 +54,9 @@ export default function AuditTool() {
             pageName: 'Free Website Audit Tool - Massive Designs',
             pageDescription:
               "Get an instant, free audit of your website's performance, SEO, mobile-friendliness, security and accessibility from Massive Designs.",
+            breadcrumb: [{ name: 'Website Audit', item: `${SITE_URL}/website-audit/` }],
           }),
-        ]}
+        ].flat()}
       />
       <PageHeader title="Free Website Audit" crumb="Website Audit" />
 

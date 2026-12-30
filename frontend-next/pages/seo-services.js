@@ -6,7 +6,7 @@ import ProcessSteps from '../components/service-page/ProcessSteps';
 import ServiceCta from '../components/service-page/ServiceCta';
 import Reveal from '../components/motion/Reveal';
 import { brand } from '../lib/brand';
-import { getServicePageNodes } from '../lib/schema';
+import { getServicePageNodes, SITE_URL } from '../lib/schema';
 
 const gallery = [
   { src: '/img/services/seo/seo-gallery-1.webp', alt: 'SEO Strategy Plan' },
@@ -39,6 +39,7 @@ export default function SeoServices() {
           pageName: 'SEO Services in Texas | Massive Designs',
           pageDescription:
             'Massive Designs provides SEO services for Texas businesses to improve search visibility, organic rankings, website traffic, and long-term online growth.',
+          breadcrumb: [{ name: 'SEO Services', item: `${SITE_URL}/seo-services/` }],
         })}
       />
       <ServiceHero

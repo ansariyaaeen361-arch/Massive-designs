@@ -116,7 +116,7 @@ export default function ContactForm() {
             id="name"
             type="text"
             name="name"
-            placeholder="Gomez Golatria"
+            placeholder="John Smith"
             value={form.name}
             onChange={handleChange}
             className={fieldClass}
@@ -130,7 +130,7 @@ export default function ContactForm() {
             id="mail"
             type="email"
             name="mail"
-            placeholder="gomez@example.com"
+            placeholder="john@example.com"
             value={form.mail}
             onChange={handleChange}
             className={fieldClass}
@@ -138,13 +138,13 @@ export default function ContactForm() {
         </div>
         <div>
           <label htmlFor="number" className="mb-2 block text-xs uppercase tracking-wide text-white/50">
-            Skype/Phone
+            Phone
           </label>
           <input
             id="number"
             type="text"
             name="number"
-            placeholder="+1 800 123 456 789"
+            placeholder="+1 786 936 4483"
             value={form.number}
             onChange={handleChange}
             className={fieldClass}
@@ -184,7 +184,7 @@ export default function ContactForm() {
             id="message"
             name="message"
             rows={6}
-            placeholder="Hello Dennis, can you help me with..."
+            placeholder="Tell us a bit about your project..."
             value={form.message}
             onChange={handleChange}
             className={fieldClass}

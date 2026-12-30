@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import Seo from '../../components/layout/Seo';
-import { getAreaPageNodes } from '../../lib/schema';
+import { getAreaPageNodes, SITE_URL } from '../../lib/schema';
 import ServiceHero from '../../components/service-page/ServiceHero';
 import FeatureGrid from '../../components/service-page/FeatureGrid';
 import ProcessSteps from '../../components/service-page/ProcessSteps';
@@ -24,11 +24,15 @@ export default function Austin() {
     <>
       <Seo
         title="Web Design Company Austin TX"
-        description="Massive Designs builds custom, mobile-first websites for Austin businesses competing in one of the most tech-dense, digitally competitive markets in Texas, with SEO built into the architecture from the start."
+        description="Massive Designs builds custom, mobile-first websites with SEO built in for Austin businesses competing in Texas' most tech-dense market."
         path="/areas-we-serve/austin"
         schemaGraph={getAreaPageNodes({
           slug: 'areas-we-serve/austin',
           city: 'Austin',
+          breadcrumb: [
+            { name: 'Areas We Serve', item: `${SITE_URL}/areas-we-serve/` },
+            { name: 'Austin', item: `${SITE_URL}/areas-we-serve/austin/` },
+          ],
           pageName: 'Web Design & Development in Austin, TX | Massive Designs',
           pageDescription: 'Massive Designs builds custom, mobile-first websites for Austin businesses competing in one of the most tech-dense, digitally competitive markets in Texas, with SEO built into the architecture from the start.',
         })}

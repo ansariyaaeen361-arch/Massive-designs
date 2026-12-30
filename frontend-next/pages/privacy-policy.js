@@ -1,5 +1,5 @@
 import Seo from '../components/layout/Seo';
-import { getWebPageNode } from '../lib/schema';
+import { getWebPageNode, SITE_URL } from '../lib/schema';
 import PageHeader from '../components/layout/PageHeader';
 import Reveal from '../components/motion/Reveal';
 
@@ -69,8 +69,9 @@ export default function PrivacyPolicy() {
             pageName: 'Privacy Policy - Massive Designs',
             pageDescription:
               'At Massive Designs, your privacy is our priority. Learn how we collect, use, and protect your personal information, no data selling, only secure service.',
+            breadcrumb: [{ name: 'Privacy Policy', item: `${SITE_URL}/privacy-policy/` }],
           }),
-        ]}
+        ].flat()}
       />
       <PageHeader title="Privacy Policy" crumb="Privacy Policy" />
 

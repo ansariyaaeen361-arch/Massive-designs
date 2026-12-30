@@ -51,7 +51,7 @@ export default function ContactSection() {
                       <Icon className="text-lg" />
                     </span>
                     <span>
-                      <span className="block text-xs uppercase tracking-wide text-white/40">{label}</span>
+                      <span className="block text-xs uppercase tracking-wide text-white/60">{label}</span>
                       {href ? (
                         <a href={href} className="mt-1 block text-sm text-white transition-colors hover:text-primary">
                           {value}
@@ -65,7 +65,7 @@ export default function ContactSection() {
               </ul>
 
               <div className="mt-10 border-t border-white/10 pt-8">
-                <p className="text-xs uppercase tracking-wide text-white/40">Follow Us</p>
+                <p className="text-xs uppercase tracking-wide text-white/60">Follow Us</p>
                 <SocialLinks className="mt-4" />
               </div>
             </div>

@@ -6,7 +6,7 @@ import ProcessSteps from '../components/service-page/ProcessSteps';
 import ServiceCta from '../components/service-page/ServiceCta';
 import Reveal from '../components/motion/Reveal';
 import { brand } from '../lib/brand';
-import { getServicePageNodes } from '../lib/schema';
+import { getServicePageNodes, SITE_URL } from '../lib/schema';
 
 const gallery = [
   { src: '/img/services/mobile-app/app-gallery-1.webp', alt: 'Mobile App UI Screens' },
@@ -38,6 +38,7 @@ export default function MobileAppDevelopment() {
           pageName: 'Mobile App Development in Texas | Massive Designs',
           pageDescription:
             'Massive Designs provides custom mobile app development services for Texas businesses, creating scalable, user-friendly applications designed around business goals and customer needs.',
+          breadcrumb: [{ name: 'Mobile App Development', item: `${SITE_URL}/mobile-app-development/` }],
         })}
       />
       <ServiceHero

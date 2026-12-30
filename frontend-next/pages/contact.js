@@ -26,7 +26,16 @@ export default function Contact() {
             isPartOf: { '@id': `${SITE_URL}/#website` },
             about: { '@id': `${SITE_URL}/#organization` },
             mainEntity: { '@id': `${SITE_URL}/#organization` },
+            breadcrumb: { '@id': `${SITE_URL}/contact/#breadcrumb` },
             inLanguage: 'en-US',
+          },
+          {
+            '@type': 'BreadcrumbList',
+            '@id': `${SITE_URL}/contact/#breadcrumb`,
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+              { '@type': 'ListItem', position: 2, name: 'Contact Us', item: `${SITE_URL}/contact/` },
+            ],
           },
         ]}
       />
