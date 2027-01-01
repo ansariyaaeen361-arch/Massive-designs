@@ -8,40 +8,62 @@ export default function HeroFilm() {
     const video = videoRef.current;
     if (!video) return undefined;
 
-    const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const isPhone = window.matchMedia('(max-width: 720px) and (orientation: portrait)').matches;
-    video.src = isPhone ? '/video/hero-phone.mp4' : '/video/hero-desktop.mp4';
+    let cancelled = false;
+    let teardown = () => {};
 
-    let off = calm || navigator.connection?.saveData === true;
-    let visible = true;
+    const start = () => {
+      if (cancelled) return;
 
-    const sync = () => {
-      if (off || !visible || document.hidden) {
-        video.pause();
-      } else {
-        video.play().catch(() => setPaused(true));
-      }
+      const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const isPhone = window.matchMedia('(max-width: 720px) and (orientation: portrait)').matches;
+      video.src = isPhone ? '/video/hero-phone.mp4' : '/video/hero-desktop.mp4';
+
+      let off = calm || navigator.connection?.saveData === true;
+      let visible = true;
+
+      const sync = () => {
+        if (off || !visible || document.hidden) {
+          video.pause();
+        } else {
+          video.play().catch(() => setPaused(true));
+        }
+      };
+
+      const onPlay = () => setPaused(false);
+      const onPause = () => setPaused(true);
+      video.addEventListener('play', onPlay);
+      video.addEventListener('pause', onPause);
+      document.addEventListener('visibilitychange', sync);
+
+      const observer = new IntersectionObserver(([entry]) => {
+        visible = entry.isIntersecting;
+        sync();
+      });
+      observer.observe(video);
+
+      sync();
+
+      teardown = () => {
+        video.removeEventListener('play', onPlay);
+        video.removeEventListener('pause', onPause);
+        document.removeEventListener('visibilitychange', sync);
+        observer.disconnect();
+      };
     };
 
-    const onPlay = () => setPaused(false);
-    const onPause = () => setPaused(true);
-    video.addEventListener('play', onPlay);
-    video.addEventListener('pause', onPause);
-    document.addEventListener('visibilitychange', sync);
-
-    const observer = new IntersectionObserver(([entry]) => {
-      visible = entry.isIntersecting;
-      sync();
-    });
-    observer.observe(video);
-
-    sync();
+    // Defer the video fetch/decode until the browser is idle (or shortly after
+    // load on browsers without requestIdleCallback) so it doesn't compete with
+    // first paint and interactivity for bandwidth and main-thread time.
+    const idleId =
+      'requestIdleCallback' in window
+        ? window.requestIdleCallback(start, { timeout: 2000 })
+        : window.setTimeout(start, 800);
 
     return () => {
-      video.removeEventListener('play', onPlay);
-      video.removeEventListener('pause', onPause);
-      document.removeEventListener('visibilitychange', sync);
-      observer.disconnect();
+      cancelled = true;
+      if ('requestIdleCallback' in window) window.cancelIdleCallback(idleId);
+      else window.clearTimeout(idleId);
+      teardown();
     };
   }, []);
 
