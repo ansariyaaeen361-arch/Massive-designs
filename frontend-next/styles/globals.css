@@ -938,8 +938,8 @@ img[src$="work-hoodie.webp"] { object-position: 50% 20%; }
 .hero-lead button:disabled { opacity: 0.6; cursor: not-allowed; }
 .hero-lead p { margin-top: 0.6rem; font-size: 0.9rem; color: #ffffffd1; }
 .hero-lead .trap { position: absolute; left: -9999px; }
-.hero-lead-consent { margin-top: 0.8rem; display: flex; align-items: flex-start; gap: 0.6rem; font-size: 0.78rem; line-height: 1.5; color: #ffffffb3; text-align: left; max-width: 42rem; }
-.hero-lead-consent input { margin-top: 0.2rem; accent-color: var(--color-primary); }
+.hero-lead-consent { margin-top: 0.8rem; margin-right: auto; display: flex; align-items: flex-start; gap: 0.6rem; font-size: 0.78rem; line-height: 1.5; color: #ffffffb3; text-align: left; width: 100%; }
+.hero-lead-consent input { flex-shrink: 0; width: 1.05rem; height: 1.05rem; min-width: 1.05rem; margin-top: 0.2rem; accent-color: var(--color-primary); cursor: pointer; }
 .hero-lead-recaptcha { margin-top: 0.8rem; max-width: 100%; overflow-x: auto; }
 .hero-lead-status { margin-top: 0.6rem; font-size: 0.9rem; }
 .hero-lead-status.is-success { color: var(--color-primary); }
