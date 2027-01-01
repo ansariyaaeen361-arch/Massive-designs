@@ -648,29 +648,26 @@ html.has-custom-cursor .fx-dot {
 }
 
 .fx-ring {
-  width: 38px;
-  height: 38px;
+  width: 30px;
+  height: 30px;
   border: 1.5px solid var(--color-primary);
-  transition: width 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), height 0.3s cubic-bezier(0.2, 0.8, 0.2, 1),
-    background-color 0.3s ease, opacity 0.25s ease;
+  transition: opacity 0.25s ease;
 }
 
 .fx-dot {
-  width: 6px;
-  height: 6px;
+  width: 5px;
+  height: 5px;
   background: var(--color-primary);
   transition: opacity 0.25s ease;
 }
 
 .fx-ring.is-hover {
-  width: 74px;
-  height: 74px;
   background-color: color-mix(in oklab, var(--color-primary) 20%, transparent);
+  border-color: var(--color-primary);
 }
 
 .fx-ring.is-down {
-  width: 28px;
-  height: 28px;
+  background-color: color-mix(in oklab, var(--color-primary) 35%, transparent);
 }
 
 .fx-ring.is-text,

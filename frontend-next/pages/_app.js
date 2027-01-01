@@ -3,7 +3,6 @@ import Script from 'next/script';
 import { Marcellus, Outfit } from 'next/font/google';
 import '../styles/globals.css';
 import Layout from '../components/layout/Layout';
-import WelcomePopup from '../components/layout/WelcomePopup';
 import PageViewTracker from '../components/layout/PageViewTracker';
 import { ThemeProvider } from '../context/ThemeContext';
 
@@ -35,7 +34,6 @@ export default function App({ Component, pageProps }) {
           <Layout>
             <Component {...pageProps} />
           </Layout>
-          <WelcomePopup />
           <PageViewTracker />
         </div>
       </ThemeProvider>
