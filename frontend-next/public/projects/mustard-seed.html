@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Mustard Seed Yard Care Website - Massive Designs</title>
+<link rel="canonical" href="https://massive-designs.com/projects/mustard-seed.html">
+<meta name="description" content="How Massive Designs built the Mustard Seed Yard Care website: nine services inside leafy treetop windows, real Denver towns and four clear steps.">
+<link rel="icon" href="https://massive-designs.com/img/logo/logo.png">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="case.css">
+<style>
+/* the client's own colours: lime and deep green; the treetop comes from the leafy edge on their service cards */
+:root{--c:#c6dc45;--deep:#0d4a1a;--t:var(--deep);--page:#f7f8ee;--soil:max(25svh,184px)}
+.soil{position:absolute;left:-60vw;right:-60vw;top:calc(100svh - var(--soil));height:200vh;background:var(--deep)}
+.guy{--h:min(86svh,62vw);height:var(--h);width:var(--h);right:1vw;bottom:calc(var(--soil) - var(--h)*.2)}
+.name{font-size:min(13.4vw,21.5vh,(100svh - var(--soil) - 86px)/3);line-height:.9}
+.intro p{color:#fff}.intro .btn{background:var(--c);color:var(--ink)}.intro .btn:hover{background:#fff}
+#trunk{transform-origin:500px 800px}#leaves{transform-origin:500px 560px}#crown{transform-origin:500px 560px}
+.own{--on:var(--deep)}
+.soilbg,.pocket{background:var(--deep);color:#fff}
+.extra{background:var(--deep);color:#fff;padding-bottom:clamp(40px,5vw,80px)}
+.wood{list-style:none;padding:0;margin:clamp(20px,3vw,48px) 0 0;display:grid;grid-template-columns:repeat(9,1fr);gap:0 clamp(8px,1vw,18px)}
+.wood li{display:grid;grid-template-rows:clamp(150px,16vw,260px) auto;align-items:end;justify-items:center;text-align:center}
+.wood svg{height:var(--h);width:auto;max-width:130%;fill:var(--c);transform-origin:50% 100%}
+.wood b{align-self:start;width:100%;border-top:5px solid var(--c);padding-top:12px;font-size:clamp(16px,1.3vw,20px);line-height:1.25}
+@supports (animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.wood svg{animation:grow linear both;animation-timeline:view();animation-range:entry 30% cover 42%}}}
+@keyframes grow{from{scale:.12}}
+@media(max-width:900px){.wood{grid-template-columns:repeat(3,1fr);gap:28px 12px}.wood li{grid-template-rows:clamp(110px,26vw,220px) auto}}
+@media(max-width:700px),(max-aspect-ratio:4/5){
+  :root{--soil:calc(clamp(20px,4vh,40px) + 226px)}
+  .name{font-size:min(20vw,12vh)}
+  .guy{--h:min(104vw,47svh);right:calc(50vw - var(--h)*.5)}
+  @media(max-height:720px){:root{--soil:calc(clamp(20px,4vh,40px) + 192px)}}
+}
+</style>
+</head>
+<body style="--site:'mustardseedyardcare.com'">
+<a class="skip" href="#job">Skip to the story</a>
+<header class="bar">
+  <a href="https://massive-designs.com/"><img src="https://massive-designs.com/img/logo/logo.png" alt="Massive Designs home"></a>
+  <nav aria-label="Main" id="links">
+    <a href="https://massive-designs.com/">Home</a><a href="https://massive-designs.com/about/">About</a><a href="https://massive-designs.com/services/">Services</a><a href="./#websites" aria-current="true">Projects</a><a href="https://massive-designs.com/packages/">Packages</a><a href="https://massive-designs.com/contact/">Contact</a><a href="https://news.massive-designs.com/">Blogs</a><a href="https://massive-designs.com/areas-we-serve/">Areas We Serve</a><a href="https://massive-designs.com/website-audit/">Website Audit</a>
+  </nav>
+  <a class="go" href="https://massive-designs.com/contact/">Get a free design</a>
+  <details class="menu"><summary>Menu</summary></details>
+</header>
+
+<main>
+<div class="story" id="story" data-pre=".26" style="--long:880vh"><div class="stage">
+  <div class="first" id="first">
+    <div class="scene" id="scene">
+      <h1 class="name" aria-label="Mustard Seed Yard Care"><span aria-hidden="true">Mustard</span><span aria-hidden="true">Seed</span><span aria-hidden="true">Yard Care</span></h1>
+      <div class="soil"></div>
+      <svg class="guy" viewBox="0 0 1000 1000" role="img" aria-label="A mustard seed growing into a big round tree">
+        <g fill="none" stroke="#c6dc45" stroke-width="9" stroke-linecap="round" id="roots"><path d="M500 905 Q470 940 408 948M500 905 Q540 948 602 940M500 905 Q498 950 508 985"/></g>
+        <path id="trunk" fill="#0d4a1a" d="M452 800 Q478 690 474 520 H526 Q522 690 548 800Z"/>
+        <g id="leaves" fill="#0d4a1a"><path d="M500 560 Q360 590 268 440 Q440 390 500 560Z"/><path d="M500 560 Q640 590 732 440 Q560 390 500 560Z"/></g>
+        <g id="crown"><path id="hole" data-fill="500,322,470,326" fill="#0d4a1a" d="M407 548 A96 96 0 0 1 250 476 A80 80 0 0 1 173 355 A75 75 0 0 1 199 223 A88 88 0 0 1 321 123 A102 102 0 0 1 499 86 A102 102 0 0 1 678 123 A88 88 0 0 1 800 223 A75 75 0 0 1 826 355 A80 80 0 0 1 749 476 A96 96 0 0 1 592 548 A104 104 0 0 1 407 548Z"/></g>
+        <ellipse cx="500" cy="872" rx="62" ry="50" fill="#c6dc45"/>
+      </svg>
+    </div>
+    <div class="intro" id="intro">
+      <p>Yard care and landscaping in Denver, Colorado.</p>
+      <div class="acts"><a class="btn" href="https://mustardseedyardcare.com/" target="_blank" rel="nofollow noopener">Visit the site</a><a class="btn" href="./#websites">All websites</a></div>
+    </div>
+  </div>
+  <!-- data-d / data-m: where the camera looks on desktop / phone: from x,y,zoom to x,y,zoom (fractions of the picture) -->
+  <section class="view" data-d=".5,.5,1 .62,.5,1.1" data-m=".5,.2,1 .5,.35,1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/mustard/phone-top.jpg"><img src="img/mustard/desk-top.jpg" alt="Home page: Denver’s go-to yard care and landscaping team, beside a stone garden wall"></picture>
+    <div class="cap"><div class="say">Show the yard.</div><p>A finished garden gets half the screen, with the free quote button next to it.</p></div></section>
+  <section class="view" data-d=".5,0,1 .5,.4,1" data-m=".5,0,1 .5,.7,1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/mustard/phone-cards.jpg"><img src="img/mustard/desk-cards.jpg" alt="Service cards with photos inside a leafy, scalloped edge"></picture>
+    <div class="cap"><div class="say">Every job gets a treetop.</div><p>Nine services, each with a photo growing out of the bottom of its card.</p></div></section>
+  <section class="view" data-d=".5,1,1 .5,1,1.04" data-m=".5,0,1 .5,.8,1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/mustard/phone-steps.jpg"><img src="img/mustard/desk-steps.jpg" alt="Four numbered steps, starting with a free quote and site walk"></picture>
+    <div class="cap"><div class="say">Four steps, no surprises.</div><p>It starts with a free quote and a walk round your yard.</p></div></section>
+</div></div>
+
+<section class="work tell paper" id="job"><div class="txt"><h2>Nine jobs, one yard.</h2><p>Mustard Seed looks after yards in Denver. They mow, plant, pour concrete, put up fences, fix sprinklers and haul the mess away.</p><p>That’s a lot for one website. If your sprinkler is broken, you don’t want to read about patios first.</p></div>
+  <figure class="crop" style="--z:1.25;--x:0.02;--y:0.12;--d:0.02;--ar:1.45"><img loading="lazy" src="img/mustard/desk-top.jpg" alt="The home page headline beside a stone wall full of lavender"></figure>
+  <dl class="facts"><div><dt>Client</dt><dd>Mustard Seed Yard Care</dd></div><div><dt>Based in</dt><dd>Denver, Colorado</dd></div><div><dt>What we made</dt><dd>Website</dd></div></dl></section>
+
+<section class="work brief paper"><div class="txt"><h2>The brief.</h2><p>Mustard Seed needed a yard care site Denver would remember, when every other one shows the same lawn.</p><p>Nine services had to be easy to find, and the site had to answer one quiet worry: will they turn up?</p></div>
+  <div><h3>What we did</h3><dl class="swaps"><div><dt>Branding</dt><dd>A treetop shape taken from the name, on every service card</dd></div><div><dt>Planning</dt><dd>Nine services, each with its own page</dd></div><div><dt>Process</dt><dd>Four steps, starting with a free quote</dd></div><div><dt>Design</dt><dd>Lime and deep green</dd></div><div><dt>Phones</dt><dd>Cards stack, treetops and all</dd></div></dl></div></section>
+
+<section class="work tell soilbg flip"><div class="txt"><h2>All yard sites are green.</h2><p>Look up yard care and you’ll see the same lawn on every page. After three of them, you can’t remember which was which.</p><p>There’s a quieter worry too. Will they turn up? The site answers that in plain words: “We show up on time.”</p></div>
+  <figure class="crop" style="--z:1.35;--x:0.12;--y:0.05;--d:0.02;--ar:1.35"><img loading="lazy" src="img/mustard/desk-why.jpg" alt="Reasons to choose the company, starting with a skilled and experienced crew"></figure></section>
+
+<section class="work tell own"><div class="txt"><h2>So we borrowed a tree.</h2><p>The name already had a picture in it. A mustard seed is tiny, and it grows into something you can sit under.</p><p>We turned that treetop into a window. The same leafy edge runs through every service card, with a photo of the job inside. You remember the shape, even if you forget the words.</p></div>
+  <figure class="crop shape" style="--z:3.2;--x:.36;--y:.28;--d:0.02"><img loading="lazy" src="img/mustard/desk-cards2.jpg" alt="A gardener fixing a sprinkler, cut in the shape of a treetop"></figure></section>
+
+<section class="work extra"><h2>One seed, nine trees.</h2><p>Each service has its own page, so you go straight to the job you need.</p>
+  <ul class="wood"><li style="--h:82%"><svg viewBox="80 0 840 805" aria-hidden="true"><path d="M452 800 Q478 690 474 520 H526 Q522 690 548 800Z"/><path d="M407 548 A96 96 0 0 1 250 476 A80 80 0 0 1 173 355 A75 75 0 0 1 199 223 A88 88 0 0 1 321 123 A102 102 0 0 1 499 86 A102 102 0 0 1 678 123 A88 88 0 0 1 800 223 A75 75 0 0 1 826 355 A80 80 0 0 1 749 476 A96 96 0 0 1 592 548 A104 104 0 0 1 407 548Z"/></svg><b>Landscape design</b></li><li style="--h:64%"><svg viewBox="80 0 840 805" aria-hidden="true"><path d="M452 800 Q478 690 474 520 H526 Q522 690 548 800Z"/><path d="M407 548 A96 96 0 0 1 250 476 A80 80 0 0 1 173 355 A75 75 0 0 1 199 223 A88 88 0 0 1 321 123 A102 102 0 0 1 499 86 A102 102 0 0 1 678 123 A88 88 0 0 1 800 223 A75 75 0 0 1 826 355 A80 80 0 0 1 749 476 A96 96 0 0 1 592 548 A104 104 0 0 1 407 548Z"/></svg><b>Lawn care</b></li><li style="--h:74%"><svg viewBox="80 0 840 805" aria-hidden="true"><path d="M452 800 Q478 690 474 520 H526 Q522 690 548 800Z"/><path d="M407 548 A96 96 0 0 1 250 476 A80 80 0 0 1 173 355 A75 75 0 0 1 199 223 A88 88 0 0 1 321 123 A102 102 0 0 1 499 86 A102 102 0 0 1 678 123 A88 88 0 0 1 800 223 A75 75 0 0 1 826 355 A80 80 0 0 1 749 476 A96 96 0 0 1 592 548 A104 104 0 0 1 407 548Z"/></svg><b>Concrete</b></li><li style="--h:58%"><svg viewBox="80 0 840 805" aria-hidden="true"><path d="M452 800 Q478 690 474 520 H526 Q522 690 548 800Z"/><path d="M407 548 A96 96 0 0 1 250 476 A80 80 0 0 1 173 355 A75 75 0 0 1 199 223 A88 88 0 0 1 321 123 A102 102 0 0 1 499 86 A102 102 0 0 1 678 123 A88 88 0 0 1 800 223 A75 75 0 0 1 826 355 A80 80 0 0 1 749 476 A96 96 0 0 1 592 548 A104 104 0 0 1 407 548Z"/></svg><b>Sprinklers</b></li><li style="--h:100%"><svg viewBox="80 0 840 805" aria-hidden="true"><path d="M452 800 Q478 690 474 520 H526 Q522 690 548 800Z"/><path d="M407 548 A96 96 0 0 1 250 476 A80 80 0 0 1 173 355 A75 75 0 0 1 199 223 A88 88 0 0 1 321 123 A102 102 0 0 1 499 86 A102 102 0 0 1 678 123 A88 88 0 0 1 800 223 A75 75 0 0 1 826 355 A80 80 0 0 1 749 476 A96 96 0 0 1 592 548 A104 104 0 0 1 407 548Z"/></svg><b>Trees and shrubs</b></li><li style="--h:70%"><svg viewBox="80 0 840 805" aria-hidden="true"><path d="M452 800 Q478 690 474 520 H526 Q522 690 548 800Z"/><path d="M407 548 A96 96 0 0 1 250 476 A80 80 0 0 1 173 355 A75 75 0 0 1 199 223 A88 88 0 0 1 321 123 A102 102 0 0 1 499 86 A102 102 0 0 1 678 123 A88 88 0 0 1 800 223 A75 75 0 0 1 826 355 A80 80 0 0 1 749 476 A96 96 0 0 1 592 548 A104 104 0 0 1 407 548Z"/></svg><b>Fences</b></li><li style="--h:56%"><svg viewBox="80 0 840 805" aria-hidden="true"><path d="M452 800 Q478 690 474 520 H526 Q522 690 548 800Z"/><path d="M407 548 A96 96 0 0 1 250 476 A80 80 0 0 1 173 355 A75 75 0 0 1 199 223 A88 88 0 0 1 321 123 A102 102 0 0 1 499 86 A102 102 0 0 1 678 123 A88 88 0 0 1 800 223 A75 75 0 0 1 826 355 A80 80 0 0 1 749 476 A96 96 0 0 1 592 548 A104 104 0 0 1 407 548Z"/></svg><b>Artificial turf</b></li><li style="--h:66%"><svg viewBox="80 0 840 805" aria-hidden="true"><path d="M452 800 Q478 690 474 520 H526 Q522 690 548 800Z"/><path d="M407 548 A96 96 0 0 1 250 476 A80 80 0 0 1 173 355 A75 75 0 0 1 199 223 A88 88 0 0 1 321 123 A102 102 0 0 1 499 86 A102 102 0 0 1 678 123 A88 88 0 0 1 800 223 A75 75 0 0 1 826 355 A80 80 0 0 1 749 476 A96 96 0 0 1 592 548 A104 104 0 0 1 407 548Z"/></svg><b>Hauling</b></li><li style="--h:78%"><svg viewBox="80 0 840 805" aria-hidden="true"><path d="M452 800 Q478 690 474 520 H526 Q522 690 548 800Z"/><path d="M407 548 A96 96 0 0 1 250 476 A80 80 0 0 1 173 355 A75 75 0 0 1 199 223 A88 88 0 0 1 321 123 A102 102 0 0 1 499 86 A102 102 0 0 1 678 123 A88 88 0 0 1 800 223 A75 75 0 0 1 826 355 A80 80 0 0 1 749 476 A96 96 0 0 1 592 548 A104 104 0 0 1 407 548Z"/></svg><b>Gutters and more</b></li></ul></section>
+
+<section class="work turns paper"><h2>What grew out of it.</h2>
+  <div class="turn"><figure class="crop" style="--z:1.35;--x:0.03;--y:0.02;--d:0.02"><img loading="lazy" src="img/mustard/desk-cards.jpg" alt="Service cards for landscape design and lawn care"></figure><div class="note"><h3>The photo does the talking.</h3><p>A sprinkler, a flower bed, a stone wall. You find your job by looking, not by reading a list.</p></div></div>
+  <div class="turn"><figure class="crop" style="--z:1.12;--x:0.03;--y:0.28;--d:0.02"><img loading="lazy" src="img/mustard/desk-towns.jpg" alt="Four recent projects, each with its town underneath"></figure><div class="note"><h3>Real places by name.</h3><p>Recent projects say where they were: Denver, Aurora, Lakewood, Englewood. If you live there, you know they’ll come.</p></div></div>
+  <div class="turn"><figure class="crop" style="--z:1.75;--x:0.02;--y:0.34;--d:0.02"><img loading="lazy" src="img/mustard/desk-steps.jpg" alt="Step one, a free quote and site walk, and step two, planning your project"></figure><div class="note"><h3>You know what happens next.</h3><p>Quote and site walk, plan, prep, work. Step one promises “no pressure, no sales pitch”.</p></div></div></section>
+
+<section class="work pocket"><div><h2>Pick a job, get a quote.</h2><p>Find the treetop with your job in it, read one short page, ask for a free quote. The lime button is always the way there.</p><p>On a phone the cards stack up, one treetop at a time.</p><a class="btn" href="https://mustardseedyardcare.com/" target="_blank" rel="nofollow noopener">Visit the site</a></div>
+  <div class="phones"><img loading="lazy" src="img/mustard/phone-top.jpg" alt="Home page on a phone"><img loading="lazy" src="img/mustard/phone-cards.jpg" alt="A service card on a phone"><img loading="lazy" src="img/mustard/phone-steps.jpg" alt="The steps on a phone"></div></section>
+
+<a class="more" href="./#websites"><span>Back to</span> All websites</a>
+<section class="work lime end"><h2>Your first design is on us.</h2>
+  <div class="acts"><a class="btn" href="https://massive-designs.com/contact/">Get my free design</a><a class="btn alt" href="tel:+17869364483">+1 786 936 4483</a></div>
+  <small>New clients only. One complimentary design concept.</small></section>
+</main>
+<footer style="background:var(--ink)">
+  <div>Texas, United States<br><a href="tel:+17869364483">+1 786 936 4483</a></div>
+  <nav aria-label="Footer"><a href="https://massive-designs.com/privacy-policy/">Privacy Policy</a><a href="https://massive-designs.com/terms-conditions/">Terms and Conditions</a></nav>
+  <div>© 2020-2026 Massive Designs. All rights reserved.</div>
+</footer>
+
+<script>
+/* the seed grows: sprout, trunk, treetop */
+{const T=$=>document.getElementById($),trunk=T('trunk'),leaves=T('leaves'),crown=T('crown'),ez=t=>1-Math.pow(1-t,3);
+window.scene=q=>{const a=ez(seg(q,0,.6)),b=ez(seg(q,.3,1));
+  trunk.style.transform=`scale(${mix(.42,1,a)},${mix(.86,1,a)})`;
+  leaves.style.transform=`translateY(${mix(34,-40,a)}px) scale(${mix(1,1.25,a)})`;
+  crown.style.transform=`scale(${b})`;crown.style.visibility=b?'':'hidden'}}
+</script>
+<script src="case.js"></script>
+</body>
+</html>

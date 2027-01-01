@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>GlobalDesk News Refresh - Massive Designs</title>
+<link rel="canonical" href="https://massive-designs.com/projects/globaldesk.html">
+<meta name="description" content="How we refreshed GlobalDesk News around one question: when does my payment arrive? Dates, a calendar and a calculator on a calm, readable site.">
+<link rel="icon" href="https://massive-designs.com/img/logo/logo.png">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="case.css">
+<style>
+/* the site's own navy, with its payday yellow */
+:root{--c:#0a2a5c;--y:#ffe500;--t:#fff}
+.guy{--h:min(calc(92svh - var(--bar)),50vw);height:var(--h);width:var(--h);right:2vw;bottom:3svh}
+.guy text{font-weight:var(--fat);letter-spacing:var(--tight);text-anchor:middle}
+.name{font-size:min(14vw,22vh)}
+@media(prefers-reduced-motion:reduce){.sheet{display:none}}
+.extra{background:var(--y)}.ba .was img{object-position:0 23%}.pocket{background:var(--c)}.phones img{border-color:#fff}
+@media(max-width:700px),(max-aspect-ratio:4/5){
+  .name{font-size:min(23vw,11.4vh)}
+  .guy{--h:min(40svh,96vw);right:calc(50vw - var(--h)*.5);bottom:auto;top:calc(var(--bar) + 35svh)}
+  @media(max-height:720px){.name{font-size:9.5svh;top:calc(var(--bar) + 3svh)}.guy{--h:33svh;top:calc(var(--bar) + 29svh)}}
+}
+.yellow{background:var(--y)}.wide{grid-template-columns:minmax(0,1fr)}.wide .txt{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(36px,6vw,104px)}.wide h2{grid-column:1/-1}.wide .txt p+p{margin:0}.wide .crop,.four .crop{border:5px solid var(--ink)}
+.four{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2vw,32px);margin-top:clamp(32px,4vw,64px)}.four .crop{border-color:#fff}.turns>.after{margin-top:1.6em}
+@media(max-width:900px){.wide .txt{grid-template-columns:1fr;gap:.85em}.wide .crop{--ar:2.6!important;--z:1.56!important}}
+@media(max-width:900px){.stack .was{width:auto!important}.stack .crop{--z:2.2!important;--ar:13!important}}
+</style>
+</head>
+<body style="--site:'globaldesk.news'">
+<a class="skip" href="#job">Skip to the story</a>
+<header class="bar">
+  <a href="https://massive-designs.com/"><img src="https://massive-designs.com/img/logo/logo.png" alt="Massive Designs home"></a>
+  <nav aria-label="Main" id="links">
+    <a href="https://massive-designs.com/">Home</a><a href="https://massive-designs.com/about/">About</a><a href="https://massive-designs.com/services/">Services</a><a href="./#websites" aria-current="true">Projects</a><a href="https://massive-designs.com/packages/">Packages</a><a href="https://massive-designs.com/contact/">Contact</a><a href="https://news.massive-designs.com/">Blogs</a><a href="https://massive-designs.com/areas-we-serve/">Areas We Serve</a><a href="https://massive-designs.com/website-audit/">Website Audit</a>
+  </nav>
+  <a class="go" href="https://massive-designs.com/contact/">Get a free design</a>
+  <details class="menu"><summary>Menu</summary></details>
+</header>
+
+<main>
+<div class="story" id="story" data-pre=".26" style="--long:860vh"><div class="stage">
+  <div class="first" id="first">
+    <div class="scene" id="scene">
+      <h1 class="name" aria-label="GlobalDesk News"><span aria-hidden="true">Global</span><span aria-hidden="true">Desk</span><span aria-hidden="true">News</span></h1>
+      <svg class="guy" viewBox="0 0 900 900" role="img" aria-label="A tear-off calendar that stops at December 31, payday">
+        <polygon id="hole" data-fill="450,500,700,660" points="90,150 810,150 810,850 90,850" fill="#ffe500"/>
+        <text x="450" y="236" font-size="62" fill="#0a2a5c">THURSDAY</text><text x="450" y="650" font-size="430" fill="#0a2a5c">31</text><text x="450" y="790" font-size="118" fill="#0a2a5c">PAYDAY</text>
+        <g class="sheet" id="d30"><rect x="90" y="150" width="720" height="700" fill="#fff"/><path fill="#d9dee8" d="M90 838H810V850H90Z"/><text x="450" y="236" font-size="62" fill="#0a2a5c">WEDNESDAY</text><text x="450" y="730" font-size="470" fill="#0a2a5c">30</text></g>
+        <g class="sheet" id="d29"><rect x="90" y="150" width="720" height="700" fill="#fff"/><path fill="#d9dee8" d="M90 838H810V850H90Z"/><text x="450" y="236" font-size="62" fill="#0a2a5c">TUESDAY</text><text x="450" y="730" font-size="470" fill="#0a2a5c">29</text></g>
+        <g class="sheet" id="d28"><rect x="90" y="150" width="720" height="700" fill="#fff"/><path fill="#d9dee8" d="M90 838H810V850H90Z"/><text x="450" y="236" font-size="62" fill="#0a2a5c">MONDAY</text><text x="450" y="730" font-size="470" fill="#0a2a5c">28</text></g>
+        <rect x="66" y="30" width="768" height="128" fill="#0b0c0a"/><text x="450" y="121" font-size="76" fill="#fff">DECEMBER</text>
+        <g fill="#c9d2e2"><rect x="206" y="0" width="34" height="74"/><rect x="660" y="0" width="34" height="74"/></g>
+      </svg>
+    </div>
+    <div class="intro" id="intro">
+      <p>Payment dates for Social Security, SSI, VA benefits and SNAP.</p>
+      <div class="acts"><a class="btn" href="https://globaldesk.news/" target="_blank" rel="nofollow noopener">Visit the site</a><a class="btn" href="./#websites">All websites</a></div>
+    </div>
+  </div>
+  <!-- data-d / data-m: where the camera looks on desktop / phone: from x,y,zoom to x,y,zoom (fractions of the picture) -->
+  <section class="view" data-d=".3,0,1.1 .3,.3,1.5" data-m=".5,0,1 .5,.4,1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/globaldesk/phone-dates.jpg"><img src="img/globaldesk/desk-dates.jpg" alt="December 2026 payment schedule: who gets paid and on which day"></picture>
+    <div class="cap"><div class="say">When do I get paid?</div><p>Who gets paid on the left, the day on the right. In date order.</p></div></section>
+  <section class="view" data-d=".3,0,1.1 .3,.4,1.45" data-m=".5,0,1 .5,.3,1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/globaldesk/phone-calendar.jpg"><img src="img/globaldesk/desk-calendar.jpg" alt="A month calendar with payment days marked in navy and gold"></picture>
+    <div class="cap"><div class="say">Or just look.</div><p>The same dates on a month calendar. Each program has its own colour.</p></div></section>
+  <section class="view" data-d=".5,0,1 .5,.1,1.04" data-m=".5,0,1 .5,.6,1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/globaldesk/phone-calc.jpg"><img src="img/globaldesk/desk-calc.jpg" alt="VA disability calculator with two clear steps: ratings and dependents"></picture>
+    <div class="cap"><div class="say">And how much?</div><p>Veterans add their ratings and family. The calculator works out the monthly pay.</p></div></section>
+</div></div>
+
+<section class="work tell paper" id="job"><div class="txt"><h2>When does my money arrive?</h2><p>GlobalDesk is about payment dates: Social Security, SSI, VA benefits and SNAP. People come back every month with that one question.</p><p>Many of them are older, and the answer matters. It’s rent, or groceries.</p></div>
+  <figure class="crop" style="--z:2;--x:0.03;--y:0.06;--d:0.02;--ar:1.15"><img loading="lazy" src="img/globaldesk/desk-dates.jpg" alt="The December 2026 payment schedule, who gets paid and on which day"></figure>
+  <dl class="facts"><div><dt>Site</dt><dd>GlobalDesk News</dd></div><div><dt>About</dt><dd>U.S. benefit payment dates</dd></div><div><dt>What we made</dt><dd>Home page refresh</dd></div></dl></section>
+
+<section class="work brief paper"><div class="txt"><h2>The brief.</h2><p>GlobalDesk had changed its subject from general news to benefit payment dates, but the home page hadn’t caught up.</p><p>The job was to point the whole page at one question, when does my money arrive, for readers who are often older and need a plain answer.</p></div>
+  <div><h3>What we did</h3><dl class="swaps"><div><dt>Concepts</dt><dd>Four full designs drawn and tested against the old page</dd></div><div><dt>Planning</dt><dd>Tools before news</dd></div><div><dt>Schedule</dt><dd>Payment dates in date order, plus a month calendar with a colour per program</dd></div><div><dt>Calculator</dt><dd>VA pay worked out from rating and family</dd></div><div><dt>Design</dt><dd>The layout readers knew, tidied up</dd></div><div><dt>Phones</dt><dd>Dates and calendar readable on a small screen</dd></div></dl></div></section>
+
+<section class="work tell yellow wide"><div class="txt"><h2>A snake next to the pay dates.</h2><p>It started as a general news site: sport, crime, weather, famous people. A small site can’t beat the big papers at that. The one post that did well was about Social Security, so the subject changed to payment dates.</p><p>The home page hadn’t caught up. In December 2026, a story about a snake in a football helmet sat right beside the payment schedule.</p></div>
+  <figure class="crop" style="--z:1;--x:0;--y:0;--d:0;--ar:4.1"><img loading="lazy" src="img/globaldesk/was-latest.jpg" alt="The old home page: a story about a snake in a football helmet beside the Social Security payment schedule"></figure></section>
+
+<section class="work turns own"><h2>Four designs we didn’t use.</h2><p>We drew a stamped calendar, an arrivals board, a year on a ribbon and one very calm page. They were good to look at, and harder to follow than the page we already had.</p>
+  <div class="four"><figure class="crop" style="--z:1;--x:0;--y:0;--d:0;--ar:1.6"><img loading="lazy" src="img/globaldesk/idea-1.jpg" alt="Concept one: a stamped calendar"></figure><figure class="crop" style="--z:1;--x:0;--y:0;--d:0;--ar:1.6"><img loading="lazy" src="img/globaldesk/idea-2.jpg" alt="Concept two: a dark arrivals board"></figure><figure class="crop" style="--z:1;--x:0;--y:0;--d:0;--ar:1.6"><img loading="lazy" src="img/globaldesk/idea-3.jpg" alt="Concept three: a year of dates on a ribbon"></figure><figure class="crop" style="--z:1;--x:0;--y:0;--d:0;--ar:1.6"><img loading="lazy" src="img/globaldesk/idea-4.jpg" alt="Concept four: one calm question and answer"></figure></div>
+  <p class="after">So we changed the plan. This is a refresh, not a redesign: the layout readers knew, with everything on it pointed at one question.</p></section>
+
+<section class="work pairs paper"><h2>What we fixed.</h2><p>Same house, tidied for one visitor.</p>
+  <div class="pairtxt"><h3>Tools before news.</h3><p>General news came off the home page. In their place: this month’s dates, a box to look up your own, and a quick VA estimate you can tap.</p></div>
+  <div class="ba"><figure class="was"><figcaption>Before</figcaption><figure class="crop" style="--z:1;--x:0;--y:0;--d:0;--ar:2.6"><img loading="lazy" src="img/globaldesk/was-home.jpg" alt="The old home page, with court and weather news beside the payment schedule"></figure></figure><figure><figcaption>After</figcaption><figure class="crop" style="--z:1;--x:0;--y:0.02;--d:0.02;--ar:1.6"><img loading="lazy" src="img/globaldesk/desk-tools.jpg" alt="The refreshed home page with a VA calculator and the December payment schedule"></figure></figure></div>
+  <div class="pairtxt"><h3>A menu that says what you get.</h3><p>“More news” became the names on people’s payments: VA Benefits, SNAP &amp; EBT, Medicare.</p></div>
+  <div class="ba stack"><figure class="was"><figcaption>Before</figcaption><figure class="crop" style="--z:1.6;--x:0;--y:0;--d:0;--ar:18"><img loading="lazy" src="img/globaldesk/was-menu.jpg" alt="The old menu: Home, Social Security and SSI, More News, About, Contact"></figure></figure><figure><figcaption>After</figcaption><figure class="crop" style="--z:1.6;--x:0;--y:0;--d:0;--ar:18"><img loading="lazy" src="img/globaldesk/now-menu.jpg" alt="The new menu: Home, Social Security and SSI, VA Benefits, SNAP and EBT, Medicare, Tools, About"></figure></figure></div>
+  <dl class="swaps"><div><dt>Dates in different styles</dt><dd>One style everywhere: Wed, Dec 16</dd></div><div><dt>The next pay date looked like all the others</dt><dd>It’s highlighted</dd></div><div><dt>Every weight of two web fonts loaded first</dt><dd>Only the site’s own font files</dd></div></dl></section>
+
+<section class="work pocket"><div><h2>Quick, and calm.</h2><p>Open it, find your line, read the day. The phone home page scored 98 out of 100 in Google’s PageSpeed lab test on December 13, 2026. It was 90 before that day’s speed work.</p><a class="btn" href="https://globaldesk.news/" target="_blank" rel="nofollow noopener">Visit the site</a></div>
+  <div class="phones"><img loading="lazy" src="img/globaldesk/phone-dates.jpg" alt="Payment dates on a phone"><img loading="lazy" src="img/globaldesk/phone-calendar.jpg" alt="Payment calendar on a phone"><img loading="lazy" src="img/globaldesk/phone-calc.jpg" alt="VA calculator on a phone"></div></section>
+
+<a class="more" href="./#websites"><span>Back to</span> All websites</a>
+<section class="work lime end"><h2>Your first design is on us.</h2>
+  <div class="acts"><a class="btn" href="https://massive-designs.com/contact/">Get my free design</a><a class="btn alt" href="tel:+17869364483">+1 786 936 4483</a></div>
+  <small>New clients only. One complimentary design concept.</small></section>
+</main>
+<footer style="background:var(--ink)">
+  <div>Texas, United States<br><a href="tel:+17869364483">+1 786 936 4483</a></div>
+  <nav aria-label="Footer"><a href="https://massive-designs.com/privacy-policy/">Privacy Policy</a><a href="https://massive-designs.com/terms-conditions/">Terms and Conditions</a></nav>
+  <div>© 2020-2026 Massive Designs. All rights reserved.</div>
+</footer>
+
+<script>
+/* one day tears off after another until payday */
+window.scene=q=>[28,29,30].forEach((d,i)=>{const t=seg(q,.04+i*.3,.4+i*.3),e=t*t;document.querySelector('#d'+d).setAttribute('transform',`translate(${(i%2?-1:1)*e*260} ${e*1500}) rotate(${(i%2?-1:1)*e*38} 450 150)`)});
+</script>
+<script src="case.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Top Notch Drywall and Painting Website - Massive Designs</title>
+<link rel="canonical" href="https://massive-designs.com/projects/top-notch.html">
+<meta name="description" content="How Massive Designs built the Top Notch Drywall and Painting website: one strong green, a paint roller under the headings and a quote form with five boxes.">
+<link rel="icon" href="https://massive-designs.com/img/logo/logo.png">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="case.css">
+<style>
+/* the client's own colours: strong green, black and the pale lavender behind their cards */
+:root{--c:#e9e7f4;--green:#2f6b00;--t:var(--ink);--page:#fff}
+.guy{--h:min(calc(100svh - var(--bar)),56vw);height:var(--h);width:var(--h);right:-1.4vw;top:var(--bar);bottom:auto}
+.name{font-size:min(10vw,20vh);line-height:.92}
+.intro p{color:var(--ink)}
+.own{--on:var(--ink)}
+.green,.pocket{background:var(--green);color:#fff}
+.work.extra{background:#fff;padding-bottom:0;padding-left:0;padding-right:0}.extra h2,.extra>p{padding:0 var(--pad)}.extra>p{max-width:calc(26em + 2*var(--pad))}
+/* one wall, four stages of the job */
+.wall{list-style:none;padding:0;margin:clamp(28px,4vw,60px) 0 0;display:grid;grid-template-columns:repeat(4,1fr)}
+.wall svg{display:block;width:100%;height:clamp(230px,31vw,520px)}
+.wall b{display:block;font:var(--fat) clamp(22px,2.4vw,40px)/1.05 var(--font);letter-spacing:var(--tight);padding:18px 16px 4px var(--pad)}
+.wall p{padding:0 16px clamp(28px,3vw,48px) var(--pad);font-size:clamp(17px,1.35vw,20px);line-height:1.4}
+.wall .coat{transform-origin:0 0}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.wall{view-timeline:--wall}.wall .coat{animation:coat linear both;animation-timeline:--wall;animation-range:entry 60% cover 58%}.wall .nap{animation:nap linear both;animation-timeline:--wall;animation-range:entry 60% cover 58%}}}
+@keyframes coat{from{transform:scaleY(.04)}}@keyframes nap{from{transform:translateY(-440px)}}
+@media(max-width:900px){.wall{grid-template-columns:1fr 1fr}.wall svg{height:clamp(200px,52vw,400px)}}
+@media(max-width:700px),(max-aspect-ratio:4/5){
+  .name{font-size:min(19.5vw,12vh)}
+  .guy{--h:min(98vw,46svh);right:calc(50vw - var(--h)*.5);top:calc(var(--bar) + min(19.5vw,12vh)*2.76 + 8svh)}
+  @media(min-width:701px){.guy{--h:41svh}}
+  @media(max-height:720px){.guy{--h:35svh;top:calc(var(--bar) + min(19.5vw,12vh)*2.76 + 6.6svh)}}
+  .guy{clip-path:inset(-10% -10% 0)}
+}
+</style>
+</head>
+<body style="--site:'topnotchdrywallandpainting.com'">
+<a class="skip" href="#job">Skip to the story</a>
+<header class="bar">
+  <a href="https://massive-designs.com/"><img src="https://massive-designs.com/img/logo/logo.png" alt="Massive Designs home"></a>
+  <nav aria-label="Main" id="links">
+    <a href="https://massive-designs.com/">Home</a><a href="https://massive-designs.com/about/">About</a><a href="https://massive-designs.com/services/">Services</a><a href="./#websites" aria-current="true">Projects</a><a href="https://massive-designs.com/packages/">Packages</a><a href="https://massive-designs.com/contact/">Contact</a><a href="https://news.massive-designs.com/">Blogs</a><a href="https://massive-designs.com/areas-we-serve/">Areas We Serve</a><a href="https://massive-designs.com/website-audit/">Website Audit</a>
+  </nav>
+  <a class="go" href="https://massive-designs.com/contact/">Get a free design</a>
+  <details class="menu"><summary>Menu</summary></details>
+</header>
+
+<main>
+<div class="story" id="story" data-pre=".2" style="--long:840vh"><div class="stage">
+  <div class="first" id="first">
+    <div class="scene" id="scene">
+      <h1 class="name" aria-label="Top Notch Drywall &amp; Painting"><span aria-hidden="true">Top Notch</span><span aria-hidden="true">Drywall &amp;</span><span aria-hidden="true">Painting</span></h1>
+      <svg class="guy" viewBox="0 0 1000 1000" role="img" aria-label="A paint roller pulling a wide green stripe down a bare wall">
+        <g id="paint"><path id="hole" data-fill="500,320,590,590" fill="#2f6b00" d="M193.5 85 Q196 40 213 28 Q230 16 280 18 Q330 20 380 15 Q430 10 475 13 Q520 16 570 12.5 Q620 9 660 12.5 Q700 16 736 15 Q772 14 789 27 Q806 40 808 85 Q810 130 807 180 Q804 230 806.5 280 Q809 330 806 385 Q803 440 805.5 500 Q808 560 807 615 L806 670 L500 670 L194 670 L192 615 Q190 560 193.5 500 Q197 440 194 385 Q191 330 194 280 Q197 230 194 180 Q191 130 193.5 85Z"/></g>
+        <g id="roller"><path fill="none" stroke="#0b0c0a" stroke-width="24" stroke-linejoin="round" d="M836 690H912V838H500V930"/><path fill="#0b0c0a" d="M472 905H528L536 1500H464Z"/><path fill="#b5f652" d="M472 905H528L530 948H470Z"/>
+          <rect x="164" y="618" width="672" height="144" fill="#3f8a06"/><g clip-path="url(#roll)"><path id="nap" stroke="#2f6b00" stroke-width="9" d="M164 540H836M164 576H836M164 612H836M164 648H836M164 684H836M164 720H836M164 756H836M164 792H836"/></g>
+          <path fill="#0b0c0a" d="M146 630H168V750H146ZM832 630H854V750H832Z"/></g>
+        <clipPath id="roll"><rect x="164" y="618" width="672" height="144"/></clipPath>
+      </svg>
+    </div>
+    <div class="intro" id="intro">
+      <p>Walls fixed and painted in Peoria, Illinois.</p>
+      <div class="acts"><a class="btn" href="https://topnotchdrywallandpainting.com/" target="_blank" rel="nofollow noopener">Visit the site</a><a class="btn" href="./#websites">All websites</a></div>
+    </div>
+  </div>
+  <!-- data-d / data-m: where the camera looks on desktop / phone: from x,y,zoom to x,y,zoom (fractions of the picture) -->
+  <section class="view" data-d=".5,.5,1 .66,.55,1.14" data-m=".5,0,1 .5,.75,1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/top-notch/tall-top.jpg"><img src="img/top-notch/desk-top.jpg" alt="Home page: expert drywall and painting services in Peoria, with a green free quote form"></picture>
+    <div class="cap"><div class="say">Call, or just ask.</div><p>The phone number and the free quote form come before anything else.</p></div></section>
+  <section class="view" data-d=".5,0,1 .5,.35,1.06" data-m=".5,0,1 .5,.6,1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/top-notch/tall-services.jpg"><img src="img/top-notch/desk-services.jpg" alt="Service cards: interior painting, exterior painting, drywall remodels and drywall patches"></picture>
+    <div class="cap"><div class="say">Pick your job.</div><p>Every card opens a page about that job only.</p></div></section>
+  <section class="view" data-d=".5,.4,1 .7,.35,1.14" data-m=".5,0,1 .5,1,1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/top-notch/tall-process.jpg"><img src="img/top-notch/desk-process.jpg" alt="Four steps: preparation, drywall and painting, inspection, cleanup"></picture>
+    <div class="cap"><div class="say">The sofa goes back.</div><p>Step four of four: they clean up and put your furniture back in place.</p></div></section>
+</div></div>
+
+<section class="work tell paper" id="job"><div class="txt"><h2>There’s a hole in the wall.</h2><p>A door handle went through the drywall. Or the old wallpaper has to go. Or the basement is still bare studs.</p><p>Top Notch does all of that around Peoria, Illinois, and paints the wall when it’s ready. The website had to work for the tiny patch and for the whole basement.</p></div>
+  <figure class="crop" style="--z:1.02;--x:0.01;--y:0.01;--d:0;--ar:1.55"><img loading="lazy" src="img/top-notch/desk-top.jpg" alt="The home page headline beside the green quote form"></figure>
+  <dl class="facts"><div><dt>Client</dt><dd>Top Notch Drywall and Painting</dd></div><div><dt>Based in</dt><dd>Peoria, Illinois</dd></div><div><dt>What we made</dt><dd>Website</dd></div></dl></section>
+
+<section class="work brief paper"><div class="txt"><h2>The brief.</h2><p>Top Notch needed one site for the small patch and the whole basement.</p><p>Homeowners worry about dust on the sofa and bills that grow, so the site had to answer that before showing finished rooms.</p></div>
+  <div><h3>What we did</h3><dl class="swaps"><div><dt>Contact</dt><dd>The phone number and quote form come first</dd></div><div><dt>Planning</dt><dd>A page for each job</dd></div><div><dt>Process</dt><dd>Four steps, ending with the furniture back in place</dd></div><div><dt>Branding</dt><dd>A paint roller, taken from the brush in the logo</dd></div><div><dt>Design</dt><dd>White and pale lavender, with one deep green</dd></div><div><dt>Phones</dt><dd>Call and quote stay at the top</dd></div></dl></div></section>
+
+<section class="work tell green flip"><div class="txt"><h2>What about my carpet?</h2><p>Painting websites love a perfect living room. That’s nice, but it’s somebody else’s house. You’re thinking about dust on your sofa, and a bill that keeps growing.</p><p>So the site answers those two early. Floors and furniture get covered before work starts. The quote is free, with “no hidden charges”.</p></div>
+  <figure class="crop" style="--z:1.95;--x:0.035;--y:0.34;--d:0.02;--ar:1.3"><img loading="lazy" src="img/top-notch/desk-why.jpg" alt="Four promises, including free estimates and a clean work area"></figure></section>
+
+<section class="work tell own"><div class="txt"><h2>One strong color.</h2><p>A new coat of paint looks best on a plain wall, so we treated the pages the same way. They’re white and pale lavender, and then one deep green goes on top.</p><p>The logo has a paintbrush in it. We gave the pages a roller. It sits on the line under the main headings, and it follows you from page to page.</p></div>
+  <figure class="crop shape" style="--z:3.4;--x:0.57;--y:0.148;--d:0.004"><img loading="lazy" src="img/top-notch/desk-rooms.jpg" alt="A room with taped drywall seams, cut in the shape of a stripe of paint"></figure></section>
+
+<section class="work extra"><h2>What’s behind the paint.</h2><p>Most of the job is gone by the time you see the color.</p>
+  <ul class="wall"><li><svg viewBox="0 0 400 520" preserveAspectRatio="none" aria-hidden="true"><path fill="#35322c" d="M0 0H400V520H0Z"/><path fill="#c79d62" d="M0 0H400V34H0ZM0 486H400V520H0ZM24 34H70V486H24ZM176 34H222V486H176ZM328 34H374V486H328Z"/><path fill="#a97f47" d="M70 34H80V486H70ZM222 34H232V486H222ZM374 34H384V486H374Z"/></svg><b>Bare</b><p>Wooden studs. A basement often starts here.</p></li><li><svg viewBox="0 0 400 520" preserveAspectRatio="none" aria-hidden="true"><path fill="#cbc8d8" d="M0 0H400V520H0Z"/><path stroke="#a9a6ba" stroke-width="4" fill="none" d="M0 260H400M200 0V260M90 260V520M310 260V520"/><g fill="#8d8aa0"><circle cx="28" cy="40" r="5"/><circle cx="28" cy="130" r="5"/><circle cx="28" cy="220" r="5"/><circle cx="172" cy="40" r="5"/><circle cx="172" cy="130" r="5"/><circle cx="172" cy="220" r="5"/><circle cx="228" cy="40" r="5"/><circle cx="228" cy="130" r="5"/><circle cx="228" cy="220" r="5"/><circle cx="372" cy="40" r="5"/><circle cx="372" cy="130" r="5"/><circle cx="372" cy="220" r="5"/><circle cx="64" cy="300" r="5"/><circle cx="64" cy="390" r="5"/><circle cx="64" cy="480" r="5"/><circle cx="116" cy="300" r="5"/><circle cx="116" cy="390" r="5"/><circle cx="116" cy="480" r="5"/><circle cx="284" cy="300" r="5"/><circle cx="284" cy="390" r="5"/><circle cx="284" cy="480" r="5"/><circle cx="336" cy="300" r="5"/><circle cx="336" cy="390" r="5"/><circle cx="336" cy="480" r="5"/></g></svg><b>Boarded</b><p>Drywall goes up, one screw after another.</p></li><li><svg viewBox="0 0 400 520" preserveAspectRatio="none" aria-hidden="true"><path fill="#cbc8d8" d="M0 0H400V520H0Z"/><path stroke="#f7f6fb" stroke-width="40" stroke-linecap="round" fill="none" d="M-20 260H420M200 -20V240M90 280V540M310 280V540"/><g fill="#f7f6fb"><circle cx="28" cy="40" r="15"/><circle cx="28" cy="130" r="15"/><circle cx="28" cy="220" r="15"/><circle cx="172" cy="40" r="15"/><circle cx="172" cy="130" r="15"/><circle cx="172" cy="220" r="15"/><circle cx="228" cy="40" r="15"/><circle cx="228" cy="130" r="15"/><circle cx="228" cy="220" r="15"/><circle cx="372" cy="40" r="15"/><circle cx="372" cy="130" r="15"/><circle cx="372" cy="220" r="15"/><circle cx="64" cy="300" r="15"/><circle cx="64" cy="390" r="15"/><circle cx="64" cy="480" r="15"/><circle cx="116" cy="300" r="15"/><circle cx="116" cy="390" r="15"/><circle cx="116" cy="480" r="15"/><circle cx="284" cy="300" r="15"/><circle cx="284" cy="390" r="15"/><circle cx="284" cy="480" r="15"/><circle cx="336" cy="300" r="15"/><circle cx="336" cy="390" r="15"/><circle cx="336" cy="480" r="15"/></g></svg><b>Patched</b><p>Tape and filler hide the seams and the holes.</p></li><li><svg viewBox="0 0 400 520" preserveAspectRatio="none" aria-hidden="true"><path fill="#f7f6fb" d="M0 0H400V520H0Z"/><path class="coat" fill="#2f6b00" d="M0 0H400V462H0Z"/><g class="nap"><path fill="#3f8a06" d="M10 430H390V500H10Z"/><path fill="#0b0c0a" d="M0 438H12V492H0ZM388 438H400V492H388Z"/></g></svg><b>Painted</b><p>The only part most people will ever see.</p></li></ul></section>
+
+<section class="work turns paper"><h2>Now look at the site.</h2>
+  <div class="turn"><figure class="crop" style="--z:1.18;--x:0.05;--y:0.13;--d:0.02"><img loading="lazy" src="img/top-notch/desk-gallery.jpg" alt="Gallery photos of ceilings and rooms half way through the work"></figure><div class="note"><h3>Rooms with dust in them.</h3><p>The gallery shows tape, bare floors and paint buckets. You can see how they work, not only how it ends.</p></div></div>
+  <div class="turn"><figure class="crop" style="--z:2.1;--x:0.49;--y:0.34;--d:0.02"><img loading="lazy" src="img/top-notch/desk-top.jpg" alt="The green quote form with five fields"></figure><div class="note"><h3>Five small boxes.</h3><p>Name, phone, which job, start date, zip code. That’s the whole quote form.</p></div></div>
+  <div class="turn"><figure class="crop" style="--z:2.2;--x:0.38;--y:0.1;--d:0.02"><img loading="lazy" src="img/top-notch/desk-process.jpg" alt="The heading Our Work Process with a small green paint roller on the line under it"></figure><div class="note"><h3>There’s the roller.</h3><p>It marks where a new part begins, so a long page never feels like one long wall.</p></div></div></section>
+
+<section class="work pocket"><div><h2>Small hole? Still call.</h2><p>A patch gets its own page, just like a full basement. You can read about your job, look through the photos, then call or send the form.</p><p>On a phone, the number is the first big button you see.</p><a class="btn" href="https://topnotchdrywallandpainting.com/" target="_blank" rel="nofollow noopener">Visit the site</a></div>
+  <div class="phones"><img loading="lazy" src="img/top-notch/phone-top.jpg" alt="Home page on a phone"><img loading="lazy" src="img/top-notch/phone-services.jpg" alt="The services on a phone"><img loading="lazy" src="img/top-notch/phone-process.jpg" alt="The steps on a phone"></div></section>
+
+<a class="more" href="./#websites"><span>Back to</span> All websites</a>
+<section class="work lime end"><h2>Your first design is on us.</h2>
+  <div class="acts"><a class="btn" href="https://massive-designs.com/contact/">Get my free design</a><a class="btn alt" href="tel:+17869364483">+1 786 936 4483</a></div>
+  <small>New clients only. One complimentary design concept.</small></section>
+</main>
+<footer style="background:var(--ink)">
+  <div>Texas, United States<br><a href="tel:+17869364483">+1 786 936 4483</a></div>
+  <nav aria-label="Footer"><a href="https://massive-designs.com/privacy-policy/">Privacy Policy</a><a href="https://massive-designs.com/terms-conditions/">Terms and Conditions</a></nav>
+  <div>© 2020-2026 Massive Designs. All rights reserved.</div>
+</footer>
+
+<script>
+/* the roller pulls the paint down the wall */
+{const T=$=>document.getElementById($),paint=T('paint'),roller=T('roller'),nap=T('nap');paint.style.transformOrigin='500px 12px';
+window.scene=q=>{const y=(q-1)*520;roller.style.transform=`translateY(${y}px)`;nap.style.transform=`translateY(${((y*1.4)%36+36)%36}px)`;paint.style.transform=`scaleY(${(678+y)/678})`}}
+</script>
+<script src="case.js"></script>
+</body>
+</html>

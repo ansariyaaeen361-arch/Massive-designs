@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Airlex Fast Services Website - Massive Designs</title>
+<link rel="canonical" href="https://massive-designs.com/projects/airlex.html">
+<meta name="description" content="How Massive Designs built the Airlex Fast Services website: five trades on the first screen, the certifications next, and one yellow button for a free estimate.">
+<link rel="icon" href="https://massive-designs.com/img/logo/logo.png">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="case.css">
+<style>
+/* the client's own colours: deep navy, sky blue headings, yellow buttons; the object is a wall vent whose blades open */
+:root{--c:#0b2a63;--t:#fff;--sky:#1d8fe1;--sun:#f7c600;--page:#f4f7fc;--fs:min(8.4vw,15.5vh);--top:calc(var(--bar) + 5vh + var(--fs)*1.8 + 6svh)}
+.name{font-size:var(--fs);line-height:.9}.name br{display:none}
+.guy{--h:calc(100svh - var(--top) - 196px);height:var(--h);width:calc(var(--h)*2.5);left:calc(60vw - var(--h)*1.25);top:var(--top)}
+.slat,#breeze path{transform-box:fill-box;transform-origin:center}.slat{transform:scaleY(.16)}
+.intro{max-width:800px}.intro p{color:#fff}
+.navy,.pocket{background:var(--c);color:#fff}
+.own{--c:var(--sun);--on:#0b2a63}
+.work.extra{background:var(--page);color:var(--c)}
+/* three trades, one dial each: the needle swings to its own setting */
+.dials{list-style:none;padding:0;margin:clamp(28px,4vw,60px) 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,48px)}
+.dials li{border-top:4px solid var(--c);padding-top:clamp(16px,2vw,28px)}
+.dials svg{width:min(100%,220px);display:block;margin-bottom:14px}
+.dials b{display:block;font:var(--fat) clamp(26px,2.8vw,46px)/1 var(--font);letter-spacing:var(--tight);margin-bottom:.4em}
+.dials p{margin:0;font-size:clamp(18px,1.4vw,22px);line-height:1.4}
+.dials .needle{transform-box:view-box;transform-origin:100px 100px;rotate:var(--to)}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.dials svg{view-timeline:--dial}.dials .needle{animation:swing ease-out both;animation-timeline:--dial;animation-range:cover 12% cover 50%}}}
+@keyframes swing{from{rotate:-80deg}}
+@media(max-width:900px){.dials{grid-template-columns:1fr}}
+@media(max-width:700px),(max-aspect-ratio:4/5){
+  :root{--fs:min(14.6vw,11vh);--top:calc(var(--bar) + 5vh + var(--fs)*2.7 + 10svh)}.name br{display:inline}
+  .guy{--h:min(28svh,46vw);left:calc(50vw - var(--h)*1.25)}
+  @media(max-height:720px){.guy{--h:21svh}:root{--top:calc(var(--bar) + 5vh + var(--fs)*2.7 + 6svh)}}
+}
+</style>
+</head>
+<body style="--site:'airlexfastservicesllc.com'">
+<a class="skip" href="#job">Skip to the story</a>
+<header class="bar">
+  <a href="https://massive-designs.com/"><img src="https://massive-designs.com/img/logo/logo.png" alt="Massive Designs home"></a>
+  <nav aria-label="Main" id="links">
+    <a href="https://massive-designs.com/">Home</a><a href="https://massive-designs.com/about/">About</a><a href="https://massive-designs.com/services/">Services</a><a href="./#websites" aria-current="true">Projects</a><a href="https://massive-designs.com/packages/">Packages</a><a href="https://massive-designs.com/contact/">Contact</a><a href="https://news.massive-designs.com/">Blogs</a><a href="https://massive-designs.com/areas-we-serve/">Areas We Serve</a><a href="https://massive-designs.com/website-audit/">Website Audit</a>
+  </nav>
+  <a class="go" href="https://massive-designs.com/contact/">Get a free design</a>
+  <details class="menu"><summary>Menu</summary></details>
+</header>
+
+<main>
+<div class="story" id="story" data-pre=".22" style="--long:640vh"><div class="stage">
+  <div class="first" id="first">
+    <div class="scene" id="scene">
+      <h1 class="name" aria-label="Airlex Fast Services"><span aria-hidden="true">Airlex Fast</span><span aria-hidden="true">Services</span></h1>
+      <svg class="guy" viewBox="0 0 1000 400" role="img" aria-label="A wall vent. Its blades turn open and cool air comes out">
+        <rect x="-3000" y="26" width="7000" height="348" fill="#e9eef6"/><rect x="110" y="34" width="780" height="332" rx="34" fill="#fff" stroke="#b9c6da" stroke-width="6"/>
+        <path id="hole" data-fill="500,200,660,220" fill="#0b2a63" d="M160 80H840V320H160Z"/>
+        <g id="slats"><rect class="slat" x="160" y="80" width="680" height="40" rx="6" fill="#d9e3f2"/><rect class="slat" x="160" y="120" width="680" height="40" rx="6" fill="#d9e3f2"/><rect class="slat" x="160" y="160" width="680" height="40" rx="6" fill="#d9e3f2"/><rect class="slat" x="160" y="200" width="680" height="40" rx="6" fill="#d9e3f2"/><rect class="slat" x="160" y="240" width="680" height="40" rx="6" fill="#d9e3f2"/><rect class="slat" x="160" y="280" width="680" height="40" rx="6" fill="#d9e3f2"/></g>
+        <g id="breeze" fill="none" stroke="#1d8fe1" stroke-width="8" stroke-linecap="round"><path d="M260 140q60-14 120 0t120 0"/><path d="M420 200q60-14 120 0t120 0"/><path d="M300 262q60-14 120 0t120 0"/></g>
+      </svg>
+    </div>
+    <div class="intro" id="intro">
+      <p>Heating, cooling, electrical and plumbing work across Georgia.</p>
+      <div class="acts"><a class="btn" href="https://airlexfastservicesllc.com/" target="_blank" rel="nofollow noopener">Visit the site</a><a class="btn" href="./#websites">All websites</a></div>
+    </div>
+  </div>
+  <!-- data-d / data-m: where the camera looks on desktop / phone: from x,y,zoom to x,y,zoom (fractions of the picture) -->
+  <section class="view" data-d=".5,.3,1 .5,.45,1.25" data-m=".5,0,1 .5,.25,1.08"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/airlex/phone-top.jpg"><img src="img/airlex/desk-top.jpg" alt="Home page: the company name on navy, with the list of services under it"></picture>
+    <div class="cap"><div class="say">Say it all at once.</div><p>Heating, cooling, wiring, pipes. The first screen lists every trade.</p></div></section>
+  <section class="view" data-d=".5,.2,1 .3,.15,1.35" data-m=".5,0,1 .5,.1,1.1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/airlex/phone-certs.jpg"><img src="img/airlex/desk-certs.jpg" alt="Certifications and guarantees: licensed, EPA certified, a one-year labor warranty"></picture>
+    <div class="cap"><div class="say">Then the paperwork.</div><p>Licensed, insured, EPA certified, one year on labor. Ticked off, one per line.</p></div></section>
+</div></div>
+
+<section class="work tell paper" id="job"><div class="txt"><h2>Who do you call?</h2><p>Airlex Fast Services puts in heating and cooling, ductwork, wiring and plumbing, for homes, businesses and new buildings around Marietta, Georgia.</p><p>Most people only look for a company like this when something has stopped working, or when a builder needs a crew next week. Either way, they want to know fast: do you do this job, and can I trust you with it?</p></div>
+  <figure class="crop" style="--z:2.1;--x:0.48;--y:0.46;--d:0.004;--ar:1.5"><img loading="lazy" src="img/airlex/desk-gallery.jpg" alt="Job photos: rooftop condensers, a crew in safety vests, ducts going into a new building"></figure>
+  <dl class="facts"><div><dt>Client</dt><dd>Airlex Fast Services LLC</dd></div><div><dt>Based in</dt><dd>Marietta, Georgia</dd></div><div><dt>What we made</dt><dd>Website</dd></div></dl></section>
+
+<section class="work brief paper"><div class="txt"><h2>The brief.</h2><p>Airlex needed one site that sells five trades at once: heating and cooling, ductwork, electrical, plumbing and mini splits.</p><p>Homeowners and builders both had to see in seconds that Airlex does their job, and is licensed to do it.</p></div>
+  <div><h3>What we did</h3><dl class="swaps"><div><dt>Planning</dt><dd>Every trade listed on the first screen</dd></div><div><dt>Trust</dt><dd>Licences, EPA certification and the labor warranty as a checklist</dd></div><div><dt>Brands</dt><dd>The equipment brands they install, in one row</dd></div><div><dt>Gallery</dt><dd>Job photos sorted by trade, with tabs</dd></div><div><dt>Design</dt><dd>Navy and sky blue, with yellow saved for the free estimate</dd></div><div><dt>Phones</dt><dd>The list of trades still comes first</dd></div></dl></div></section>
+
+<section class="work tell navy flip"><div class="txt"><h2>Five trades, one company.</h2><p>That’s the hard part. Airlex isn’t only an air conditioning firm. It also wires, plumbs, cleans ducts and fits mini splits.</p><p>So we didn’t hide the list three clicks deep. It’s on the first screen, under the name, one trade per line, on deep navy. Yellow is kept for the one button that matters: a free estimate.</p></div>
+  <figure class="crop" style="--z:1.6;--x:0.2;--y:0.28;--d:0.02"><img loading="lazy" src="img/airlex/desk-top.jpg" alt="The navy first screen with the company name and the list of services"></figure></section>
+
+<section class="work tell own"><div class="txt"><h2>Proof, then brands.</h2><p>Next come the checks a builder or a homeowner looks for: licensed and insured, EPA certified, a one-year labor warranty, work to local and national code.</p><p>Right under them are the brands they install, from Trane to Goodman. If your unit is one of those, you know they’ve handled it.</p></div>
+  <figure class="crop shape" style="--z:1.9;--x:0.02;--y:0.42;--d:0.005"><img loading="lazy" src="img/airlex/desk-brands.jpg" alt="The logos of the heating and cooling brands they install"></figure></section>
+
+<section class="work extra"><h2>Three trades, one call.</h2>
+  <ul class="dials"><li><svg viewBox="0 0 200 120" aria-hidden="true"><path d="M20 100a80 80 0 0 1 160 0" fill="none" stroke="#c7d3e6" stroke-width="16"/><path d="M20 100a80 80 0 0 1 160 0" fill="none" stroke="#1d8fe1" stroke-width="16" stroke-dasharray="63 300"/><path class="needle" style="--to:-45deg" d="M96 100L100 34L104 100Z" fill="#0b2a63"/><circle cx="100" cy="100" r="12" fill="#0b2a63"/></svg><b>Heating and cooling</b><p>New systems, replacements, ducts and mini splits.</p></li><li><svg viewBox="0 0 200 120" aria-hidden="true"><path d="M20 100a80 80 0 0 1 160 0" fill="none" stroke="#c7d3e6" stroke-width="16"/><path d="M20 100a80 80 0 0 1 160 0" fill="none" stroke="#1d8fe1" stroke-width="16" stroke-dasharray="126 300"/><path class="needle" style="--to:0deg" d="M96 100L100 34L104 100Z" fill="#0b2a63"/><circle cx="100" cy="100" r="12" fill="#0b2a63"/></svg><b>Electrical</b><p>Old units out, new ones wired up and tested.</p></li><li><svg viewBox="0 0 200 120" aria-hidden="true"><path d="M20 100a80 80 0 0 1 160 0" fill="none" stroke="#c7d3e6" stroke-width="16"/><path d="M20 100a80 80 0 0 1 160 0" fill="none" stroke="#1d8fe1" stroke-width="16" stroke-dasharray="188 300"/><path class="needle" style="--to:45deg" d="M96 100L100 34L104 100Z" fill="#0b2a63"/><circle cx="100" cy="100" r="12" fill="#0b2a63"/></svg><b>Plumbing</b><p>Drain lines, venting and copper line sets.</p></li></ul></section>
+
+<section class="work turns paper"><h2>Built for the job site.</h2>
+  <div class="turn"><figure class="crop" style="--z:1.5;--x:0.33;--y:0.31;--d:0.02"><img loading="lazy" src="img/airlex/desk-gallery.jpg" alt="A grid of job photos sorted by trade"></figure><div class="note"><h3>Real jobs, sorted.</h3><p>The gallery shows their own crews at work, with tabs for new construction, electrical, mini splits, plumbing and duct cleaning.</p></div></div>
+  <div class="turn"><figure class="crop" style="--z:1.45;--x:0.15;--y:0;--d:0"><img loading="lazy" src="img/airlex/desk-band.jpg" alt="Hot air, fast service, cold air: three comic heroes on the navy band"></figure><div class="note"><h3>Hot, fast, cold.</h3><p>A fire hero for heating, a speedster for fast service, an ice hero for cooling. Three words and three drawings say what Airlex does before you read a line.</p></div></div>
+  <div class="turn"><figure class="crop" style="--z:1.7;--x:0.41;--y:0.3;--d:0.02"><img loading="lazy" src="img/airlex/desk-why.jpg" alt="A checklist of reasons to choose Airlex"></figure><div class="note"><h3>Reasons, not slogans.</h3><p>Experienced on new builds and remodels, warranty on labor and equipment, clean installs.</p></div></div>
+  <div class="turn"><figure class="crop" style="--z:1.7;--x:0;--y:0.03;--d:0.02"><img loading="lazy" src="img/airlex/desk-certs.jpg" alt="The certifications list with yellow ticks"></figure><div class="note"><h3>Yellow means yes.</h3><p>The ticks and the estimate button share one colour, so your eye goes to what counts.</p></div></div></section>
+
+<section class="work pocket"><div><h2>Need it fixed or fitted?</h2><p>Pick the trade, check the paperwork, then ask for a free estimate. The phone number sits at the very top of every page.</p><p>On a phone the list of trades still comes first.</p><a class="btn" href="https://airlexfastservicesllc.com/" target="_blank" rel="nofollow noopener">Visit the site</a></div>
+  <div class="phones"><img loading="lazy" src="img/airlex/phone-top.jpg" alt="Home page on a phone with the company name and services"><img loading="lazy" src="img/airlex/tall-top.jpg" alt="The full list of trades on a phone"><img loading="lazy" src="img/airlex/phone-certs.jpg" alt="Certifications on a phone"></div></section>
+
+<a class="more" href="./#websites"><span>Back to</span> All websites</a>
+<section class="work lime end"><h2>Your first design is on us.</h2>
+  <div class="acts"><a class="btn" href="https://massive-designs.com/contact/">Get my free design</a><a class="btn alt" href="tel:+17869364483">+1 786 936 4483</a></div>
+  <small>New clients only. One complimentary design concept.</small></section>
+</main>
+<footer style="background:var(--ink)">
+  <div>Texas, United States<br><a href="tel:+17869364483">+1 786 936 4483</a></div>
+  <nav aria-label="Footer"><a href="https://massive-designs.com/privacy-policy/">Privacy Policy</a><a href="https://massive-designs.com/terms-conditions/">Terms and Conditions</a></nav>
+  <div>© 2020-2026 Massive Designs. All rights reserved.</div>
+</footer>
+
+<script>
+/* the vent's blades turn open and three breaths of air drift out */
+{const S=[...document.querySelectorAll('#slats .slat')],B=[...document.querySelectorAll('#breeze path')];
+window.scene=q=>{const o=Math.min(1,q*1.6);S.forEach((s,i)=>s.style.transform=`scaleY(${1-.84*Math.min(1,Math.max(0,o*1.4-i*.08))})`);B.forEach((b,i)=>{b.style.opacity=Math.max(0,o*1.5-.5);b.style.transform=`translateX(${(q*160+i*30)%120-40}px)`})}}
+</script>
+<script src="case.js"></script>
+</body>
+</html>

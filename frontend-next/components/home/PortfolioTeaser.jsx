@@ -4,14 +4,18 @@ import Reveal from '../motion/Reveal';
 
 const items = [
   {
-    image: '/img/home/port-img01.webp',
-    title: 'Creative Brand design',
+    image: '/img/home/work-happy-homes.webp',
+    imageAlt: 'Happy Homes website on a computer and a phone',
+    title: 'Happy Homes: see how we did it',
     category: 'Design, Development & Identity',
+    href: '/projects/happy-homes.html',
   },
   {
-    image: '/img/home/port-img02.webp',
-    title: 'Momentum Website design',
-    category: 'Design, Development & 3D Motion',
+    image: '/img/home/work-santos.webp',
+    imageAlt: 'Santos Landscape and Tree Service website on a computer and a phone',
+    title: 'Santos Landscape and Tree Service: see how we did it',
+    category: 'Website Design & Development',
+    href: '/projects/santos.html',
   },
 ];
 
@@ -28,11 +32,11 @@ export default function PortfolioTeaser() {
           </Reveal>
           <Reveal delay={0.1} className="lg:col-span-5">
             <p className="text-sm leading-relaxed text-white/50">
-              Our portfolio covers brand design, development, brand identity and creative web design with 3D motion
-              effects for clients across Texas and beyond.
+              Our website design portfolio covers brand design, development, brand identity and creative web design
+              with 3D motion effects for clients across Texas and beyond.
             </p>
             <Link
-              href="/projects"
+              href="/projects/"
               className="mt-6 inline-flex items-center gap-2 text-sm font-medium uppercase tracking-wide text-white transition-transform duration-300 hover:translate-x-1 hover:text-primary"
             >
               See More Work <HiArrowRight className="inline text-base" aria-hidden="true" />
@@ -43,10 +47,10 @@ export default function PortfolioTeaser() {
         <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2">
           {items.map((item, i) => (
             <Reveal key={item.title} delay={i * 0.1} y={36} className="group relative">
-              <Link href="/projects" className="keep-dark relative block aspect-[1345/1170] overflow-hidden rounded-3xl">
+              <a href={item.href} className="keep-dark relative block aspect-[1345/1170] overflow-hidden rounded-3xl">
                 <img
                   src={item.image}
-                  alt={item.title}
+                  alt={item.imageAlt}
                   className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/10 to-transparent" />
@@ -57,7 +61,7 @@ export default function PortfolioTeaser() {
                   <p className="text-xs uppercase tracking-wide text-primary">{item.category}</p>
                   <p className="mt-2 text-2xl text-white">{item.title}</p>
                 </div>
-              </Link>
+              </a>
             </Reveal>
           ))}
         </div>

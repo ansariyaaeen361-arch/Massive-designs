@@ -2,9 +2,9 @@ import Reveal from '../motion/Reveal';
 import Counter from '../motion/Counter';
 
 const stats = [
-  { value: 200, suffix: '+', label: 'Creative professionals' },
+  { value: 20, suffix: '', label: 'Team members' },
   { value: 5, suffix: '+', label: 'Years of experience' },
-  { value: 200, suffix: '+', label: 'Happy customers' },
+  { value: 147, suffix: '', label: 'Happy customers' },
   { value: 9, suffix: '', label: 'Texas cities served' },
 ];
 

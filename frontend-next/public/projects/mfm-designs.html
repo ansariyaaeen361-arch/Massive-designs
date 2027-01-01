@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>MFM Designs Website - Massive Designs</title>
+<link rel="canonical" href="https://massive-designs.com/projects/mfm-designs.html">
+<meta name="description" content="How Massive Designs built the MFM Designs website: comic book, manga and character art to order, with the artwork up front and a simple request form.">
+<link rel="icon" href="https://massive-designs.com/img/logo/logo.png">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="case.css">
+<style>
+/* the client's own colours: logo gold, comic blue, ink */
+:root{--c:#ffbd12;--c2:#0cabe4;--night:#20242e;--page:#20242e}
+.name{font-size:min(11.8vw,26vh)}
+.guy{--h:calc(88svh - var(--bar));height:var(--h);width:calc(var(--h)*1.18);right:-4vw;bottom:5svh}
+.rays{position:absolute;width:300vmax;height:300vmax;right:calc((88svh - var(--bar))*.59 - 4vw - 150vmax);top:calc(var(--bar) + (100svh - var(--bar))*.5 - 150vmax);background:repeating-conic-gradient(#ffbd12 0 5deg,#ffa200 5deg 10deg)}
+.intro{color:var(--ink)}
+
+.extra{background:var(--night);color:#fff}.extra h2{color:var(--c)}
+.strip{display:grid;grid-template-columns:1.15fr 1fr 1.15fr;gap:clamp(8px,1.1vw,16px);margin-top:clamp(32px,5vw,72px)}
+.strip svg{width:100%;height:clamp(260px,38vw,600px);display:block;background:#fff}
+.strip svg:nth-child(1){clip-path:polygon(0 0,100% 0,88% 100%,0 100%)}
+.strip svg:nth-child(2){clip-path:polygon(12% 0,100% 0,88% 100%,0 100%);margin:0 -8%;width:116%}
+.strip svg:nth-child(3){clip-path:polygon(12% 0,100% 0,100% 100%,0 100%)}
+.pocket{background:var(--c2);color:var(--ink)}
+@media(max-width:700px),(max-aspect-ratio:4/5){
+  .name{font-size:min(20vw,16vh)}
+  .guy{--h:min(50svh,100vw);right:calc(50vw - var(--h)*.59);bottom:auto;top:30svh}
+  .rays{right:calc(50vw - 150vmax);top:calc(30svh + min(50svh,100vw)*.5 - 150vmax)}
+  @media(max-height:720px){.guy{--h:42svh}.rays{top:calc(51svh - 150vmax)}}
+  .strip{grid-template-columns:1fr}.strip svg:nth-child(n){clip-path:none;margin:0;width:100%;height:78vw}
+}
+</style>
+</head>
+<body style="--site:'mfm-designs.com'">
+<a class="skip" href="#job">Skip to the story</a>
+<header class="bar">
+  <a href="https://massive-designs.com/"><img src="https://massive-designs.com/img/logo/logo.png" alt="Massive Designs home"></a>
+  <nav aria-label="Main" id="links">
+    <a href="https://massive-designs.com/">Home</a><a href="https://massive-designs.com/about/">About</a><a href="https://massive-designs.com/services/">Services</a><a href="./#websites" aria-current="true">Projects</a><a href="https://massive-designs.com/packages/">Packages</a><a href="https://massive-designs.com/contact/">Contact</a><a href="https://news.massive-designs.com/">Blogs</a><a href="https://massive-designs.com/areas-we-serve/">Areas We Serve</a><a href="https://massive-designs.com/website-audit/">Website Audit</a>
+  </nav>
+  <a class="go" href="https://massive-designs.com/contact/">Get a free design</a>
+  <details class="menu"><summary>Menu</summary></details>
+</header>
+
+<main>
+<div class="story" id="story"><div class="stage">
+  <div class="first" id="first">
+    <div class="scene" id="scene">
+      <div class="rays"></div>
+      <h1 class="name" aria-label="MFM Designs"><span aria-hidden="true">MFM</span><span aria-hidden="true">Designs</span></h1>
+      <svg class="guy" viewBox="40 20 980 830" role="img" aria-label="The MFM Designs logo: a white comic book burst with the studio name inside">
+        <polygon points="470,60 549,243 630,180 648,264 848,146 752,311 846,297 766,373 990,436 748,455 872,540 714,525 852,716 634,580 638,706 547,605 478,800 433,600 350,650 370,550 118,655 290,490 172,470 320,408 78,280 319,311 296,220 416,260" fill="#0b0c0a" stroke="#0b0c0a" stroke-width="22" stroke-linejoin="miter" stroke-miterlimit="6" transform="translate(8 16)"/>
+        <polygon id="hole" data-fill="522,405,375,270" points="470,60 549,243 630,180 648,264 848,146 752,311 846,297 766,373 990,436 748,455 872,540 714,525 852,716 634,580 638,706 547,605 478,800 433,600 350,650 370,550 118,655 290,490 172,470 320,408 78,280 319,311 296,220 416,260" fill="#fff"/>
+        <svg x="322" y="262" width="366" height="280" viewBox="322 262 366 280"><image href="img/mfm-designs/logo.png" width="1000" height="865"/></svg>
+      </svg>
+    </div>
+    <div class="intro" id="intro">
+      <p>Comic books, manga and characters, drawn to order.</p>
+      <div class="acts"><a class="btn" href="https://mfm-designs.com/" target="_blank" rel="nofollow noopener">Visit the site</a><a class="btn" href="./#websites">All websites</a></div>
+    </div>
+  </div>
+  <!-- data-d / data-m: where the camera looks on desktop / phone: from x,y,zoom to x,y,zoom (fractions of the picture) -->
+  <section class="view" data-d=".5,.5,1 .5,.42,1.3" data-m=".5,.5,1 .5,.6,1.12"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/mfm/phone-covers.jpg"><img src="img/mfm/desk-covers.jpg" alt="Portfolio page filtered to cover pages: heroes, spaceships and a comic called Shadows of the Harvesters"></picture>
+    <div class="cap"><div class="say">The covers do the talking.</div><p>Pick a type of art and the page fills with it. Four types, or everything at once.</p></div></section>
+  <section class="view" data-d=".42,.4,1.15 .36,.44,1.4" data-m=".5,.2,1 .5,.3,1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/mfm/phone-about.jpg"><img src="img/mfm/desk-about.jpg" alt="About page with a large drawing of a blue-haired knight beside one short paragraph"></picture>
+    <div class="cap"><div class="say">Big art. Few words.</div><p>One full-colour character, one short paragraph.</p></div></section>
+  <section class="view" data-d=".5,.4,1 .5,.45,1.2" data-m=".5,.3,1 .5,.4,1.1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/mfm/phone-req.jpg"><img src="img/mfm/desk-req.jpg" alt="Project request form showing one question, a Next button and a progress bar"></picture>
+    <div class="cap"><div class="say">One bit at a time.</div><p>The request form asks a little, then a little more. A bar at the top fills as you go.</p></div></section>
+</div></div>
+
+<section class="work paper two" id="job">
+  <div><h2>The job</h2><p>MFM Designs draws other people’s heroes, villains and worlds.</p><p>Those people arrive with a story in their head and no clue how to order a drawing of it.</p></div>
+  <div><h2>The idea</h2><p>Open with the art, because that’s what they came to judge.</p><p>Then make the first step small: one question, one button, and a “Project Request” link that stays on screen.</p></div>
+  <dl class="facts"><div><dt>Client</dt><dd>MFM Designs</dd></div><div><dt>Makes</dt><dd>Comics, manga, character art</dd></div><div><dt>What we made</dt><dd>Website</dd></div></dl>
+</section>
+
+<section class="work brief paper"><div class="txt"><h2>The brief.</h2><p>MFM Designs draws comics, manga and characters to order.</p><p>Their customers arrive with a story in mind and no idea how to order a drawing of it, so the site had to show the art and make asking easy.</p></div>
+  <div><h3>What we did</h3><dl class="swaps"><div><dt>Portfolio</dt><dd>Filter by four types of art, or see everything</dd></div><div><dt>Request form</dt><dd>A little at a time, with a bar that fills as you go</dd></div><div><dt>Navigation</dt><dd>The Project Request link stays on screen</dd></div><div><dt>Design</dt><dd>Dark, plain pages so the colour comes from the art</dd></div><div><dt>Phones</dt><dd>One drawing per row, as wide as the screen</dd></div></dl></div></section>
+
+<section class="work extra"><h2>Loud art. Quiet page.</h2><p>The pages behind the drawings are dark and plain, so the colour comes from the heroes.</p>
+  <div class="strip">
+    <svg viewBox="96 184 394 394" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Comic cover with an armoured hero in a red cape"><image href="img/mfm/desk-covers.jpg" width="1440" height="900"/></svg>
+    <svg viewBox="522 184 394 394" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Comic cover with two explorers above a green valley"><image href="img/mfm/desk-covers.jpg" width="1440" height="900"/></svg>
+    <svg viewBox="949 184 394 394" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Comic cover titled Shadows of the Harvesters"><image href="img/mfm/desk-covers.jpg" width="1440" height="900"/></svg></div></section>
+
+<section class="work pocket"><div><h2>On phones too.</h2><p>One drawing per row, as wide as the screen. The form keeps to one question and one button.</p><a class="btn" href="https://mfm-designs.com/" target="_blank" rel="nofollow noopener">Visit the site</a></div>
+  <div class="phones"><img loading="lazy" src="img/mfm/phone-covers.jpg" alt="Cover pages on a phone"><img loading="lazy" src="img/mfm/phone-about.jpg" alt="About page on a phone"><img loading="lazy" src="img/mfm/phone-req.jpg" alt="Request form on a phone"></div></section>
+
+<a class="more" href="./#websites"><span>Back to</span> All websites</a>
+<section class="work lime end"><h2>Your first design is on us.</h2>
+  <div class="acts"><a class="btn" href="https://massive-designs.com/contact/">Get my free design</a><a class="btn alt" href="tel:+17869364483">+1 786 936 4483</a></div>
+  <small>New clients only. One complimentary design concept.</small></section>
+</main>
+<footer style="background:var(--ink)">
+  <div>Texas, United States<br><a href="tel:+17869364483">+1 786 936 4483</a></div>
+  <nav aria-label="Footer"><a href="https://massive-designs.com/privacy-policy/">Privacy Policy</a><a href="https://massive-designs.com/terms-conditions/">Terms and Conditions</a></nav>
+  <div>© 2020-2026 Massive Designs. All rights reserved.</div>
+</footer>
+
+<script>
+/* the rays turn a little as you scroll into the burst */
+window.scene=q=>document.querySelector('.rays').style.transform=`rotate(${q*25}deg)`;
+</script>
+<script src="case.js"></script>
+</body>
+</html>

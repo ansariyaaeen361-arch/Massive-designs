@@ -32,13 +32,22 @@ export default function ServiceAreas() {
               Proudly Serving Businesses <span className="text-primary">across Texas</span>
             </h2>
             <p className="mt-6 text-sm leading-relaxed text-white/50">
-              We provide the best web design and digital marketing solutions to companies across Texas, with{' '}
-              <Link href="/areas-we-serve/austin" className="text-primary hover:underline">
-                Austin
+              We provide the best web design and digital marketing solutions to companies across Texas. Our office
+              is in North Richland Hills, so we are close by if you need a{' '}
+              <Link href="/areas-we-serve/fort-worth" className="text-primary hover:underline">
+                website designer in Fort Worth
               </Link>
               ,{' '}
               <Link href="/areas-we-serve/dallas" className="text-primary hover:underline">
-                Dallas
+                web design in Dallas
+              </Link>{' '}
+              or a new site in{' '}
+              <Link href="/areas-we-serve/arlington" className="text-primary hover:underline">
+                Arlington
+              </Link>
+              . We also work with businesses in{' '}
+              <Link href="/areas-we-serve/austin" className="text-primary hover:underline">
+                Austin
               </Link>
               ,{' '}
               <Link href="/areas-we-serve/houston" className="text-primary hover:underline">
@@ -47,20 +56,20 @@ export default function ServiceAreas() {
               , and{' '}
               <Link href="/areas-we-serve/san-antonio" className="text-primary hover:underline">
                 San Antonio
+              </Link>
+              . Ready to transform your brand?{' '}
+              <Link href="/contact" className="text-primary hover:underline">
+                Contact us today
               </Link>{' '}
-              as the main bases of our diverse markets and cultural diversity, and{' '}
-              <Link href="/areas-we-serve/fort-worth" className="text-primary hover:underline">
-                Fort Worth
-              </Link>{' '}
-              as the entrepreneurship hub. Ready to transform your brand? Contact us today at{' '}
+              at{' '}
               <a href={brand.emailLink} className="text-primary hover:underline">
                 {brand.email}
               </a>{' '}
               or call{' '}
               <a href={brand.phoneTel} className="text-primary hover:underline">
                 {brand.phoneDisplay}
-              </a>{' '}
-              to start your journey towards digital success.
+              </a>
+              .
             </p>
           </Reveal>
 
@@ -111,7 +120,7 @@ export default function ServiceAreas() {
           </div>
           <div>
             <h3 className="font-heading text-base text-white">Social</h3>
-            <ul className="mt-3 flex items-center gap-4">
+            <ul className="mt-3 flex flex-wrap items-center gap-4">
               {socialLinks.map(({ name, url }) => {
                 const Icon = socialIcons[name];
                 return (

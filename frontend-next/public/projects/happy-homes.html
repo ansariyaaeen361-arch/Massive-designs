@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Happy Homes Website - Massive Designs</title>
+<link rel="canonical" href="https://massive-designs.com/projects/happy-homes.html">
+<meta name="description" content="How Massive Designs built the Happy Homes website: a New Mexico contractor led by its own mascot, with clear services and a page for each town.">
+<link rel="icon" href="https://massive-designs.com/img/logo/logo.png">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="case.css">
+<link rel="preload" as="image" href="img/happy-homes/site-logo.png">
+<style>
+/* the client's own colours, taken from their site */
+:root{--c:#e81e25;--c2:#1f4256}
+html{background:var(--c)}
+.story{background:var(--c)}
+.first{position:relative;height:100svh;min-height:560px;overflow:hidden}
+.name{position:absolute;left:var(--pad);top:calc(var(--bar) + 5vh);font-size:min(17.5vw,29vh);line-height:.86;margin-left:-.04em}
+.name span{display:block}
+.guy{position:absolute;right:7vw;bottom:3vh;height:calc(97vh - var(--bar) - 2vh);height:calc(97svh - var(--bar) - 2vh);aspect-ratio:460/768;max-width:none;filter:invert(1)}
+.intro{position:absolute;z-index:3;left:var(--pad);bottom:clamp(20px,4vh,40px);max-width:560px;color:#fff}
+.intro p{font-size:clamp(19px,1.7vw,25px);line-height:1.35;font-weight:600;margin-bottom:18px}
+.view{padding:32px var(--pad)}
+.view img{width:100%}
+.view .cap{background:var(--ink);color:#fff;padding:20px 24px}
+.cap .say{padding:0;background:none;color:#fff;font-size:clamp(32px,4.6vw,76px)}
+.cap p{font-size:clamp(17px,1.4vw,21px);line-height:1.4;margin-top:.5em;max-width:34em}
+
+.live.story{height:760vh}
+.live .stage{position:sticky;top:0;height:100vh;height:100lvh}
+.live .first{position:absolute;inset:0;height:100svh;z-index:2}.live .view{z-index:3}.live .view:nth-of-type(1){z-index:1}
+.live .scene{position:absolute;inset:0;will-change:transform}
+.live .view{position:absolute;inset:var(--bar) 0 0;padding:0;visibility:hidden;background:#fff;overflow:hidden}
+.live .view picture{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+.live .view .cap{position:absolute;left:0;bottom:calc(100lvh - 100svh);padding:22px 34px 26px var(--pad);max-width:min(100%,900px);opacity:0;translate:0 40px;transition:opacity .25s,translate .45s var(--ease)}
+.live .view.told .cap{opacity:1;translate:0 0}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,104px)}
+.two h2,.around h2,.pocket h2{font-size:clamp(46px,8vw,128px);margin-bottom:.35em}
+.two p{font-size:clamp(20px,1.9vw,28px);line-height:1.42;max-width:26em}
+.two p+p{margin-top:.8em}
+.facts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:20px clamp(32px,6vw,96px);border-top:3px solid var(--ink);padding-top:24px}
+.facts dt{font-weight:500;opacity:.7}.facts dd{margin:0;font-weight:700;font-size:20px}
+
+.around{background:var(--c);color:#fff}
+.around h2{color:var(--ink)}
+.around>p,.pocket p{font-size:clamp(20px,1.9vw,28px);line-height:1.42;max-width:25em}
+.prints{display:grid;grid-template-columns:1.25fr .8fr 1.25fr;align-items:center;gap:clamp(12px,2vw,32px);margin-top:clamp(32px,5vw,72px)}
+.prints img{width:100%;border:7px solid #fff;transition:rotate .4s var(--ease),scale .4s var(--ease)}
+.prints img:nth-child(1){rotate:-5deg}.prints img:nth-child(2){rotate:3deg;aspect-ratio:3/4;object-fit:cover;object-position:60% 52%}.prints img:nth-child(3){rotate:-2deg}
+.prints img:hover{rotate:0deg;scale:1.05}
+
+.pocket{background:var(--c2);color:#fff;display:grid;grid-template-columns:1fr 1.35fr;gap:clamp(32px,5vw,80px);align-items:center}
+.phones{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,1.4vw,20px)}
+.phones img{width:100%;border:5px solid var(--ink)}
+.phones img:nth-child(2){margin-top:22%}.phones img:nth-child(3){margin-top:8%}
+.pocket .btn{margin-top:28px;background:#fff;color:var(--ink)}.pocket .btn:hover{background:var(--lime)}
+
+@media(max-width:900px){.two,.pocket{grid-template-columns:1fr}}
+@media(max-width:700px),(max-aspect-ratio:4/5){
+  .name{font-size:min(24vw,17vh)}
+  .guy{height:min(54svh,112vw);right:4vw;bottom:auto;top:28svh}
+  .intro{right:var(--pad)}.intro p{margin-bottom:12px}
+  @media(max-height:720px){.guy{height:38svh;top:37svh}.intro p{font-size:17px}}
+  .intro .btn{padding:0 16px}
+  .live .view .cap{right:0;padding:16px var(--pad) 20px}
+  .prints{grid-template-columns:1fr 1fr}.prints img:nth-child(2){grid-row:1/3;grid-column:2}.prints img:nth-child(3){grid-column:1}
+}
+.navy{background:var(--c2);color:#fff}.own h2{color:var(--ink)}
+</style>
+</head>
+<body style="--site:'happyhomesllp.com'">
+<a class="skip" href="#job">Skip to the story</a>
+<header class="bar">
+  <a href="https://massive-designs.com/"><img src="https://massive-designs.com/img/logo/logo.png" alt="Massive Designs home"></a>
+  <nav aria-label="Main" id="links">
+    <a href="https://massive-designs.com/">Home</a><a href="https://massive-designs.com/about/">About</a><a href="https://massive-designs.com/services/">Services</a><a href="./#websites" aria-current="true">Projects</a><a href="https://massive-designs.com/packages/">Packages</a><a href="https://massive-designs.com/contact/">Contact</a><a href="https://news.massive-designs.com/">Blogs</a><a href="https://massive-designs.com/areas-we-serve/">Areas We Serve</a><a href="https://massive-designs.com/website-audit/">Website Audit</a>
+  </nav>
+  <a class="go" href="https://massive-designs.com/contact/">Get a free design</a>
+  <details class="menu"><summary>Menu</summary></details>
+</header>
+
+<main>
+<div class="story" id="story"><div class="stage">
+  <div class="first" id="first">
+    <div class="scene" id="scene">
+      <h1 class="name" aria-label="Happy Homes"><span aria-hidden="true">Happy</span><span aria-hidden="true">Homes</span></h1>
+    </div>
+    <div class="intro" id="intro">
+      <p>A New Mexico contractor that does almost everything, from stucco to swimming pools.</p>
+      <div class="acts"><a class="btn" href="https://happyhomesllp.com/" target="_blank" rel="nofollow noopener">Visit the site</a><a class="btn" href="./#websites">All websites</a></div>
+    </div>
+  </div>
+  <!-- data-d / data-m: where the camera looks on desktop / phone: from x,y,zoom to x,y,zoom (fractions of the picture) -->
+  <section class="view" data-d=".5,0,1 .5,.02,2.5" data-m=".5,0,1 .5,.02,1.7"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/happy-homes/phone-top.jpg"><img src="img/happy-homes/desk-top.jpg" alt="Happy Homes home page: licence number at the very top, then the mascot over a photo of the crew on a roof"></picture>
+    <div class="cap"><div class="say">Trust goes first.</div><p>The licence number sits above everything, even the menu.</p></div></section>
+  <section class="view" data-d=".5,.1,1 .5,.75,1" data-m=".5,0,1 .5,1,1.12"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/happy-homes/phone-services.jpg"><img src="img/happy-homes/desk-services.jpg" alt="Services shown as photo cards: stucco, bathroom remodel, roofing and more"></picture>
+    <div class="cap"><div class="say">Pick your job by picture.</div><p>Nine services, each with a photo and its own page.</p></div></section>
+  <section class="view" data-d=".5,0,1 .5,.4,1.5" data-m=".5,0,1 .5,.25,1.12"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/happy-homes/phone-town.jpg"><img src="img/happy-homes/desk-town.jpg" alt="Page headed Stucco Repair in Santa Fe, NM"></picture>
+    <div class="cap"><div class="say">Then find your town.</div><p>Stucco, roofing and bathrooms each have pages for five New Mexico towns.</p></div></section>
+</div></div>
+
+<section class="work tell paper" id="job"><div class="txt"><h2>Nine trades, one website.</h2><p>Happy Homes plasters walls, fixes roofs, wires houses, remodels bathrooms and builds swimming pools. All of it had to fit on one site.</p><p>But nobody arrives wanting nine things. Somebody with a leaking roof wants the roof fixed, and doesn’t want to read about pools first.</p></div>
+  <figure class="crop" style="--z:1.16;--x:0.07;--y:0.05;--d:0.02;--ar:1.1"><img loading="lazy" src="img/happy-homes/desk-services.jpg" alt="Six of the nine service cards: stucco, bathrooms, roofing, additions, electrical and plumbing"></figure>
+  <dl class="facts"><div><dt>Client</dt><dd>Happy Homes LLP</dd></div><div><dt>Based in</dt><dd>Albuquerque, New Mexico</dd></div><div><dt>What we made</dt><dd>Website, business cards</dd></div></dl></section>
+
+<section class="work brief paper"><div class="txt"><h2>The brief.</h2><p>Happy Homes needed nine trades on one website, without making anyone read about pools to get a roof fixed.</p><p>It also had to settle the licence question first, and reach people in five New Mexico towns.</p></div>
+  <div><h3>What we did</h3><dl class="swaps"><div><dt>Planning</dt><dd>Nine services, each with a photo and its own page</dd></div><div><dt>Local pages</dt><dd>Stucco, roofing and bathrooms pages for five towns</dd></div><div><dt>Trust</dt><dd>The licence number above the menu</dd></div><div><dt>Branding</dt><dd>The grinning builder leads the home page</dd></div><div><dt>Print</dt><dd>Business cards to match</dd></div><div><dt>Phones</dt><dd>One service per row, photo first</dd></div></dl></div></section>
+
+<section class="work tell navy flip"><div class="txt"><h2>Two things in the way.</h2><p>The first is choice. Nine trades is a lot to pick from, and a long list makes people give up.</p><p>The second is trust. Every contractor has this problem. You’re asking a stranger to let you into their home, so before they look at your photos, they want to know you’re licensed.</p></div>
+  <figure class="crop" style="--z:2.1;--x:0.24;--y:0;--d:0;--ar:1.45"><img loading="lazy" src="img/happy-homes/desk-town.jpg" alt="The black strip at the top of every page with the licence number and the words Insured and bonded"></figure></section>
+
+<section class="work tell own"><div class="txt"><h2>The builder goes first.</h2><p>Happy Homes already had a face people remember: a grinning builder holding up a house that’s smiling too.</p><p>So he leads the home page, big and white, over a photo of the crew at work. One friendly face makes a long list of trades feel like one company.</p><p>Under him, the site answers three questions. Are you licensed? Do you do my job? Do you work in my town?</p></div>
+  <figure class="crop shape" style="--z:2;--x:0.48;--y:0.21;--d:0.02"><img loading="lazy" src="img/happy-homes/desk-top.jpg" alt="The home page, cut in the shape of the smiling house"></figure></section>
+
+<section class="work turns paper"><h2>Then the small choices.</h2>
+  <div class="turn"><figure class="crop" style="--z:2.3;--x:0;--y:0;--d:0"><img loading="lazy" src="img/happy-homes/desk-town.jpg" alt="The top left corner of the Santa Fe page, with the builder as the logo"></figure><div class="note"><h3>He stays with you.</h3><p>The builder is on every page, small, in the top corner. Wherever you land, you know whose site it is.</p></div></div>
+  <div class="turn"><figure class="crop" style="--z:2.1;--x:0.265;--y:0.165;--d:0.02"><img loading="lazy" src="img/happy-homes/desk-services.jpg" alt="A service card with a red Learn more button"></figure><div class="note"><h3>Red means press here.</h3><p>The page is black and white. Red is saved for the buttons, so your next step is easy to spot.</p></div></div>
+  <div class="turn"><figure class="crop" style="--z:1.4;--x:0.235;--y:0.2;--d:0.02"><img loading="lazy" src="img/happy-homes/desk-town.jpg" alt="The Santa Fe page, with a paragraph about height and winter"></figure><div class="note"><h3>Every town gets its own words.</h3><p>The Santa Fe page talks about Santa Fe: 7,000 feet up, where winter ice opens cracks faster than in Albuquerque.</p></div></div></section>
+
+<section class="work around"><h2>He gets around.</h2><p>The same builder is on the website, on the business cards, and on the crew’s backs. See him on a roof, then online, and it’s clearly the same company.</p>
+  <div class="prints"><img loading="lazy" src="https://massive-designs.com/cms/wp-content/uploads/2026/04/brandings-21.jpg" alt="Happy Homes business card with the mascot and a list of services"><img loading="lazy" src="img/happy-homes/site-photo.webp" alt="Crew member on a roof wearing a blue shirt with the mascot on the back"><img loading="lazy" src="https://massive-designs.com/cms/wp-content/uploads/2026/04/brandings-22.jpg" alt="Happy Homes business card with the mascot, a QR code and the licence number"></div></section>
+
+<section class="work pocket"><div><h2>One press to the right page.</h2><p>Check the licence, find your job by its picture, open its page. That’s the whole trip.</p><p>On a phone the builder moves above the headline, and every service becomes one big photo card.</p><a class="btn" href="https://happyhomesllp.com/" target="_blank" rel="nofollow noopener">Visit the site</a></div>
+  <div class="phones"><img loading="lazy" src="img/happy-homes/phone-top.jpg" alt="Home page on a phone"><img loading="lazy" src="img/happy-homes/phone-services.jpg" alt="Services on a phone"><img loading="lazy" src="img/happy-homes/phone-town.jpg" alt="Santa Fe stucco page on a phone"></div></section>
+
+<a class="more" href="./#websites"><span>Back to</span> All websites</a>
+<section class="work lime end"><h2>Your first design is on us.</h2>
+  <div class="acts"><a class="btn" href="https://massive-designs.com/contact/">Get my free design</a><a class="btn alt" href="tel:+17869364483">+1 786 936 4483</a></div>
+  <small>New clients only. One complimentary design concept.</small></section>
+</main>
+<footer style="background:var(--ink)">
+  <div>Texas, United States<br><a href="tel:+17869364483">+1 786 936 4483</a></div>
+  <nav aria-label="Footer"><a href="https://massive-designs.com/privacy-policy/">Privacy Policy</a><a href="https://massive-designs.com/terms-conditions/">Terms and Conditions</a></nav>
+  <div>© 2020-2026 Massive Designs. All rights reserved.</div>
+</footer>
+
+<script>
+const $=s=>document.querySelector(s), clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)), seg=(p,a,b)=>clamp((p-a)/(b-a)), mix=(a,b,t)=>a+(b-a)*t, io=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+$('.menu').append($('#links').cloneNode(true));$('.menu nav').removeAttribute('id');
+
+/* the mascot. HOUSE is the outline of the house in his hand, as fractions of the drawing */
+const guy=new Image;guy.src='img/happy-homes/site-logo.png';guy.alt='Happy Homes mascot: a smiling builder holding up a smiling house';guy.className='guy';$('#scene').append(guy);
+const HOUSE=[[.54,.123],[.786,.012],[.985,.15],[.93,.147],[.877,.279],[.56,.257],[.588,.127]], HEART=[.752,.195]; // HEART = middle of its front wall
+{const X=HOUSE.map(p=>p[0]),Y=HOUSE.map(p=>p[1]),x=Math.min(...X),y=Math.min(...Y),w=Math.max(...X)-x,h=Math.max(...Y)-y,e=$('.shape');e.style.setProperty('--r',w*460/h/768);e.style.clipPath=`polygon(${HOUSE.map(([a,b])=>`${(a-x)/w*100}% ${(b-y)/h*100}%`).join()})`}
+const story=$('#story'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const views=[...document.querySelectorAll('.view')].map(el=>({el,pic:el.querySelector('picture'),img:el.querySelector('img'),
+  d:el.dataset.d.split(' ').map(s=>s.split(',').map(Number)),m:el.dataset.m.split(' ').map(s=>s.split(',').map(Number))}));
+if(!still)story.classList.add('live');
+
+let vw,vh,vH,bar,g,cur=-1,want=0,raf=0;
+const read=()=>clamp(-story.getBoundingClientRect().top/(story.offsetHeight-innerHeight));
+function size(){if(still)return;vw=document.documentElement.clientWidth;vh=$('#first').clientHeight;bar=$('.bar').offsetHeight;vH=$('.stage').clientHeight-bar;
+  g={x:guy.offsetLeft,y:guy.offsetTop,w:guy.offsetWidth,h:guy.offsetHeight};want=read();draw()}
+/* a house-shaped opening in a view: heart at x,y (view coordinates), drawn k times the size in his hand */
+const opening=(x,y,k)=>`polygon(${HOUSE.map(([a,b])=>`${x+(a-HEART[0])*g.w*k}px ${y+(b-HEART[1])*g.h*k}px`).join()})`;
+/* size at which the house's front wall covers the whole screen */
+const full=()=>Math.max(vw/(.29*g.w),vH/(.105*g.h))*1.12;
+function look(v,t,fit=1,ox=vw/2,oy=vH/2){ // camera on a site picture; fit<1 shrinks the whole view around ox,oy
+  const nat=v.img.naturalWidth?v.img.naturalHeight/v.img.naturalWidth:.625,W=Math.max(vw,vH/nat),H=W*nat,[a,b]=vw/vh<.8?v.m:v.d,z=Math.exp(mix(Math.log(a[2]),Math.log(b[2]),t));
+  const x=clamp(vw/2-mix(a[0],b[0],t)*W*z,vw-W*z,0),y=clamp(vH/2-mix(a[1],b[1],t)*H*z,vH-H*z,0);
+  v.pic.style.width=W+'px';v.pic.style.transform=`translate(${ox+(x-vw/2)*fit}px,${oy+(y-vH/2)*fit}px) scale(${z*fit})`}
+function draw(){
+  const p=cur<0?(cur=want):cur,K=full();
+  { /* into the house: the drawing grows around the house while the house drifts to the middle */
+    const t=seg(p,.015,.25),k=Math.exp(Math.log(K)*io(t)),m=io(seg(p,.015,.17)),hx=g.x+HEART[0]*g.w,hy=g.y+HEART[1]*g.h,x=mix(hx,vw/2,m),y=mix(hy,bar+vH/2,m);
+    const s=$('#scene');s.style.transformOrigin='0 0';s.style.transform=`translate(${x-hx*k}px,${y-hy*k}px) scale(${k})`;s.style.visibility=t<1?'':'hidden';
+    const f=1-seg(p,.02,.06);$('#intro').style.opacity=f;$('#intro').style.visibility=f?'':'hidden';
+    guy.style.opacity=1-seg(p,.15,.21);
+    const v=views[0],fit=clamp(.36*g.w*k*1.5/vw);
+    v.el.style.visibility=p>.02?'visible':'hidden';v.el.style.opacity=seg(p,.02,.055);v.el.style.clipPath=t<1?opening(x,y-bar,k):'none';
+    look(v,io(seg(p,.30,.38)),fit,x,y-bar);v.el.classList.toggle('told',p>.33) }
+  views.slice(1).forEach((v,i)=>{ /* each next page opens through the same house */
+    const a=[.46,.74][i],t=seg(p,a+.02,a+.1),q=io(t);if(p>.3)views[i].el.style.opacity=1-seg(p,a,a+.03); // the page before gives way to the client's red
+    v.el.style.visibility=t>0?'visible':'hidden';
+    v.el.style.clipPath=t<1?opening(vw/2,vH/2,K*Math.max(q,.0001)):'none';look(v,io(seg(p,a+.08,[.70,.95][i])));v.el.classList.toggle('told',p>a+.09)});
+}
+const tick=()=>{cur+=(want-cur)*.16;const rest=Math.abs(want-cur)<.0002;if(rest)cur=want;draw();raf=rest?0:requestAnimationFrame(tick)};
+if(!still){addEventListener('scroll',()=>{const w=read();if(w!==want){want=w;raf=raf||requestAnimationFrame(tick)}},{passive:true});
+  addEventListener('resize',size);guy.onload=size;views.forEach(v=>v.img.onload=size);document.fonts.ready.then(size);size()}
+</script>
+</body>
+</html>

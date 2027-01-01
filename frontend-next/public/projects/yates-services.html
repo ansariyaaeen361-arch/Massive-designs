@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Yates Services of Memphis Website - Massive Designs</title>
+<link rel="canonical" href="https://massive-designs.com/projects/yates-services.html">
+<meta name="description" content="How Massive Designs built the Yates Services of Memphis website: heating, cooling and electrical work, each with its own page, and an estimate form near the top.">
+<link rel="icon" href="https://massive-designs.com/img/logo/logo.png">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="case.css">
+<style>
+/* colours from the client's own logo: cold blue, hot red, lightning yellow */
+:root{--c:#2b62b4;--hot:#b3151b;--bolt:#fdb73e;--t:#fff}
+.guy{--h:calc(97svh - var(--bar));height:var(--h);width:var(--h);right:1vw;bottom:1.5svh}
+.hot{position:absolute;top:-60vh;bottom:-60vh;left:calc(99vw - (97svh - var(--bar))*.52);right:-120vw;background:var(--hot);transform:skewX(-13deg)}
+.name{font-size:min(13.3vw,27vh)}
+#spin{transform-box:view-box;transform-origin:467px 400px;transform:scale(.7)}
+
+.extra{background:var(--bolt)}
+.swap{display:grid;grid-template-columns:1fr 1fr;margin:clamp(32px,5vw,72px) calc(var(--pad)*-1) calc(clamp(64px,9vw,136px)*-1)}
+.swap div{padding:clamp(28px,5vw,80px) var(--pad);color:#fff;background:var(--c)}.swap div+div{background:var(--hot)}
+.swap b{display:block;font:var(--fat) clamp(44px,7vw,112px)/.95 var(--font);letter-spacing:var(--tight)}
+.swap p{font-size:clamp(18px,1.6vw,24px);line-height:1.4;margin-top:.9em;max-width:22em}
+.pocket{background:var(--ink)}.phones img{border-color:#fff}
+@media(max-width:700px),(max-aspect-ratio:4/5){
+  .name{font-size:min(22.4vw,15.5vh)}
+  .guy{--h:min(60svh,118vw);right:calc(50vw - var(--h)*.5);bottom:auto;top:23svh}
+  .hot{left:50vw}
+  @media(max-height:720px){.guy{--h:52svh}}
+}
+@media(max-width:600px){.swap{grid-template-columns:1fr}}
+</style>
+</head>
+<body style="--site:'yatesservicesmemphis.com'">
+<a class="skip" href="#job">Skip to the story</a>
+<header class="bar">
+  <a href="https://massive-designs.com/"><img src="https://massive-designs.com/img/logo/logo.png" alt="Massive Designs home"></a>
+  <nav aria-label="Main" id="links">
+    <a href="https://massive-designs.com/">Home</a><a href="https://massive-designs.com/about/">About</a><a href="https://massive-designs.com/services/">Services</a><a href="./#websites" aria-current="true">Projects</a><a href="https://massive-designs.com/packages/">Packages</a><a href="https://massive-designs.com/contact/">Contact</a><a href="https://news.massive-designs.com/">Blogs</a><a href="https://massive-designs.com/areas-we-serve/">Areas We Serve</a><a href="https://massive-designs.com/website-audit/">Website Audit</a>
+  </nav>
+  <a class="go" href="https://massive-designs.com/contact/">Get a free design</a>
+  <details class="menu"><summary>Menu</summary></details>
+</header>
+
+<main>
+<div class="story" id="story"><div class="stage">
+  <div class="first" id="first">
+    <div class="scene" id="scene">
+      <div class="hot"></div>
+      <svg class="guy" viewBox="0 0 900 900" role="img" aria-label="The lightning bolt from the Yates logo, circled by a red arrow and a blue arrow">
+        <polygon id="hole" data-fill="417,368,240,205" points="365,0 635,0 515,330 675,330 285,900 385,480 225,480" fill="#fdb73e"/>
+      </svg>
+      <h1 class="name" aria-label="Yates Services of Memphis"><span aria-hidden="true">Yates</span><span aria-hidden="true">Services</span></h1>
+    </div>
+    <div class="intro" id="intro">
+      <p>Heating, cooling and electrical work in Memphis, Tennessee.</p>
+      <div class="acts"><a class="btn" href="https://yatesservicesmemphis.com/" target="_blank" rel="nofollow noopener">Visit the site</a><a class="btn" href="./#websites">All websites</a></div>
+    </div>
+  </div>
+  <div class="over"><div class="scene"><svg class="guy" viewBox="0 0 900 900" aria-hidden="true">
+        <g id="spin" transform="translate(0 30)" stroke="#fff" stroke-width="9" stroke-linejoin="round">
+          <path id="half" fill="#b3151b" d="M52 418C120 262 470 178 716 238L700 176L884 292L706 392L716 326C500 270 240 300 52 418Z"/>
+          <path fill="#2b62b4" transform="rotate(180 467 372)" d="M52 418C120 262 470 178 716 238L700 176L884 292L706 392L716 326C500 270 240 300 52 418Z"/>
+        </g>
+      </svg></div></div>
+  <!-- data-d / data-m: where the camera looks on desktop / phone: from x,y,zoom to x,y,zoom (fractions of the picture) -->
+  <section class="view" data-d=".5,.4,1 .5,.75,1.12" data-m=".5,.2,1 .5,.55,1.1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/yates/phone-services.jpg"><img src="img/yates/desk-services.jpg" alt="Three photo cards: heating and cooling systems, electrical services, indoor air quality and emergency repair"></picture>
+    <div class="cap"><div class="say">Three trades. Three doors.</div><p>Each kind of work gets a photo, a number and its own page.</p></div></section>
+  <section class="view" data-d=".35,.5,1.2 .3,.69,1.5" data-m=".5,1,1.06 .5,0,1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/yates/phone-page.jpg"><img src="img/yates/desk-page.jpg" alt="Electrical services page with an electrician at work and the phone number beside the text"></picture>
+    <div class="cap"><div class="say">The number stays close.</div><p>On a service page, the phone number and address sit with the advice, not at the far end.</p></div></section>
+  <section class="view" data-d=".5,.45,1 .5,.66,1.2" data-m=".5,.3,1 .5,.5,1.05"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/yates/phone-form.jpg"><img src="img/yates/desk-top.jpg" alt="Home page with a short form headed Get a Estimate"></picture>
+    <div class="cap"><div class="say">Or just ask.</div><p>Four boxes near the top of the home page. Fill them in and ask for a price.</p></div></section>
+</div></div>
+
+<section class="work tell paper" id="job"><div class="txt"><h2>Something just broke.</h2><p>Nobody looks up a heating company for fun. It’s July and the air conditioner has stopped. Or half the house has no lights.</p><p>Yates Services of Memphis does heating, cooling and electrical work across Shelby County. The website had to get very different people to the right help, quickly.</p></div>
+  <figure class="crop" style="--z:1.16;--x:0.06;--y:0.36;--d:0.01;--ar:1.5"><img loading="lazy" src="img/yates/desk-services.jpg" alt="Three photo cards for heating and cooling, electrical, and air quality and emergency repair"></figure>
+  <dl class="facts"><div><dt>Client</dt><dd>Yates Services of Memphis</dd></div><div><dt>Based in</dt><dd>Memphis, Tennessee</dd></div><div><dt>What we made</dt><dd>Website</dd></div></dl></section>
+
+<section class="work brief paper"><div class="txt"><h2>The brief.</h2><p>Yates needed someone with a dead air conditioner or a dark house to reach the right help fast, even if they don’t know the word HVAC.</p><p>Heating, cooling and electrical work had to read as one company.</p></div>
+  <div><h3>What we did</h3><dl class="swaps"><div><dt>Planning</dt><dd>Three services, sorted the way customers see the problem</dd></div><div><dt>Branding</dt><dd>The bolt and arrows from the logo, used through the site</dd></div><div><dt>Contact</dt><dd>Phone and address beside the advice</dd></div><div><dt>Quotes</dt><dd>A four-box price request near the top</dd></div><div><dt>Phones</dt><dd>The number stays close on every page</dd></div></dl></div></section>
+
+<section class="work tell own flip"><div class="txt"><h2>But which one is mine?</h2><p>HVAC is a trade word. If your bedroom is boiling, you may not know that’s what you need.</p><p>And a company that also does electrics can look like it does a bit of everything. We had to sort the work the way a customer sees it, not the way a van gets loaded.</p></div>
+  <figure class="crop" style="--z:2.9;--x:0.05;--y:0.24;--d:0.02;--ar:1.1"><img loading="lazy" src="img/yates/desk-page.jpg" alt="The side column on a service page, listing the other services and the phone number"></figure></section>
+
+<section class="work extra"><h2>It was in the logo.</h2><p>A bolt for the electrics. A red arrow and a blue one for heat and air. The company had already sorted itself.</p><p>So the site follows it: three clear services, the same red on every button, and a small bolt between the service names.</p>
+  <div class="swap"><div><b>Too hot?</b><p>Air conditioning sits under Heating &amp; Cooling Systems.</p></div><div><b>Too cold?</b><p>So do furnaces. One page, both seasons.</p></div></div></section>
+
+<section class="work turns paper"><h2>What that looks like.</h2>
+  <div class="turn"><figure class="crop" style="--z:1.35;--x:0.04;--y:0.23;--d:0.02"><img loading="lazy" src="img/yates/desk-page.jpg" alt="Electrical services page with links to the other services on the left"></figure><div class="note"><h3>Wrong door? Try the next one.</h3><p>The other services are listed down the side. If you guessed wrong, you’re one press from the right page.</p></div></div>
+  <div class="turn"><figure class="crop" style="--z:1.9;--x:0.03;--y:0.655;--d:0.008"><img loading="lazy" src="img/yates/desk-top.jpg" alt="Two large blocks reading 12+ Years and A+ BBB Accredited Rating"></figure><div class="note"><h3>Proof before promises.</h3><p>Two big blocks sit under the headline: 12+ years in Memphis and an A+ from the BBB. No scrolling through a story to find them.</p></div></div>
+  <div class="turn"><figure class="crop" style="--z:2;--x:0.46;--y:0.46;--d:0.02"><img loading="lazy" src="img/yates/desk-top.jpg" alt="The short estimate form"></figure><div class="note"><h3>Four boxes, then send.</h3><p>Name, email, phone, message. It says “no surprise charges, no pressure” right above, where people hesitate.</p></div></div></section>
+
+<section class="work pocket"><div><h2>From “it’s broken” to a call.</h2><p>Pick the service, read what to expect, then ring or send the form.</p><p>On a phone the services stack into tall photo cards, and the form fits on one screen.</p><a class="btn" href="https://yatesservicesmemphis.com/" target="_blank" rel="nofollow noopener">Visit the site</a></div>
+  <div class="phones"><img loading="lazy" src="img/yates/phone-services.jpg" alt="Services on a phone"><img loading="lazy" src="img/yates/phone-form.jpg" alt="Estimate form on a phone"><img loading="lazy" src="img/yates/phone-page.jpg" alt="Electrical services page on a phone"></div></section>
+
+<a class="more" href="./#websites"><span>Back to</span> All websites</a>
+<section class="work lime end"><h2>Your first design is on us.</h2>
+  <div class="acts"><a class="btn" href="https://massive-designs.com/contact/">Get my free design</a><a class="btn alt" href="tel:+17869364483">+1 786 936 4483</a></div>
+  <small>New clients only. One complimentary design concept.</small></section>
+</main>
+<footer style="background:var(--ink)">
+  <div>Texas, United States<br><a href="tel:+17869364483">+1 786 936 4483</a></div>
+  <nav aria-label="Footer"><a href="https://massive-designs.com/privacy-policy/">Privacy Policy</a><a href="https://massive-designs.com/terms-conditions/">Terms and Conditions</a></nav>
+  <div>© 2020-2026 Massive Designs. All rights reserved.</div>
+</footer>
+
+<script>
+/* the two arrows turn around the bolt as you scroll */
+window.scene=q=>document.querySelector('#spin').style.transform=`rotate(${q*200}deg) scale(.7)`;
+</script>
+<script src="case.js"></script>
+</body>
+</html>

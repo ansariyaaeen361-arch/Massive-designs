@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>AtlasLearners Website - Massive Designs</title>
+<link rel="canonical" href="https://massive-designs.com/projects/atlaslearners.html">
+<meta name="description" content="How Massive Designs built the AtlasLearners website: topics in one plain list, prices on every course card and four steps from first click to certificate.">
+<link rel="icon" href="https://massive-designs.com/img/logo/logo.png">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="case.css">
+<style>
+/* the client's own colours: violet, pink and the near-black of the dark panels */
+:root{--c:#7f3fc8;--night:#120a24;--pink:#d46ae0;--lilac:#f3eefc;--t:#fff}
+.guy{--h:min(calc(100svh - var(--bar) - 5svh),60vw);height:var(--h);width:var(--h);right:-1vw;top:calc(var(--bar) + 2.5svh)}
+.name{font-size:min(10.3vw,25vh);line-height:.9}
+.intro{max-width:480px}.intro .btn{background:#fff;color:var(--ink)}.intro .btn:hover{background:var(--lime)}
+.night,.pocket{background:var(--night);color:#fff}
+.work.extra{background:var(--lilac);color:var(--night)}
+/* one shelf, one book for every topic on the site */
+.shelf{list-style:none;margin:clamp(40px,6vw,96px) 0 0;padding:0;display:grid;grid-template-columns:repeat(10,1fr)}
+.shelf li{display:flex;align-items:flex-end;justify-content:center;border-bottom:clamp(12px,1.3vw,20px) solid var(--night);height:clamp(360px,37vw,560px)}
+.book{height:var(--tall);width:var(--wide);background:var(--bg);color:var(--fg,#fff);display:flex;align-items:center;justify-content:space-between;writing-mode:vertical-rl;padding:18px 0;font:var(--fat) clamp(22px,2.1vw,34px)/1 var(--font);letter-spacing:var(--tight);white-space:nowrap;transform-origin:0 100%;rotate:var(--lean,0deg)}
+.book:before,.book:after{content:"";width:100%;height:12px;background:currentColor;opacity:.35}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.shelf li{view-timeline:--spot}
+  .book{animation:land ease-out both;animation-timeline:--spot;animation-range:cover calc(4% + var(--i)*2.4%) cover calc(22% + var(--i)*2.4%)}}}
+@keyframes land{from{translate:0 -70%;rotate:-14deg}}
+@media(max-width:900px){.shelf{grid-template-columns:repeat(5,1fr);row-gap:28px}.shelf li{height:clamp(300px,58vw,440px)}.book{font-size:clamp(20px,3.6vw,30px)}.shelf li{--i:0!important}}
+@media(max-width:700px),(max-aspect-ratio:4/5){
+  .name{font-size:min(21.5vw,13vh)}
+  .guy{--h:min(104vw,calc(100svh - var(--bar) - 7vh - min(21.5vw,13vh)*1.8 - 156px));right:calc(50vw - var(--h)*.5);top:calc(var(--bar) + 5vh + min(21.5vw,13vh)*1.8 + 2svh)}
+}
+</style>
+</head>
+<body style="--site:'atlaslearners.com'">
+<a class="skip" href="#job">Skip to the story</a>
+<header class="bar">
+  <a href="https://massive-designs.com/"><img src="https://massive-designs.com/img/logo/logo.png" alt="Massive Designs home"></a>
+  <nav aria-label="Main" id="links">
+    <a href="https://massive-designs.com/">Home</a><a href="https://massive-designs.com/about/">About</a><a href="https://massive-designs.com/services/">Services</a><a href="./#websites" aria-current="true">Projects</a><a href="https://massive-designs.com/packages/">Packages</a><a href="https://massive-designs.com/contact/">Contact</a><a href="https://news.massive-designs.com/">Blogs</a><a href="https://massive-designs.com/areas-we-serve/">Areas We Serve</a><a href="https://massive-designs.com/website-audit/">Website Audit</a>
+  </nav>
+  <a class="go" href="https://massive-designs.com/contact/">Get a free design</a>
+  <details class="menu"><summary>Menu</summary></details>
+</header>
+
+<main>
+<div class="story" id="story" data-pre=".2" style="--long:860vh"><div class="stage">
+  <div class="first" id="first">
+    <div class="scene" id="scene">
+      <h1 class="name" aria-label="AtlasLearners"><span aria-hidden="true">Atlas</span><span aria-hidden="true">Learners</span></h1>
+      <svg class="guy" viewBox="0 0 1000 1000" role="img" aria-label="A big dark book. Its cover swings open and shows the first page">
+        <path fill="#120a24" d="M226 60H842V940H226Z"/><path fill="#e3d7f5" d="M240 84H826V926H240Z"/><path fill="none" stroke="#b79fdc" stroke-width="4" d="M808 88V922M816 88V922"/>
+        <path id="hole" data-fill="524,515,536,770" fill="#fff" d="M250 134Q330 90 480 92H800V908H480Q330 908 250 940Z"/>
+        <g fill="#cfbdea"><path d="M330 640H730V662H330ZM330 690H730V712H330ZM330 740H730V762H330ZM330 790H580V812H330Z"/></g>
+        <path fill="#e2341d" d="M530 330C480 290 390 310 390 410C390 510 450 580 500 580C520 580 520 572 532 572C544 572 546 580 566 580C616 580 674 510 674 410C674 310 580 290 530 330Z"/><path fill="none" stroke="#120a24" stroke-width="14" stroke-linecap="round" d="M530 334Q526 280 556 244"/><path fill="#2f9e54" d="M552 288Q586 220 654 232Q632 300 552 288Z"/>
+        <path fill="#d46ae0" d="M700 900H748V1000L724 976L700 1000Z"/>
+        <g id="cover" transform="translate(226 0) matrix(-.36 .12 0 1 0 0)">
+          <g id="inside"><path fill="#2b1850" d="M0 50H620V950H0Z"/><path fill="#b48be6" d="M20 74H596V926H20Z"/></g>
+          <g id="front" style="visibility:hidden"><path fill="#120a24" d="M0 50H620V950H0Z"/><path fill="#2b1850" d="M0 50H52V950H0Z"/><g transform="translate(-195 60)"><path fill="#fff" d="M300 310L530 220L760 310L530 400Z"/><path fill="#d46ae0" d="M400 372L530 424L660 372V462Q530 530 400 462Z"/><path fill="none" stroke="#fff" stroke-width="12" d="M728 322V470"/><path fill="#fff" d="M712 466H744L752 540H704Z"/></g><path fill="#b5f652" d="M130 730H540V752H130ZM130 782H420V804H130Z"/></g></g>
+      </svg>
+    </div>
+    <div class="intro" id="intro">
+      <p>Online courses in code, design, business and more.</p>
+      <div class="acts"><a class="btn" href="https://atlaslearners.com/" target="_blank" rel="nofollow noopener">Visit the site</a><a class="btn" href="./#websites">All websites</a></div>
+    </div>
+  </div>
+  <!-- data-d / data-m: where the camera looks on desktop / phone: from x,y,zoom to x,y,zoom (fractions of the picture) -->
+  <section class="view" data-d=".5,.4,1 .45,.35,1.1" data-m=".5,0,1 .5,.5,1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/atlas/tall-topics.jpg"><img src="img/atlas/desk-topics.jpg" alt="A plain list of topics, from web development to music, beside a photo of code"></picture>
+    <div class="cap"><div class="say">Start with what you like.</div><p>Coding, design, business. Every topic sits in one plain list.</p></div></section>
+  <section class="view" data-d=".5,.4,1 .5,1,1.12" data-m=".5,0,1 .5,.5,1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/atlas/tall-courses.jpg"><img src="img/atlas/desk-courses.jpg" alt="Four course cards. The first course is free, the others show their price"></picture>
+    <div class="cap"><div class="say">See the price first.</div><p>Free or paid, the card says so before you click.</p></div></section>
+  <section class="view" data-d=".5,0,1 .5,.4,1.06" data-m=".5,0,1 .5,.7,1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/atlas/tall-steps.jpg"><img src="img/atlas/desk-steps.jpg" alt="The first two of four steps: find your course, enroll in seconds"></picture>
+    <div class="cap"><div class="say">Pick one. Press once.</div><p>Step one is finding a course. Step two takes a single click.</p></div></section>
+</div></div>
+
+<section class="work tell paper" id="job"><div class="txt"><h2>Tonight you’ll start.</h2><p>You’ve been meaning to learn something for months. Tonight you finally sit down, open the laptop and look for a course.</p><p>AtlasLearners sells online courses in web development, data, design, business and more. Its website has to catch you in that half hour, before the mood is gone.</p></div>
+  <figure class="crop" style="--z:2.5;--x:0.072;--y:0.255;--d:0.002;--ar:2"><img loading="lazy" src="img/atlas/desk-pace.jpg" alt="A red apple on a stack of books beside three wooden letter blocks"></figure>
+  <dl class="facts"><div><dt>Client</dt><dd>AtlasLearners</dd></div><div><dt>What it is</dt><dd>Online course platform</dd></div><div><dt>What we made</dt><dd>Website</dd></div></dl></section>
+
+<section class="work brief paper"><div class="txt"><h2>The brief.</h2><p>AtlasLearners needed a course site that takes someone from “I should learn something” to a started course in one sitting.</p><p>Topics, prices, teachers and certificates all had to fit, in an order that doesn’t bury the visitor.</p></div>
+  <div><h3>What we did</h3><dl class="swaps"><div><dt>Planning</dt><dd>The home page in reading order: topics, first courses, how it works, teachers</dd></div><div><dt>Catalogue</dt><dd>Every topic in one plain list</dd></div><div><dt>Course cards</dt><dd>Free or paid, shown before you click</dd></div><div><dt>Design</dt><dd>Violet for headlines and the main buttons</dd></div><div><dt>Phones</dt><dd>The same path, one card at a time</dd></div></dl></div></section>
+
+<section class="work tell night flip"><div class="txt"><h2>Too many tabs.</h2><p>You know how it goes. You open one course, then six more. An hour later you’ve compared everything and learned nothing.</p><p>A course site can easily make that worse. There are topics, levels, prices, teachers and certificates, and all of it wants to be first. The hard part here was the order.</p></div>
+  <figure class="crop" style="--z:2.35;--x:0.068;--y:0.312;--d:0.002;--ar:2.62"><img loading="lazy" src="img/atlas/desk-courses.jpg" alt="Two course cards about web development, one for beginners and one for intermediate"></figure></section>
+
+<section class="work tell own"><div class="txt"><h2>One page at a time.</h2><p>A good textbook never shows you everything at once. You open it, you read page one, and page two makes sense. We built the home page that way.</p><p>First you see what you can learn. Then a few courses to start with. Then how it works. It’s only after that you meet the teachers. Violet runs through all of it, from the headlines to the main buttons, so you always know which part to press.</p></div>
+  <figure class="crop shape" style="--z:4.1;--x:0.643;--y:0.185;--d:0.002"><img loading="lazy" src="img/atlas/desk-topics.jpg" alt="Lines of code on a dark screen, cut in the shape of a book page"></figure></section>
+
+<section class="work extra"><h2>Ten topics, one shelf.</h2><p>Every book here is a topic on the site. You run your eye along the row and stop at the one you’d pull out.</p>
+  <ul class="shelf"><li style="--i:0"><span class="book" style="--tall:92%;--wide:70%;--bg:#7f3fc8">Web Development</span></li><li style="--i:1"><span class="book" style="--tall:84%;--wide:58%;--bg:#120a24">Data Science &amp; AI</span></li><li style="--i:2"><span class="book" style="--tall:70%;--wide:74%;--bg:#d46ae0;--fg:#120a24">UI/UX Design</span></li><li style="--i:3"><span class="book" style="--tall:88%;--wide:54%;--bg:#4b4fd6">Business &amp; Finance</span></li><li style="--i:4"><span class="book" style="--tall:74%;--wide:66%;--bg:#0b7a57">Photography</span></li><li style="--i:5"><span class="book" style="--tall:90%;--wide:60%;--bg:#f08a4b;--fg:#120a24">Digital Marketing</span></li><li style="--i:6"><span class="book" style="--tall:78%;--wide:72%;--bg:#2b1850">Science &amp; Tech</span></li><li style="--i:7"><span class="book" style="--tall:66%;--wide:56%;--bg:#b5f652;--fg:#120a24">Languages</span></li><li style="--i:8"><span class="book" style="--tall:82%;--wide:70%;--bg:#b8327c">Music &amp; Audio</span></li><li style="--i:9"><span class="book" style="--tall:86%;--wide:60%;--bg:#7f3fc8">Personal Growth</span></li></ul></section>
+
+<section class="work turns paper"><h2>Turn the page.</h2>
+  <div class="turn"><figure class="crop" style="--z:1.3;--x:0.05;--y:0.13;--d:0.02"><img loading="lazy" src="img/atlas/desk-topics.jpg" alt="The list of topics with web development picked out in white"></figure><div class="note"><h3>A list you can scan.</h3><p>No tiles fighting for attention. The names go down the page, one line each, and a photo sits beside them.</p></div></div>
+  <div class="turn"><figure class="crop" style="--z:1.7;--x:0.36;--y:0.37;--d:0.02"><img loading="lazy" src="img/atlas/desk-cert.jpg" alt="Reasons to join, including a 30-day money-back card"></figure><div class="note"><h3>You can change your mind.</h3><p>The 30-day money-back promise gets a card of its own. Buying a course feels easier when you can hand it back.</p></div></div>
+  <div class="turn"><figure class="crop" style="--z:1.6;--x:0.06;--y:0.34;--d:0.02"><img loading="lazy" src="img/atlas/desk-pace.jpg" alt="Step three, learn at your pace, and step four, earn your certificate"></figure><div class="note"><h3>The last step is yours.</h3><p>Step four is the certificate. It has its own ID, and it’s ready for LinkedIn or your résumé.</p></div></div></section>
+
+<section class="work pocket"><div><h2>What’s on your list?</h2><p>Open the topics, pick one and look at the first card. If it’s free, you can start tonight.</p><p>On a phone you get one course at a time, with a big picture and the price underneath.</p><a class="btn" href="https://atlaslearners.com/" target="_blank" rel="nofollow noopener">Visit the site</a></div>
+  <div class="phones"><img loading="lazy" src="img/atlas/phone-top.jpg" alt="Home page on a phone, with an Explore Courses button"><img loading="lazy" src="img/atlas/phone-topics.jpg" alt="The list of topics on a phone"><img loading="lazy" src="img/atlas/phone-courses.jpg" alt="A free course card on a phone"></div></section>
+
+<a class="more" href="./#websites"><span>Back to</span> All websites</a>
+<section class="work lime end"><h2>Your first design is on us.</h2>
+  <div class="acts"><a class="btn" href="https://massive-designs.com/contact/">Get my free design</a><a class="btn alt" href="tel:+17869364483">+1 786 936 4483</a></div>
+  <small>New clients only. One complimentary design concept.</small></section>
+</main>
+<footer style="background:var(--ink)">
+  <div>Texas, United States<br><a href="tel:+17869364483">+1 786 936 4483</a></div>
+  <nav aria-label="Footer"><a href="https://massive-designs.com/privacy-policy/">Privacy Policy</a><a href="https://massive-designs.com/terms-conditions/">Terms and Conditions</a></nav>
+  <div>© 2020-2026 Massive Designs. All rights reserved.</div>
+</footer>
+
+<script>
+/* the cover swings open around its spine */
+{const T=$=>document.getElementById($),cover=T('cover'),front=T('front'),inside=T('inside');
+window.scene=q=>{const a=io(q)*111*Math.PI/180,c=Math.cos(a);cover.setAttribute('transform',`translate(226 0) matrix(${c} ${.13*Math.sin(a)} 0 1 0 0)`);front.style.visibility=c>0?'visible':'hidden';inside.style.visibility=c>0?'hidden':'visible'}}
+</script>
+<script src="case.js"></script>
+</body>
+</html>

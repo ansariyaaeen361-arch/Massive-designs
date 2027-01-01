@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Jedi Atlantis Website - Massive Designs</title>
+<link rel="canonical" href="https://massive-designs.com/projects/jedi-atlantis.html">
+<meta name="description" content="How Massive Designs built the Jedi Atlantis website: a home for the War of Sol comic, with one Read Now button, four chapters and a crew you can meet.">
+<link rel="icon" href="https://massive-designs.com/img/logo/logo.png">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="case.css">
+<style>
+/* the client's own colours: black space, button blue and the yellow of the "coming soon" tags */
+:root{--c:#0b0b14;--sky:#4a90e2;--sun:#f6c02f;--t:#fff;--page:#0b0b14}
+.guy{--h:min(calc(100svh - var(--bar) - 6svh),50vw);height:var(--h);width:var(--h);right:2.4vw;top:calc(var(--bar) + 3svh);bottom:auto}
+.name{font-size:min(12.2vw,25vh);line-height:.9}
+.intro .btn{background:var(--sun);color:var(--ink)}.intro .btn:hover{background:#fff}
+.sky{background:var(--sky);color:var(--ink)}
+.pocket{background:var(--sun);color:var(--ink)}.pocket .btn{background:var(--ink);color:#fff}.pocket .btn:hover{background:#fff;color:var(--ink)}
+.work.extra{background:var(--c);color:#fff}
+/* a corridor of doors: four chapters open, two books still shut */
+.doors{list-style:none;padding:0;margin:clamp(28px,4vw,60px) 0 0;display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(16px,1.6vw,28px) clamp(8px,1vw,18px)}
+.port{--cut:polygon(24% 0,76% 0,100% 15%,100% 85%,76% 100%,24% 100%,0 85%,0 15%);aspect-ratio:1/1.62;background:var(--sky);clip-path:var(--cut);padding:clamp(7px,.8vw,14px)}
+.port>div{position:relative;height:100%;overflow:hidden;clip-path:var(--cut);background:#05060d}
+.port img{width:100%;height:100%;object-fit:cover}
+.port i{position:absolute;top:0;bottom:0;width:51%;background:#26304f}
+.port i:nth-of-type(1){left:0;translate:-102% 0;border-right:clamp(4px,.5vw,9px) solid var(--sun)}.port i:nth-of-type(2){right:0;translate:102% 0}
+.shut .port{background:#39415c}.shut .port i{translate:0 0!important}
+.doors b{display:block;font:var(--fat) clamp(20px,1.9vw,32px)/1.05 var(--font);letter-spacing:var(--tight);margin-top:14px}
+.doors span{display:inline-block;margin-top:6px;font-size:17px;line-height:1.35}.shut span{background:var(--sun);color:var(--ink);font-weight:700;padding:2px 10px}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.doors li{view-timeline:--door}
+  .port i{animation:shut linear both;animation-timeline:--door;animation-range:cover calc(26% + var(--i)*5%) cover calc(42% + var(--i)*5%)}}}
+@keyframes shut{from{translate:0 0}}
+@media(max-width:900px){.doors{grid-template-columns:repeat(2,1fr)}.doors li{--i:0!important}.port{aspect-ratio:1/1.3}}
+@media(max-width:700px),(max-aspect-ratio:4/5){
+  .name{font-size:min(24vw,13vh)}
+  .guy{--h:min(92vw,47svh);right:calc(50vw - var(--h)*.5);top:calc(var(--bar) + min(24vw,13vh)*1.8 + 8svh)}
+  @media(max-height:720px){.guy{--h:38svh;top:calc(var(--bar) + min(24vw,13vh)*1.8 + 7svh)}}
+}
+</style>
+</head>
+<body style="--site:'jediatlantis.com'">
+<a class="skip" href="#job">Skip to the story</a>
+<header class="bar">
+  <a href="https://massive-designs.com/"><img src="https://massive-designs.com/img/logo/logo.png" alt="Massive Designs home"></a>
+  <nav aria-label="Main" id="links">
+    <a href="https://massive-designs.com/">Home</a><a href="https://massive-designs.com/about/">About</a><a href="https://massive-designs.com/services/">Services</a><a href="./#websites" aria-current="true">Projects</a><a href="https://massive-designs.com/packages/">Packages</a><a href="https://massive-designs.com/contact/">Contact</a><a href="https://news.massive-designs.com/">Blogs</a><a href="https://massive-designs.com/areas-we-serve/">Areas We Serve</a><a href="https://massive-designs.com/website-audit/">Website Audit</a>
+  </nav>
+  <a class="go" href="https://massive-designs.com/contact/">Get a free design</a>
+  <details class="menu"><summary>Menu</summary></details>
+</header>
+
+<main>
+<div class="story" id="story" data-pre=".2" style="--long:840vh"><div class="stage">
+  <div class="first" id="first">
+    <div class="scene" id="scene">
+      <h1 class="name" aria-label="Jedi Atlantis"><span aria-hidden="true">Jedi</span><span aria-hidden="true">Atlantis</span></h1>
+      <svg class="guy" viewBox="0 0 1000 1000" role="img" aria-label="A heavy space station door sliding open onto the stars">
+        <path fill="#4a90e2" d="M280 20H720L980 280V720L720 980H280L20 720V280Z"/><path fill="#2f6cb8" d="M298 64H702L936 298V702L702 936H298L64 702V298Z"/>
+        <path id="hole" data-fill="500,500,600,540" fill="#05060d" d="M317 110H683L890 317V683L683 890H317L110 683V317Z"/>
+        <g clip-path="url(#gap)"><g fill="#fff"><path d="M371 440h5v5h-5z"/><path d="M235 535h5v5h-5z"/><path d="M620 288h5v5h-5z"/><path d="M222 198h5v5h-5z"/><path d="M150 541h5v5h-5z"/><path d="M692 426h5v5h-5z"/><path d="M190 357h5v5h-5z"/><path d="M662 679h5v5h-5z"/><path d="M498 413h5v5h-5z"/><path d="M306 238h5v5h-5z"/><path d="M398 349h5v5h-5z"/><path d="M156 786h5v5h-5z"/><path d="M396 408h5v5h-5z"/><path d="M328 298h5v5h-5z"/><path d="M447 426h5v5h-5z"/><path d="M772 511h5v5h-5z"/><path d="M218 750h5v5h-5z"/><path d="M475 817h5v5h-5z"/><path d="M527 648h5v5h-5z"/><path d="M384 312h5v5h-5z"/><path d="M383 614h5v5h-5z"/><path d="M416 221h5v5h-5z"/><path d="M690 437h5v5h-5z"/><path d="M137 428h5v5h-5z"/><path d="M716 851h5v5h-5z"/><path d="M449 650h5v5h-5z"/><path d="M329 553h9v9h-9z"/><path d="M563 743h9v9h-9z"/><path d="M425 571h9v9h-9z"/><path d="M592 295h9v9h-9z"/><path d="M368 442h9v9h-9z"/><path d="M395 174h9v9h-9z"/><path d="M213 177h9v9h-9z"/><path d="M603 771h9v9h-9z"/><path d="M417 661h9v9h-9z"/></g><circle cx="700" cy="760" r="250" fill="#6b2fae"/><path fill="#8a4ad0" d="M462 690A250 250 0 0 1 948 730Q700 640 462 690Z"/><path fill="none" stroke="#f6c02f" stroke-width="14" d="M390 850Q700 900 1010 590"/>
+          <g id="left" transform="translate(-470)"><path fill="#26304f" d="M90 90H560V390H440V610H560V910H90Z"/><path fill="none" stroke="#f6c02f" stroke-width="20" d="M550 90V400H430V600H550V910"/><path fill="#39466f" d="M170 390H350V430H170ZM170 480H350V520H170ZM170 570H350V610H170Z"/></g>
+          <g id="right" transform="translate(470)"><path fill="#303c61" d="M910 90H560V390H440V610H560V910H910Z"/><path fill="#39466f" d="M650 390H830V430H650ZM650 480H830V520H650ZM650 570H830V610H650Z"/></g></g>
+        <g fill="#0b0b14"><path d="M470 34H530V52H470ZM470 948H530V966H470ZM34 470H52V530H34ZM948 470H966V530H948Z"/></g>
+        <clipPath id="gap"><path d="M317 110H683L890 317V683L683 890H317L110 683V317Z"/></clipPath>
+      </svg>
+    </div>
+    <div class="intro" id="intro">
+      <p>A home on the web for War of Sol, a science-fiction comic.</p>
+      <div class="acts"><a class="btn" href="https://jediatlantis.com/" target="_blank" rel="nofollow noopener">Visit the site</a><a class="btn" href="./#websites">All websites</a></div>
+    </div>
+  </div>
+  <!-- data-d / data-m: where the camera looks on desktop / phone: from x,y,zoom to x,y,zoom (fractions of the picture) -->
+  <section class="view" data-d=".5,.5,1 .5,.4,1.12" data-m=".5,0,1 .5,.3,1.06"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/jedi/phone-top.jpg"><img src="img/jedi/desk-top.jpg" alt="Home page: Jedi Atlantis in big white letters over a painted space battle, with a Read Now button"></picture>
+    <div class="cap"><div class="say">Straight into the battle.</div><p>One picture, two lines and a blue button that says Read Now.</p></div></section>
+  <section class="view" data-d=".5,.5,1 .4,.45,1.1" data-m=".5,0,1 .5,.35,1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/jedi/tall-chapters.jpg"><img src="img/jedi/desk-chapters.jpg" alt="Chapter one of War of Sol: its cover art beside a short text and a Read Chapter button"></picture>
+    <div class="cap"><div class="say">Start at chapter one.</div><p>The cover, a few lines about the story, and a button to read it.</p></div></section>
+  <section class="view" data-d=".5,0,1 .5,.3,1.06" data-m=".5,0,1 .5,.5,1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/jedi/tall-crew.jpg"><img src="img/jedi/desk-crew.jpg" alt="Character cards for Vala Peak, Richard Kelen and Reaper"></picture>
+    <div class="cap"><div class="say">Meet the crew.</div><p>Everybody gets a card with a full drawing and a name.</p></div></section>
+</div></div>
+
+<section class="work tell paper" id="job"><div class="txt"><h2>Nobody knows this crew yet.</h2><p>War of Sol is a comic set in deep space. A station picks up a signal that shouldn’t exist, a commander goes to look, and a war begins.</p><p>A famous comic doesn’t have to explain itself. A new one does. You land on the site knowing nothing, and it has a few seconds to make you want page one.</p></div>
+  <figure class="crop" style="--z:1.0;--x:0;--y:0;--d:0;--ar:1.6"><img loading="lazy" src="img/jedi/desk-station.jpg" alt="A space station control room around a glowing map, beside a short text about War of Sol"></figure>
+  <dl class="facts"><div><dt>Client</dt><dd>Jedi Atlantis</dd></div><div><dt>The comic</dt><dd>War of Sol</dd></div><div><dt>What we made</dt><dd>Website</dd></div></dl></section>
+
+<section class="work brief paper"><div class="txt"><h2>The brief.</h2><p>Jedi Atlantis needed a home for War of Sol, a new comic nobody has heard of yet.</p><p>The site had to make a stranger want page one within seconds, and keep the characters, chapters and planned books in an order that makes sense.</p></div>
+  <div><h3>What we did</h3><dl class="swaps"><div><dt>Planning</dt><dd>A reading path: the battle, chapter one, then the crew</dd></div><div><dt>Chapters</dt><dd>Live chapters to read, later books shown locked</dd></div><div><dt>Characters</dt><dd>A card for each, with a full drawing and a name</dd></div><div><dt>Design</dt><dd>Black station pages and a slanted blue Read Now button</dd></div><div><dt>Phones</dt><dd>Art and chapter buttons sized for a thumb</dd></div></dl></div></section>
+
+<section class="work tell sky flip"><div class="txt"><h2>Comics have an order.</h2><p>There are thirteen named characters, four chapters and three planned books. Put it all on one page and it feels like homework.</p><p>Start in the wrong place and it’s worse. You meet a villain before you know why he matters. So the hard part here was the path: what to show first, and what can wait.</p></div>
+  <figure class="crop" style="--z:1.0;--x:0;--y:0;--d:0;--ar:1.555"><img loading="lazy" src="img/jedi/chapter-2.jpg" alt="Art from chapter two: the crew around a table of blue holograms"></figure></section>
+
+<section class="work tell own"><div class="txt"><h2>Step on board.</h2><p>The story opens on a space station, so we made the site feel like one. The pages are black, with small stars behind the text. Art is the only thing that’s lit up.</p><p>The blue button is cut at a slant, like a panel in a comic. There’s one on the first screen and it says Read Now.</p></div>
+  <figure class="crop shape" style="--z:1.46;--x:0.17;--y:0.0;--d:0"><img loading="lazy" src="img/jedi/chapter-1.jpg" alt="Art from chapter one, cut in the shape of a space station door"></figure></section>
+
+<section class="work extra"><h2>Four doors open.</h2><p>Four chapters are ready to read. Books two and three already have their place on the site, but they’re still locked.</p>
+  <ul class="doors"><li style="--i:0"><div class="port"><div><img loading="lazy" src="img/jedi/chapter-1.jpg" alt="Art from chapter one" style="object-position:58% 50%"><i></i><i></i></div></div><b>One</b><span>The signal.</span></li><li style="--i:1"><div class="port"><div><img loading="lazy" src="img/jedi/chapter-2.jpg" alt="Art from chapter two" style="object-position:38% 50%"><i></i><i></i></div></div><b>Two</b><span>The council.</span></li><li style="--i:2"><div class="port"><div><img loading="lazy" src="img/jedi/chapter-3.jpg" alt="Art from chapter three" style="object-position:52% 50%"><i></i><i></i></div></div><b>Three</b><span>The hunter.</span></li><li style="--i:3"><div class="port"><div><img loading="lazy" src="img/jedi/chapter-4.jpg" alt="Art from chapter four" style="object-position:74% 50%"><i></i><i></i></div></div><b>Four</b><span>The enemy.</span></li><li class="shut"><div class="port"><div><i></i><i></i></div></div><b>Book two</b><span>Coming soon</span></li><li class="shut"><div class="port"><div><i></i><i></i></div></div><b>Book three</b><span>Coming soon</span></li></ul></section>
+
+<section class="work turns paper"><h2>Look around the ship.</h2>
+  <div class="turn"><figure class="crop" style="--z:1.12;--x:0.04;--y:0.085;--d:0.02"><img loading="lazy" src="img/jedi/desk-crew.jpg" alt="Three character cards with full drawings on white"></figure><div class="note"><h3>Faces before fights.</h3><p>Every character stands on a plain white card, so you can see the whole costume. Learn the names now, and the battle makes sense later.</p></div></div>
+  <div class="turn"><figure class="crop" style="--z:1.15;--x:0.03;--y:0.1;--d:0.02"><img loading="lazy" src="img/jedi/desk-books.jpg" alt="Three books: War of Sol, and two locked ones with yellow coming soon tags"></figure><div class="note"><h3>A reason to come back.</h3><p>The next two books sit right beside the first. A yellow tag tells you they aren’t out yet.</p></div></div>
+  <div class="turn"><figure class="crop" style="--z:1.2;--x:0.02;--y:0.14;--d:0.02"><img loading="lazy" src="img/jedi/desk-chapters.jpg" alt="Chapter one with its cover and a Read Chapter button"></figure><div class="note"><h3>Every chapter has a cover.</h3><p>Pick one by its picture, or go down the list from chapter one. A few lines beside each one tell you what’s coming.</p></div></div></section>
+
+<section class="work pocket"><div><h2>New here, or hooked?</h2><p>If you’re new, press Read Now and begin. If you’re already hooked, there’s a gallery of art and a page with the whole crew.</p><p>On a phone, the characters come one at a time, nearly as tall as the screen.</p><a class="btn" href="https://jediatlantis.com/" target="_blank" rel="nofollow noopener">Visit the site</a></div>
+  <div class="phones"><img loading="lazy" src="img/jedi/phone-top.jpg" alt="Home page on a phone"><img loading="lazy" src="img/jedi/phone-books.jpg" alt="The books on a phone"><img loading="lazy" src="img/jedi/phone-crew.jpg" alt="A character card on a phone"></div></section>
+
+<a class="more" href="./#websites"><span>Back to</span> All websites</a>
+<section class="work lime end"><h2>Your first design is on us.</h2>
+  <div class="acts"><a class="btn" href="https://massive-designs.com/contact/">Get my free design</a><a class="btn alt" href="tel:+17869364483">+1 786 936 4483</a></div>
+  <small>New clients only. One complimentary design concept.</small></section>
+</main>
+<footer style="background:var(--ink)">
+  <div>Texas, United States<br><a href="tel:+17869364483">+1 786 936 4483</a></div>
+  <nav aria-label="Footer"><a href="https://massive-designs.com/privacy-policy/">Privacy Policy</a><a href="https://massive-designs.com/terms-conditions/">Terms and Conditions</a></nav>
+  <div>© 2020-2026 Massive Designs. All rights reserved.</div>
+</footer>
+
+<script>
+/* the two halves of the door slide apart */
+{const T=$=>document.getElementById($),l=T('left'),r=T('right');l.removeAttribute('transform');r.removeAttribute('transform');
+window.scene=q=>{const x=io(q)*470;l.style.transform=`translateX(${-x}px)`;r.style.transform=`translateX(${x}px)`}}
+</script>
+<script src="case.js"></script>
+</body>
+</html>

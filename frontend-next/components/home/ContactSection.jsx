@@ -24,8 +24,8 @@ export default function ContactSection() {
               Let&apos;s Build Something <span className="text-primary">Great Together</span>
             </h2>
             <p className="mt-6 max-w-xl text-sm leading-relaxed text-white/50">
-              Submit your creative ideas and get a response on appealing and inspiring designs. Our plan combines
-              design, development, and marketing to enhance successful business expansion.
+              Tell us about your business and what you want your project to do. We reply within 12 hours, Monday to
+              Friday, with ideas that combine design, development, and marketing to help you grow.
             </p>
             <p className="mt-3 max-w-xl text-sm leading-relaxed text-white/50">
               Not sure what your site needs yet? Run a{' '}

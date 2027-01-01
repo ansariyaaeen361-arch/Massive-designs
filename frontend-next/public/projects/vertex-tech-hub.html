@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Vertex Tech Hub Redesign - Massive Designs</title>
+<link rel="canonical" href="https://massive-designs.com/projects/vertex-tech-hub.html">
+<meta name="description" content="How we redesigned Vertex Tech Hub: a blog about AI tools that now starts by asking what you are trying to do.">
+<link rel="icon" href="https://massive-designs.com/img/logo/logo.png">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="case.css">
+<style>
+/* the site's crimson and black, and the eye from its logo */
+:root{--c:#a3161a;--t:#fff}
+.guy{--h:min(calc(98svh - var(--bar)),60vw);height:var(--h);width:var(--h);right:1vw;bottom:calc((100svh - var(--bar) - var(--h))/2)}
+.name{font-size:min(15.5vw,24.5vh)}
+.live .view{--page:#0b0a0a}
+.view .cap{background:var(--c)}
+.extra{background:#e6e8f0}.pocket{background:var(--c)}.phones img{border-color:#0b0a0a}
+@media(max-width:700px),(max-aspect-ratio:4/5){
+  .name{font-size:min(25vw,12vh)}
+  .guy{--h:min(56svh,98vw);right:calc(50vw - var(--h)*.5);bottom:auto;top:calc(var(--bar) + 30svh)}
+}
+.pale{background:#e6e8f0}
+</style>
+</head>
+<body style="--site:'vertextechhub.com'">
+<a class="skip" href="#job">Skip to the story</a>
+<header class="bar">
+  <a href="https://massive-designs.com/"><img src="https://massive-designs.com/img/logo/logo.png" alt="Massive Designs home"></a>
+  <nav aria-label="Main" id="links">
+    <a href="https://massive-designs.com/">Home</a><a href="https://massive-designs.com/about/">About</a><a href="https://massive-designs.com/services/">Services</a><a href="./#websites" aria-current="true">Projects</a><a href="https://massive-designs.com/packages/">Packages</a><a href="https://massive-designs.com/contact/">Contact</a><a href="https://news.massive-designs.com/">Blogs</a><a href="https://massive-designs.com/areas-we-serve/">Areas We Serve</a><a href="https://massive-designs.com/website-audit/">Website Audit</a>
+  </nav>
+  <a class="go" href="https://massive-designs.com/contact/">Get a free design</a>
+  <details class="menu"><summary>Menu</summary></details>
+</header>
+
+<main>
+<div class="story" id="story" data-pre=".2" style="--long:860vh"><div class="stage">
+  <div class="first" id="first">
+    <div class="scene" id="scene">
+      <h1 class="name" aria-label="Vertex Tech Hub"><span aria-hidden="true">Vertex</span><span aria-hidden="true">Tech</span><span aria-hidden="true">Hub</span></h1>
+      <svg class="guy" viewBox="0 0 900 900" role="img" aria-label="The eye from the Vertex Tech Hub logo">
+        <clipPath id="lids"><path class="eye" d="M20 470Q450 -10 880 390Q520 900 20 470Z"/></clipPath>
+        <path class="eye" fill="#fff" d="M20 470Q450 -10 880 390Q520 900 20 470Z"/>
+        <g clip-path="url(#lids)"><g id="iris"><circle cx="450" cy="450" r="212" fill="#0b0a0a"/><g stroke="#fff" stroke-width="9"><path d="M648 476L607 470"/><circle cx="607" cy="470" r="9" fill="#fff"/><path d="M609 572L575 546"/><circle cx="575" cy="546" r="9" fill="#fff"/><path d="M527 635L511 596"/><circle cx="511" cy="596" r="9" fill="#fff"/><path d="M424 648L430 607"/><circle cx="430" cy="607" r="9" fill="#fff"/><path d="M328 609L354 575"/><circle cx="354" cy="575" r="9" fill="#fff"/><path d="M265 527L304 511"/><circle cx="304" cy="511" r="9" fill="#fff"/><path d="M252 424L293 430"/><circle cx="293" cy="430" r="9" fill="#fff"/><path d="M291 328L325 354"/><circle cx="325" cy="354" r="9" fill="#fff"/><path d="M373 265L389 304"/><circle cx="389" cy="304" r="9" fill="#fff"/><path d="M476 252L470 293"/><circle cx="470" cy="293" r="9" fill="#fff"/><path d="M572 291L546 325"/><circle cx="546" cy="325" r="9" fill="#fff"/><path d="M635 373L596 389"/><circle cx="596" cy="389" r="9" fill="#fff"/></g></g></g>
+        <path id="lash" fill="#0b0a0a" d="M0 482Q440 -110 900 330L820 352L890 398Q450 40 0 482Z"/>
+        <circle id="hole" data-fill="450,450,200,138" cx="450" cy="450" r="126" fill="#a3161a"/>
+      </svg>
+    </div>
+    <div class="intro" id="intro">
+      <p>Reviews and comparisons of AI tools.</p>
+      <div class="acts"><a class="btn" href="https://vertextechhub.com/" target="_blank" rel="nofollow noopener">Visit the site</a><a class="btn" href="./#websites">All websites</a></div>
+    </div>
+  </div>
+  <!-- data-d / data-m: where the camera looks on desktop / phone: from x,y,zoom to x,y,zoom (fractions of the picture) -->
+  <section class="view" data-d=".5,0,1 .72,.55,1.35" data-m=".5,0,1 .5,.5,1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/vertex/phone-top.jpg"><img src="img/vertex/desk-top.jpg" alt="Home page with a guide finder that asks: What are you trying to do?"></picture>
+    <div class="cap"><div class="say">What do you need?</div><p>The home page asks first. Pick a job, like writing or research, and it finds you a guide.</p></div></section>
+  <section class="view" data-d=".5,0,1 .5,.6,1.04" data-m=".5,0,1 .5,.5,1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/vertex/phone-compare.jpg"><img src="img/vertex/desk-compare.jpg" alt="Tool comparisons in large type: Cursor vs Windsurf vs Claude Code, ChatGPT vs Claude"></picture>
+    <div class="cap"><div class="say">This one or that one?</div><p>Comparisons get the biggest type on the page, because that’s the choice people are stuck on.</p></div></section>
+  <section class="view" data-d=".5,0,1 .6,.6,1.15" data-m=".5,0,1 .5,.4,1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/vertex/phone-library.jpg"><img src="img/vertex/desk-library.jpg" alt="All guides, with filters for chatbots, business, coding, images and more"></picture>
+    <div class="cap"><div class="say">Sorted by job.</div><p>Every guide in one list, filtered by what you’re working on.</p></div></section>
+</div></div>
+
+<section class="work tell paper" id="job"><div class="txt"><h2>Another week, another AI tool.</h2><p>There’s always a new one, and every one says it’s the best. Vertex Tech Hub reviews them and compares them.</p><p>Its readers are stuck on a choice. Which one do I need, and what will it cost me?</p></div>
+  <figure class="crop" style="--z:1.35;--x:0.05;--y:0.17;--d:0.02;--ar:1.25"><img loading="lazy" src="img/vertex/desk-compare.jpg" alt="Comparisons in large type: Cursor vs Windsurf vs Claude Code, ChatGPT vs Claude"></figure>
+  <dl class="facts"><div><dt>Site</dt><dd>Vertex Tech Hub</dd></div><div><dt>About</dt><dd>AI tool reviews and comparisons</dd></div><div><dt>What we made</dt><dd>Website redesign</dd></div></dl></section>
+
+<section class="work brief paper"><div class="txt"><h2>The brief.</h2><p>Vertex Tech Hub reviews AI tools, but its home page looked like any blog.</p><p>The redesign had to help readers who are stuck on a choice find the right guide, and fix the basics the old site was missing.</p></div>
+  <div><h3>What we did</h3><dl class="swaps"><div><dt>Audit</dt><dd>Checked every page: headings, privacy page, sample content</dd></div><div><dt>Planning</dt><dd>The home page asks what you need first</dd></div><div><dt>Comparisons</dt><dd>The biggest type on the page</dd></div><div><dt>Library</dt><dd>Every guide filtered by job</dd></div><div><dt>Design</dt><dd>The eye from the logo, crimson on black</dd></div><div><dt>Scope</dt><dd>16 page designs</dd></div></dl></div></section>
+
+<section class="work tell pale flip"><div class="txt"><h2>It could have been any blog.</h2><p>The old home page was one stock picture and a long list of posts, newest first. The articles were useful, but the page didn’t help you find yours.</p><p>The small things hurt too. When we checked in November 2026, 147 of 148 pages had no main heading. The privacy page was missing. The team page still showed sample people from the theme.</p></div>
+  <figure class="crop" style="--z:1;--x:0;--y:0;--d:0;--ar:1.75"><img loading="lazy" src="https://massive-designs.com/cms/wp-content/uploads/2026/09/web-project-22-scaled.webp" alt="The old white home page: a stock picture, then a list of latest posts"></figure></section>
+
+<section class="work tell own"><div class="txt"><h2>An eye that looks back.</h2><p>The logo already had an eye in it, with circuits for lashes. An eye is a good promise for a review site: we looked, so you don’t have to.</p><p>So it fills the first screen, in crimson on black, beside a headline that crosses out the sales talk: “See what sells. See what actually works.”</p></div>
+  <figure class="crop shape" style="--z:2.6;--x:0.56;--y:0.05;--d:0.02"><img loading="lazy" src="img/vertex/desk-top.jpg" alt="The new home page, seen through the pupil"></figure></section>
+
+<section class="work pairs pale"><h2>What we fixed.</h2><p>The whole site, 16 page designs. These changes matter most.</p>
+  <div class="pairtxt"><h3>Home: it asks first.</h3><p>“What are you trying to do?” Pick a job, like writing or meetings, and it finds you a guide. You don’t need to know a single tool’s name.</p></div>
+  <div class="ba"><figure class="was"><figcaption>Before</figcaption><figure class="crop" style="--z:1;--x:0;--y:0.02;--d:0;--ar:1"><img loading="lazy" src="https://massive-designs.com/cms/wp-content/uploads/2026/09/web-project-22-scaled.webp" alt="The old home page"></figure></figure><figure><figcaption>After</figcaption><figure class="crop" style="--z:1.9;--x:0.45;--y:0.3;--d:0.02;--ar:1.6"><img loading="lazy" src="img/vertex/desk-top.jpg" alt="The guide finder with eight jobs to choose from"></figure></figure></div>
+  <div class="pairtxt"><h3>Posts: sorted by job.</h3><p>The endless list became a library you can filter by what you’re working on.</p></div>
+  <div class="ba"><figure class="was"><figcaption>Before</figcaption><figure class="crop" style="--z:1;--x:0;--y:0.1;--d:0.02;--ar:1"><img loading="lazy" src="https://massive-designs.com/cms/wp-content/uploads/2026/09/web-project-22-scaled.webp" alt="The old list of latest posts"></figure></figure><figure><figcaption>After</figcaption><figure class="crop" style="--z:1.06;--x:0.03;--y:0.37;--d:0;--ar:2.4"><img loading="lazy" src="img/vertex/desk-library.jpg" alt="The new library with filters by topic"></figure></figure></div>
+  <dl class="swaps"><div><dt>“Which one?” was buried in a list of posts</dt><dd>Comparisons get the biggest type on the page</dd></div><div><dt>Pages with no main heading</dt><dd>A clear heading at the top</dd></div><div><dt>No privacy page</dt><dd>A privacy page</dd></div><div><dt>A team page of sample people</dt><dd>A page that says who edits the site</dd></div></dl></section>
+
+<section class="work pocket"><div><h2>One question, one guide.</h2><p>Say what you’re doing, get a guide, read the verdict. Every article says whether the tool was tested or researched.</p><p>On a phone the section menu slides along the top, so you can always jump to the part you want.</p><a class="btn" href="https://vertextechhub.com/" target="_blank" rel="nofollow noopener">Visit the site</a></div>
+  <div class="phones"><img loading="lazy" src="img/vertex/phone-top.jpg" alt="Home page on a phone"><img loading="lazy" src="img/vertex/phone-compare.jpg" alt="Tool comparisons on a phone"><img loading="lazy" src="img/vertex/phone-library.jpg" alt="All guides on a phone"></div></section>
+
+<a class="more" href="./#websites"><span>Back to</span> All websites</a>
+<section class="work lime end"><h2>Your first design is on us.</h2>
+  <div class="acts"><a class="btn" href="https://massive-designs.com/contact/">Get my free design</a><a class="btn alt" href="tel:+17869364483">+1 786 936 4483</a></div>
+  <small>New clients only. One complimentary design concept.</small></section>
+</main>
+<footer style="background:var(--ink)">
+  <div>Texas, United States<br><a href="tel:+17869364483">+1 786 936 4483</a></div>
+  <nav aria-label="Footer"><a href="https://massive-designs.com/privacy-policy/">Privacy Policy</a><a href="https://massive-designs.com/terms-conditions/">Terms and Conditions</a></nav>
+  <div>© 2020-2026 Massive Designs. All rights reserved.</div>
+</footer>
+
+<script>
+/* half-shut and looking at the name, then wide open and looking at you */
+window.scene=q=>{const t=io(q),y=mix(190,-10,t),l=mix(110,-110,t),b=mix(720,900,t),$$=s=>document.querySelectorAll(s);
+  $$('.eye').forEach(e=>e.setAttribute('d',`M20 470Q450 ${y} 880 390Q520 ${b} 20 470Z`));
+  $('#lash').setAttribute('d',`M0 482Q440 ${l} 900 330L820 352L890 398Q450 ${mix(222,40,t)} 0 482Z`);
+  $('#iris').setAttribute('transform',`translate(${mix(-110,0,t)} 0)`);$('#hole').style.opacity=seg(q,.8,1)};
+</script>
+<script src="case.js"></script>
+</body>
+</html>

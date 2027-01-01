@@ -1,0 +1,97 @@
+/* shared by the website story pages. Each page sets --c (ground) and draws its own object in #scene */
+html{background:var(--c)}
+.story{background:var(--c)}
+.first{position:relative;height:100svh;min-height:560px;overflow:hidden}
+.name{position:absolute;left:var(--pad);top:calc(var(--bar) + 5vh);font-size:min(17.5vw,29vh);line-height:.86;margin-left:-.04em;color:var(--t,var(--ink))}
+.name span{display:block;white-space:nowrap}
+/* parts of the object that stay in front of the website while you fly in */
+.over{position:absolute;inset:0 0 auto;height:100svh;min-height:560px;overflow:hidden;pointer-events:none;z-index:4}
+.guy{position:absolute;max-width:none;overflow:visible}
+.intro{position:absolute;z-index:3;left:var(--pad);bottom:clamp(20px,4vh,40px);max-width:560px;color:#fff}
+.intro p{font-size:clamp(19px,1.7vw,25px);line-height:1.35;font-weight:600;margin-bottom:18px}
+.view{padding:32px var(--pad)}
+.view img{width:100%}
+.view .cap{background:var(--ink);color:#fff;padding:20px 24px}
+.cap .say{padding:0;background:none;color:#fff;font-size:clamp(32px,4.6vw,76px);text-wrap:balance}
+.cap p{font-size:clamp(17px,1.4vw,21px);line-height:1.4;margin-top:.5em;max-width:34em}
+
+.live.story{height:var(--long,760vh)}
+.live .stage{position:sticky;top:0;height:100vh;height:100lvh}
+.live .first{position:absolute;inset:0;height:100svh;z-index:2}.live .view{z-index:5}.live .view:nth-of-type(1){z-index:3}
+.live .scene{position:absolute;inset:0}
+.live .view{position:absolute;inset:var(--bar) 0 0;padding:0;visibility:hidden;background:var(--page,#fff);overflow:hidden}
+.live .view picture{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+.live .view .cap{position:absolute;left:0;bottom:calc(100lvh - 100svh);padding:22px 34px 26px var(--pad);max-width:min(100%,900px);opacity:0;translate:0 40px;transition:opacity .25s,translate .45s var(--ease)}
+.live .view.told .cap{opacity:1;translate:0 0}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,104px)}
+.two h2,.extra h2,.pocket h2{font-size:clamp(46px,8vw,128px);margin-bottom:.35em}
+.two p,.extra>p,.pocket p{font-size:clamp(20px,1.9vw,28px);line-height:1.42;max-width:26em}
+.two p+p{margin-top:.8em}
+.facts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:20px clamp(32px,6vw,96px);border-top:3px solid var(--ink);padding-top:24px}
+.facts dt{font-weight:500;opacity:.7}.facts dd{margin:0;font-weight:700;font-size:20px}
+.pocket{display:grid;grid-template-columns:1fr 1.35fr;gap:clamp(32px,5vw,80px);align-items:center;color:#fff}
+.phones{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,1.4vw,20px)}
+.phones img{width:100%;border:5px solid var(--ink)}
+.phones img:nth-child(2){margin-top:22%}.phones img:nth-child(3){margin-top:8%}
+.pocket .btn{margin-top:28px;background:#fff;color:var(--ink)}.pocket .btn:hover{background:var(--lime)}
+
+@media(max-width:900px){.two,.pocket{grid-template-columns:1fr}}
+@media(max-width:700px),(max-aspect-ratio:4/5){
+  .name{font-size:min(24vw,17vh)}
+  .intro{right:var(--pad)}.intro p{margin-bottom:12px}
+  @media(max-height:720px){.intro p{font-size:17px}}
+  .intro .btn{padding:0 16px}
+  .live .view .cap{right:0;padding:16px var(--pad) 20px}
+}
+
+/* redesigns: the old site as a small print, the new one big (.was / .now) */
+.ba{display:grid;grid-template-columns:1fr 2.1fr;gap:clamp(20px,3.4vw,56px);align-items:end;margin-top:clamp(32px,5vw,72px)}
+.ba figure{margin:0}.ba img{display:block;width:100%;border:5px solid var(--ink)}
+.ba figcaption{font:var(--fat) clamp(28px,3.6vw,58px)/1 var(--font);letter-spacing:var(--tight);margin-bottom:.35em}
+.ba .was img{aspect-ratio:1/1.05;object-fit:cover;object-position:top}
+@media(max-width:700px){.ba{grid-template-columns:1fr}.ba .was{width:62%}}
+
+/* ---- the longer story under the trip ----
+   .tell = text beside a picture (.flip swaps sides). .turns = a big picture with a black note on it. .pairs = before and after.
+   .crop shows part of a picture: --z zoom, --x/--y top left corner (0 to 1), --ar shape, --d how far it drifts as you scroll.
+   .shape is cut like the page's own opening (#hole); case.js does the cutting. */
+.own{background:var(--c);color:var(--on,#fff)}
+.tell{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,104px);align-items:center}
+.tell.flip>.txt{order:2}
+.tell h2,.turns>h2,.pairs>h2{font-size:clamp(42px,6.8vw,112px);margin-bottom:.4em}
+.txt p,.turns>p,.pairs>p,.pairtxt p{font-size:clamp(19px,1.6vw,24px);line-height:1.5;max-width:29em}
+.txt p+p,.extra>p+p,.pocket p+p{margin-top:.85em}
+.ba.stack{grid-template-columns:minmax(0,1fr)}
+.tell .facts{margin:0}
+.crop{margin:0;position:relative;overflow:clip;aspect-ratio:var(--ar,1.45)}
+.crop img{position:absolute;left:0;top:0;width:calc(100%*var(--z,1));max-width:none;translate:calc(var(--x,0)*-100%) calc(var(--y,0)*-100%)}
+.shape{margin:0 auto;width:min(100%,calc(80vh*var(--r,1.4)));aspect-ratio:var(--r,1.4)}
+.turn{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:end;margin-top:clamp(40px,6vw,96px)}
+.turn .crop{grid-area:1/1/2/10;--ar:1.6}
+.note{grid-area:1/8/2/13;z-index:1;background:var(--ink);color:#fff;padding:clamp(22px,2.6vw,42px);margin-bottom:clamp(24px,4vw,64px)}
+.turn:nth-of-type(even) .crop{grid-column:4/13}.turn:nth-of-type(even) .note{grid-column:1/6}
+.note h3,.pairtxt h3{font-weight:var(--fat);letter-spacing:var(--tight);font-size:clamp(28px,3.1vw,50px);line-height:1;margin-bottom:.5em;text-wrap:balance}
+.note p{font-size:clamp(17px,1.35vw,20px);line-height:1.5}
+.pairtxt{margin-top:clamp(56px,7vw,112px)}
+.pairtxt+.ba{margin-top:clamp(20px,2.4vw,36px)}
+.ba .crop img{position:absolute;border:0;aspect-ratio:auto;object-fit:initial;width:calc(100%*var(--z,1))}.ba .crop{border:5px solid var(--ink)}
+.swaps{margin-top:clamp(56px,7vw,112px);border-top:3px solid currentColor}
+.swaps div{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,3vw,48px);padding:clamp(16px,1.8vw,28px) 0;border-bottom:3px solid currentColor;font-size:clamp(18px,1.6vw,24px);line-height:1.4}
+.swaps dd{margin:0;font-weight:700}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
+  .crop img{animation:drift linear both;animation-timeline:view()}
+  @keyframes drift{from{translate:calc(var(--x,0)*-100%) calc((var(--y,0) - var(--d,0))*-100%)}to{translate:calc(var(--x,0)*-100%) calc((var(--y,0) + var(--d,0))*-100%)}}}}
+@media(max-width:900px){.tell{grid-template-columns:minmax(0,1fr)}.tell.flip>.txt{order:0}
+  .turn .crop,.turn:nth-of-type(even) .crop{grid-area:1/1/2/13;--ar:1.25}
+  .note,.turn:nth-of-type(even) .note{grid-area:2/1/3/13;margin:-28px 20px 0 0}.turn:nth-of-type(even) .note{margin:-28px 0 0 20px}}
+/* .brief = what the client needed (left) and what we did, one row per kind of work (right); follows the first paper section */
+.brief{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,104px);align-items:start;padding-top:0}
+.brief h2{font-size:clamp(42px,6.8vw,112px);margin-bottom:.4em}
+.brief h3{font-weight:var(--fat);letter-spacing:var(--tight);font-size:clamp(24px,2.2vw,34px);margin-bottom:.6em}
+.brief .swaps{margin-top:0}.brief .swaps div{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}.brief dt{opacity:.7}
+@media(max-width:900px){.brief{grid-template-columns:minmax(0,1fr)}}
+/* screenshots of the client's site get a frame and a tag, so their words never pass for ours. --site is set on <body> per page */
+.crop:not(.shape){border-radius:12px;box-shadow:0 0 0 1px color-mix(in srgb,currentColor 22%,transparent),0 26px 50px -30px rgb(0 0 0/.6)}
+.crop:not(.shape)::after{content:"Screenshot · " var(--site,"");position:absolute;left:12px;top:12px;z-index:1;max-width:calc(100% - 24px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:7px 12px 7px 25px;border-radius:99px;background:radial-gradient(circle at 13px 50%,#5bd35b 3.5px,transparent 4.5px),rgb(11 11 11/.86);color:#fff;font:600 12px/1 var(--font);letter-spacing:.02em;pointer-events:none}
+.ba .crop{border-radius:0}

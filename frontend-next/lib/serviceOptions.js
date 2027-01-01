@@ -39,4 +39,8 @@ export const serviceGroups = [
     label: 'SEO',
     options: ['On-Page Optimization', 'Off-Page Optimization', 'Local SEO', 'Technical SEO Audit', 'Keyword Research', 'Content Optimization'],
   },
+  {
+    label: 'Marketing & Apps',
+    options: ['Mobile App Development', 'Social Media Marketing', 'Content Writing'],
+  },
 ];

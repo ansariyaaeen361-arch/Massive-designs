@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Elevate VR Website - Massive Designs</title>
+<link rel="canonical" href="https://massive-designs.com/projects/elevate-vr.html">
+<meta name="description" content="How Massive Designs built the Elevate VR website: a gaming trailer in Idaho with clear prices, four booking steps and its own mascot.">
+<link rel="icon" href="https://massive-designs.com/img/logo/logo.png">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="case.css">
+<style>
+/* the client's own colours: trailer black, neon green */
+:root{--c:#060b06;--neon:#3dfb1c;--deep:#17a30a;--t:var(--neon);--page:#050905}
+.name{font-size:min(18vw,38vh);top:calc(var(--bar) + 2vh)}
+.name span{display:inline}
+.guy{--h:calc(85svh - var(--bar));height:var(--h);width:var(--h);right:9vw;bottom:-5svh}
+#l,#r{transform-box:view-box}#l{transform-origin:150px 1000px}#r{transform-origin:850px 1000px}
+
+.intro .btn,.view .cap{background:var(--neon);color:var(--ink)}.cap .say{color:var(--ink)}
+.intro .btn:hover{background:#fff}
+.extra{background:var(--neon);color:var(--ink)}
+.rig{display:grid;grid-template-columns:2.25fr 1fr;gap:clamp(8px,1vw,14px);margin-top:clamp(32px,5vw,72px)}
+.rig img{width:100%;height:100%;object-fit:cover}
+.rig img:nth-child(1){aspect-ratio:3/2}
+.pocket{background:var(--c)}.phones img{border-color:var(--neon)}
+@media(max-width:700px),(max-aspect-ratio:4/5){
+  .name{font-size:min(26.5vw,18vh)}.name span{display:block}
+  .guy{--h:min(50svh,104vw);right:calc(50vw - var(--h)*.5);bottom:auto;top:29svh}
+  @media(max-height:720px){.guy{--h:42svh}}
+  .rig{grid-template-columns:1fr}.rig img:nth-child(2){aspect-ratio:1;object-position:50% 40%}
+}
+.neon{background:var(--neon);color:var(--ink)}
+.dark h2{color:var(--neon)}
+</style>
+</head>
+<body style="--site:'elevatevridaho.com'">
+<a class="skip" href="#job">Skip to the story</a>
+<header class="bar">
+  <a href="https://massive-designs.com/"><img src="https://massive-designs.com/img/logo/logo.png" alt="Massive Designs home"></a>
+  <nav aria-label="Main" id="links">
+    <a href="https://massive-designs.com/">Home</a><a href="https://massive-designs.com/about/">About</a><a href="https://massive-designs.com/services/">Services</a><a href="./#websites" aria-current="true">Projects</a><a href="https://massive-designs.com/packages/">Packages</a><a href="https://massive-designs.com/contact/">Contact</a><a href="https://news.massive-designs.com/">Blogs</a><a href="https://massive-designs.com/areas-we-serve/">Areas We Serve</a><a href="https://massive-designs.com/website-audit/">Website Audit</a>
+  </nav>
+  <a class="go" href="https://massive-designs.com/contact/">Get a free design</a>
+  <details class="menu"><summary>Menu</summary></details>
+</header>
+
+<main>
+<div class="story" id="story"><div class="stage">
+  <div class="first" id="first">
+    <div class="scene" id="scene">
+      <h1 class="name" aria-label="Elevate VR"><span aria-hidden="true">Elevate </span><span aria-hidden="true">VR</span></h1>
+      <svg class="guy" viewBox="0 0 1000 1000" role="img" aria-label="The Elevate VR mascot: a smiling robot in a VR headset, holding two game controllers">
+        <g fill="#3dfb1c">
+          <path d="M306 1000C300 900 340 850 420 836H580C660 850 700 900 694 1000Z"/>
+          <path stroke="#060b06" stroke-width="26" paint-order="stroke" d="M236 30C214 104 222 190 262 262L372 176C312 140 262 96 236 30ZM764 30C786 104 778 190 738 262L628 176C688 140 738 96 764 30Z"/>
+          <path d="M500 128C690 128 796 250 796 430V590C796 740 664 816 500 816S204 740 204 590V430C204 250 310 128 500 128Z"/>
+          <rect x="118" y="392" width="70" height="210" rx="35"/><rect x="812" y="392" width="70" height="210" rx="35"/>
+        </g>
+        <path d="M222 322C330 222 670 222 778 322M250 282C350 190 650 190 750 282" fill="none" stroke="#060b06" stroke-width="13"/>
+        <path d="M352 1000C356 930 420 902 500 902S644 930 648 1000Z" fill="#060b06"/><circle cx="500" cy="978" r="40" fill="none" stroke="#3dfb1c" stroke-width="12"/>
+        <path d="M388 688Q500 716 612 688Q590 768 500 768T388 688Z" fill="#060b06"/><path d="M462 748Q500 738 538 748V764Q500 772 462 764Z" fill="#dfffd6"/>
+        <path id="hole" data-fill="500,430,480,156" d="M500 330C620 330 745 326 772 376C802 440 792 560 735 602C672 642 602 592 560 548Q500 492 440 548C398 592 328 642 265 602C208 560 198 440 228 376C255 326 380 330 500 330Z" fill="#060b06" stroke="#060b06" stroke-width="40"/>
+        <ellipse cx="500" cy="606" rx="42" ry="27" fill="#060b06"/>
+        <g id="l"><path d="M262 990Q190 960 176 850" fill="none" stroke="#3dfb1c" stroke-width="96" stroke-linecap="round"/><g id="pad"><path d="M92 700C126 672 196 672 232 700C272 730 292 830 262 856C232 878 206 818 162 818S92 878 62 856C32 830 52 730 92 700Z" fill="#060b06" stroke="#3dfb1c" stroke-width="15"/><g fill="#3dfb1c"><circle cx="162" cy="722" r="13"/><circle cx="162" cy="776" r="13"/><circle cx="135" cy="749" r="13"/><circle cx="189" cy="749" r="13"/></g></g></g>
+        <g id="r"><path d="M738 990Q810 960 824 850" fill="none" stroke="#3dfb1c" stroke-width="96" stroke-linecap="round"/><use href="#pad" x="676"/></g>
+      </svg>
+    </div>
+    <div class="intro" id="intro">
+      <p>A gaming trailer that drives to your party, anywhere in Idaho.</p>
+      <div class="acts"><a class="btn" href="https://elevatevridaho.com/" target="_blank" rel="nofollow noopener">Visit the site</a><a class="btn" href="./#websites">All websites</a></div>
+    </div>
+  </div>
+  <div class="over"><div class="scene"><svg class="guy" viewBox="0 0 1000 1000" aria-hidden="true" fill="none" stroke-linecap="round">
+    <path d="M500 330C620 330 745 326 772 376C802 440 792 560 735 602C672 642 602 592 560 548Q500 492 440 548C398 592 328 642 265 602C208 560 198 440 228 376C255 326 380 330 500 330Z" stroke="#3dfb1c" stroke-width="7"/>
+    <path d="M262 402C288 372 350 366 420 366M738 402C726 386 704 378 680 374" stroke="#dfffd6" stroke-width="17"/></svg></div></div>
+  <!-- data-d / data-m: where the camera looks on desktop / phone: from x,y,zoom to x,y,zoom (fractions of the picture) -->
+  <section class="view" data-d=".5,.3,1.25 .5,.9,1.04" data-m=".5,.5,1.05 .5,.42,1.15"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/elevate-vr/phone-top.jpg"><img src="img/elevate-vr/desk-top.jpg" alt="Home page headline: Welcome to the ultimate gaming trailer experience in Idaho"></picture>
+    <div class="cap"><div class="say">What it is. Where it is.</div><p>A gaming trailer, in Idaho. The headline says both before you touch anything.</p></div></section>
+  <section class="view" data-d=".5,.45,1 .5,.62,1.2" data-m=".5,.5,1 .5,.5,1.1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/elevate-vr/phone-packages.jpg"><img src="img/elevate-vr/desk-packages.jpg" alt="Three birthday packages with prices: $449, $649 and $849"></picture>
+    <div class="cap"><div class="say">Prices, out loud.</div><p>Three birthday packages and three for companies. Every one shows its price.</p></div></section>
+  <section class="view" data-d=".35,.3,1.3 .5,1,1" data-m=".5,.3,1 .5,.4,1.08"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/elevate-vr/phone-steps.jpg"><img src="img/elevate-vr/desk-steps.jpg" alt="How it works in four numbered steps, from booking to playing"></picture>
+    <div class="cap"><div class="say">Four steps to “game on”.</div><p>Book, choose, they set up, you play. Nothing else to work out.</p></div></section>
+</div></div>
+
+<section class="work tell paper" id="job"><div class="txt"><h2>Kids get it in a second.</h2><p>Elevate VR drives a trailer full of games to your event: VR headsets, consoles on big screens and a racing simulator.</p><p>The adult paying for it takes longer. The website had to excite one and convince the other.</p></div>
+  <figure class="crop" style="--z:1.5;--x:0.17;--y:0.2;--d:0.02;--ar:1.45"><img loading="lazy" src="img/elevate-vr/desk-top.jpg" alt="The home page headline in white and glowing green"></figure>
+  <dl class="facts"><div><dt>Client</dt><dd>Elevate VR</dd></div><div><dt>Based in</dt><dd>Boise, Idaho</dd></div><div><dt>What we made</dt><dd>Website</dd></div></dl></section>
+
+<section class="work brief paper"><div class="txt"><h2>The brief.</h2><p>Elevate VR needed a site that excites the kids and convinces the adult who pays.</p><p>It had to say what the trailer is, where it goes, what it costs and who runs it on the day.</p></div>
+  <div><h3>What we did</h3><dl class="swaps"><div><dt>Branding</dt><dd>The trailer’s black, neon green and robot, carried onto the site</dd></div><div><dt>Pricing</dt><dd>Birthday and company packages, each with its price, and one switch between them</dd></div><div><dt>Process</dt><dd>Four steps from booking to playing</dd></div><div><dt>Design</dt><dd>Dark pages, with green light on the headline, prices and buttons</dd></div><div><dt>Phones</dt><dd>Packages stack into one column with prices kept big</dd></div></dl></div></section>
+
+<section class="work tell dark flip"><div class="txt"><h2>“But who sets it up?”</h2><p>A gaming trailer is easy to love and hard to picture. How much is it? Where does it go? Who runs it on the day?</p><p>Show only the fun and those questions stay open. Lead with the answers and it reads like a hire form.</p></div>
+  <figure class="crop" style="--z:1.9;--x:0.03;--y:0.1;--d:0.01;--ar:1.3"><img loading="lazy" src="img/elevate-vr/desk-steps.jpg" alt="Four numbered steps from booking to playing"></figure></section>
+
+<section class="work tell neon"><div class="txt"><h2>Switch it on.</h2><p>The trailer was already black with neon green letters and a grinning robot in a headset. That’s a strong look, so we didn’t invent a new one.</p><p>The website is a dark room, and the green is the light. It lands on the headline first, then the prices, then the buttons.</p></div>
+  <figure class="crop shape" style="--z:1.35;--x:0.13;--y:0.18;--d:0.02"><img loading="lazy" src="img/elevate-vr/desk-packages.jpg" alt="The packages page, cut in the shape of the robot’s visor"></figure></section>
+
+<section class="work turns paper"><h2>The fun, then the facts.</h2>
+  <div class="turn"><figure class="crop" style="--z:2.1;--x:0.25;--y:0.33;--d:0.008"><img loading="lazy" src="img/elevate-vr/desk-packages.jpg" alt="A switch between birthday events and corporate events above the packages"></figure><div class="note"><h3>Two kinds of party.</h3><p>A birthday and an office event aren’t the same thing, so one switch at the top changes all three prices.</p></div></div>
+  <div class="turn"><figure class="crop" style="--z:1.7;--x:0.09;--y:0.46;--d:0.01"><img loading="lazy" src="img/elevate-vr/desk-packages.jpg" alt="The birthday package prices in large green numbers"></figure><div class="note"><h3>No “call for a price”.</h3><p>$449, $649 and $849 for birthdays. The price is the biggest thing on every card.</p></div></div>
+  <div class="turn"><figure class="crop" style="--z:1.9;--x:0.045;--y:0.33;--d:0.01"><img loading="lazy" src="img/elevate-vr/desk-steps.jpg" alt="Step three: we arrive and set up"></figure><div class="note"><h3>They do the boring part.</h3><p>Step three says the team comes 45 minutes early, sets everything up and tests it before guests arrive.</p></div></div></section>
+
+<section class="work extra"><h2>You can’t miss it.</h2><p>Same green, same black, same grinning robot. The website looks like the trailer that pulls up outside.</p>
+  <div class="rig"><img loading="lazy" src="img/elevate-vr/site-photo.jpg" alt="Long black Elevate VR trailer with green lettering, parked on a street"><img loading="lazy" src="img/elevate-vr/site-logo.png" alt="Front of the trailer with the mascot and phone number"></div></section>
+
+<section class="work pocket"><div><h2>Ready to book.</h2><p>A parent can see what turns up, what it costs and who runs it, then press “Book now”. The robot can do the shouting.</p><p>On a phone, packages and steps stack into one column, with big green buttons for a thumb.</p><a class="btn" href="https://elevatevridaho.com/" target="_blank" rel="nofollow noopener">Visit the site</a></div>
+  <div class="phones"><img loading="lazy" src="img/elevate-vr/phone-packages.jpg" alt="Birthday packages on a phone"><img loading="lazy" src="img/elevate-vr/phone-steps.jpg" alt="How it works on a phone"><img loading="lazy" src="img/elevate-vr/phone-gallery.jpg" alt="Gallery on a phone"></div></section>
+
+<a class="more" href="./#websites"><span>Back to</span> All websites</a>
+<section class="work lime end"><h2>Your first design is on us.</h2>
+  <div class="acts"><a class="btn" href="https://massive-designs.com/contact/">Get my free design</a><a class="btn alt" href="tel:+17869364483">+1 786 936 4483</a></div>
+  <small>New clients only. One complimentary design concept.</small></section>
+</main>
+<footer style="background:var(--ink)">
+  <div>Texas, United States<br><a href="tel:+17869364483">+1 786 936 4483</a></div>
+  <nav aria-label="Footer"><a href="https://massive-designs.com/privacy-policy/">Privacy Policy</a><a href="https://massive-designs.com/terms-conditions/">Terms and Conditions</a></nav>
+  <div>© 2020-2026 Massive Designs. All rights reserved.</div>
+</footer>
+
+<script>
+/* the robot works its controllers as you scroll */
+window.scene=q=>{const a=Math.sin(q*9)*9;document.querySelector('#l').style.transform=`rotate(${a}deg)`;document.querySelector('#r').style.transform=`rotate(${a}deg)`};
+</script>
+<script src="case.js"></script>
+</body>
+</html>

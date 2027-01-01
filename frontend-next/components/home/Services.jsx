@@ -7,7 +7,7 @@ const services = [
     number: '01',
     title: 'Web Design & Development',
     href: '/web-design-development',
-    image: '/img/home/dm-srv08.webp',
+    image: '/img/home/work-web.webp',
     description:
       'We plan, design and develop custom websites for Texas businesses, built around clear navigation, fast pages and mobile usability so visitors move from browsing to contacting you.',
     span: 'md:col-span-2 lg:col-span-7 lg:row-span-2',
@@ -17,18 +17,17 @@ const services = [
     number: '02',
     title: 'Branding & Logo Design',
     href: '/branding-logo-design',
-    image: '/img/home/dm-srv05.webp',
-    description:
-      'A consistent brand helps clients recognize you across proposals, meetings, and campaigns. We turn your logo, visual system, and core message into working guidelines.',
+    image: '/img/home/work-caps.webp',
+    description: 'A consistent brand helps clients recognize you. We design your logo, visual system and brand guidelines.',
     span: 'lg:col-span-5',
   },
   {
     number: '03',
     title: 'SEO Services',
     href: '/seo-services',
-    image: '/img/home/dm-srv-old-08.webp',
+    image: '/img/home/work-seo.webp',
     description:
-      'SEO that helps people find you when they are already looking for options, with measured updates that bring a steady flow of relevant visits.',
+      'We combine local SEO, keyword research and on-page optimization to bring you a steady flow of relevant visits.',
     span: 'lg:col-span-5',
   },
   {
@@ -36,26 +35,26 @@ const services = [
     title: 'Mobile App Development',
     href: '/mobile-app-development',
     image: '/img/home/dm-srv07.webp',
-    description:
-      'Custom iOS and Android apps for Texas companies, designed to fit your brand and connect smoothly with your website.',
+    description: 'Custom iOS and Android apps for Texas companies that match your brand and website.',
     span: 'lg:col-span-4',
   },
   {
     number: '05',
     title: 'Content Writing Services',
     href: '/content-marketing',
-    image: '/img/home/dm-srv02.webp',
+    image: '/img/home/work-blog.webp',
+    imageAlt: 'The Massive Designs blog with its latest articles on web design and SEO',
     description:
-      'SEO content and content strategy for Texas businesses, written to rank, attract the right buyers and turn visits into enquiries.',
+      'SEO content and content strategy for Texas businesses, written to rank and turn visits into inquiries.',
     span: 'lg:col-span-4',
   },
   {
     number: '06',
     title: 'Social Media Marketing',
     href: '/social-media-marketing',
-    image: '/img/home/dm-srv003.webp',
-    description:
-      'Content calendars, paid campaigns and community engagement across Facebook, Instagram and LinkedIn, kept consistent with your brand.',
+    image: '/img/home/work-social.webp',
+    imageAlt: 'Posts from the Massive Designs Instagram page',
+    description: 'Content calendars, paid campaigns and community engagement on Facebook, Instagram and LinkedIn.',
     span: 'md:col-span-2 lg:col-span-4',
   },
 ];
@@ -69,6 +68,14 @@ export default function Services() {
           <h2 className="mt-4 max-w-2xl text-4xl sm:text-5xl">
             Web Design &amp; Digital Marketing <span className="text-primary">Services in Texas</span>
           </h2>
+          <p className="mt-6 max-w-2xl text-sm leading-relaxed text-white/60">
+            We offer website design, branding, SEO and marketing for small businesses and growing brands in Texas.
+            Start with one service or combine them. See{' '}
+            <Link href="/services" className="text-primary hover:underline">
+              all our design and marketing services
+            </Link>
+            .
+          </p>
         </Reveal>
 
         <div className="mt-14 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-12 lg:auto-rows-[minmax(250px,auto)]">
@@ -83,7 +90,7 @@ export default function Services() {
               >
                 <img
                   src={service.image}
-                  alt={service.title}
+                  alt={service.imageAlt || service.title}
                   loading="lazy"
                   onError={(e) => {
                     e.currentTarget.style.display = 'none';
@@ -110,7 +117,7 @@ export default function Services() {
                   {service.description && (
                     <p
                       className={`mt-4 text-white/70 ${
-                        service.big ? 'max-w-xl text-sm sm:text-base' : 'line-clamp-3 max-w-md text-sm'
+                        service.big ? 'max-w-xl text-sm sm:text-base' : 'max-w-md text-sm'
                       }`}
                     >
                       {service.description}
@@ -127,6 +134,13 @@ export default function Services() {
           <Link href="/packages" className="text-primary hover:underline">
             web design and branding packages
           </Link>
+          , or read our guide to{' '}
+          <a
+            href="https://news.massive-designs.com/how-much-does-a-website-cost-in-texas-2026-real-pricing/"
+            className="text-primary hover:underline"
+          >
+            website design cost in Texas
+          </a>
           .
         </p>
       </div>

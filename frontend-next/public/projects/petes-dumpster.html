@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Pete’s Dumpster Rental Website - Massive Designs</title>
+<link rel="canonical" href="https://massive-designs.com/projects/petes-dumpster.html">
+<meta name="description" content="How Massive Designs built the Pete’s Dumpster Rental website: the town in the headline, three sizes with prices, and four steps from drop-off to pick-up.">
+<link rel="icon" href="https://massive-designs.com/img/logo/logo.png">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="case.css">
+<style>
+/* the client's own colours: dark green, leaf green and the navy purple from the logo */
+:root{--c:#0b4a2e;--leaf:#93c033;--navy:#22106a;--t:#fff;--page:#2b2118;--road:calc(clamp(20px,4vh,40px) + 52px + .9vh)}
+.guy{--w:min(61vw,96svh);width:var(--w);height:calc(var(--w)*.41);right:3vw;bottom:calc(var(--road) - .4svh)}
+.road{position:absolute;left:-60vw;right:-60vw;top:calc(100svh - var(--road));height:200vh;background:var(--navy)}
+.name{font-size:min(10.6vw,25vh);line-height:.98;z-index:0}
+.name b{font-weight:inherit}.name i{display:inline-block;font-style:normal;will-change:transform}.name .off{text-shadow:3px 0 var(--c),-3px 0 var(--c),0 3px var(--c),0 -3px var(--c)}
+.intro .btn{background:var(--leaf);color:var(--ink)}.intro .btn:hover{background:#fff}
+.guy{z-index:1}.intro p{max-width:15em}
+
+.extra{background:var(--leaf)}
+.loads{margin-top:clamp(28px,4vw,64px)}
+.loads>div{display:grid;grid-template-columns:clamp(190px,24vw,370px) 1fr auto;gap:clamp(16px,3vw,48px);align-items:center;border-top:3px solid var(--ink);padding:clamp(18px,2.4vw,36px) 0}
+.loads b{font:var(--fat) clamp(34px,4.6vw,74px)/1 var(--font);letter-spacing:var(--tight);white-space:nowrap}
+.loads strong{font-size:clamp(20px,1.9vw,28px);text-align:right}
+.ute{display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(4px,.8vw,12px)}
+.ute svg{width:100%;display:block}.ute svg:nth-child(5):last-child{width:50%}
+.pocket{background:var(--navy)}
+@media(max-width:700px),(max-aspect-ratio:4/5){
+  .name{font-size:min(19.6vw,12.8vh);line-height:.92}.name b{display:block}
+  .guy{--w:min(92vw,62svh);right:calc(50vw - var(--w)*.5);bottom:calc(clamp(20px,4vh,40px) + 150px + 3svh)}
+  .road{top:calc(100svh - clamp(20px,4vh,40px) - 150px - 3.6svh)}
+  .intro p{max-width:none}
+  .loads>div{grid-template-columns:1fr auto}.ute{grid-column:1/-1;grid-row:2}
+}
+.navy{background:var(--navy);color:#fff}.navy+.own{--on:#fff}
+</style>
+</head>
+<body style="--site:'petesdumpsters.com'">
+<a class="skip" href="#job">Skip to the story</a>
+<header class="bar">
+  <a href="https://massive-designs.com/"><img src="https://massive-designs.com/img/logo/logo.png" alt="Massive Designs home"></a>
+  <nav aria-label="Main" id="links">
+    <a href="https://massive-designs.com/">Home</a><a href="https://massive-designs.com/about/">About</a><a href="https://massive-designs.com/services/">Services</a><a href="./#websites" aria-current="true">Projects</a><a href="https://massive-designs.com/packages/">Packages</a><a href="https://massive-designs.com/contact/">Contact</a><a href="https://news.massive-designs.com/">Blogs</a><a href="https://massive-designs.com/areas-we-serve/">Areas We Serve</a><a href="https://massive-designs.com/website-audit/">Website Audit</a>
+  </nav>
+  <a class="go" href="https://massive-designs.com/contact/">Get a free design</a>
+  <details class="menu"><summary>Menu</summary></details>
+</header>
+
+<main>
+<div class="story" id="story" data-pre=".22" style="--long:860vh"><div class="stage">
+  <div class="first" id="first">
+    <div class="scene" id="scene">
+      <div class="road"></div>
+      <h1 class="name" aria-label="Pete’s Dumpster Rental"><span aria-hidden="true"><b>Pete’s</b> <b>Dumpster</b></span><span aria-hidden="true">Rental</span></h1>
+      <svg class="guy" viewBox="0 0 1000 410" role="img" aria-label="A big green dumpster standing on the road">
+        <g class="bump">
+          <polygon id="hole" data-fill="500,205,800,262" points="24,62 976,62 912,352 88,352" fill="#93c033"/>
+          <path fill="#7ba624" d="M184 74h16l24 278h-16ZM338 74h16l10 278h-16ZM508 74h16v278h-16ZM678 74h16l-10 278h-16ZM832 74h16l-24 278h-16Z"/><path fill="#b4dc52" d="M168 74h16l24 278h-16ZM322 74h16l10 278h-16ZM492 74h16v278h-16ZM662 74h16l-10 278h-16ZM816 74h16l-24 278h-16Z"/>
+        </g>
+      </svg>
+    </div>
+    <div class="intro" id="intro">
+      <p>Dumpsters for hire in Meridian and the towns around it.</p>
+      <div class="acts"><a class="btn" href="https://petesdumpsters.com/" target="_blank" rel="nofollow noopener">Visit the site</a><a class="btn" href="./#websites">All websites</a></div>
+    </div>
+  </div>
+  <div class="over"><div class="scene"><svg class="guy" viewBox="0 0 1000 410" aria-hidden="true">
+        <g class="bump" fill="#22106a">
+          <path d="M8 38H992V74H8Z"/><path d="M8 38H992V48H8Z" fill="#c8ec6c"/>
+          <path d="M20 74H36L100 340H900L964 74H980L920 372H80Z"/>
+          
+        </g>
+        <g fill="#0b0c0a"><path d="M150 372H250V384H150ZM750 372H850V384H750Z"/><circle cx="170" cy="386" r="22"/><circle cx="230" cy="386" r="22"/><circle cx="770" cy="386" r="22"/><circle cx="830" cy="386" r="22"/></g>
+        <g fill="#93c033"><circle cx="170" cy="386" r="7"/><circle cx="230" cy="386" r="7"/><circle cx="770" cy="386" r="7"/><circle cx="830" cy="386" r="7"/></g>
+      </svg></div></div>
+  <!-- data-d / data-m: where the camera looks on desktop / phone: from x,y,zoom to x,y,zoom (fractions of the picture) -->
+  <section class="view" data-d=".5,.5,1 .4,.85,1.1" data-m=".5,.4,1 .5,.55,1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/petes/phone-top.jpg"><img src="img/petes/desk-top.jpg" alt="Home page headline: Dumpster rentals in Boise, Idaho, with the town in green"></picture>
+    <div class="cap"><div class="say">It says your town.</div><p>The green word in the headline keeps changing: Eagle, Boise, Caldwell, Meridian.</p></div></section>
+  <section class="view" data-d=".5,1,1 .5,1,1.08" data-m=".5,.1,1 .5,.6,1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/petes/phone-prices.jpg"><img src="img/petes/desk-prices.jpg" alt="Three price cards: 10 yards for $250, 15 yards for $300 and 20 yards for $350"></picture>
+    <div class="cap"><div class="say">Prices up front.</div><p>Three sizes, each with its two-day price and the jobs it suits.</p></div></section>
+  <section class="view" data-d=".5,.4,1 .5,.8,1" data-m=".5,0,1 .5,1,1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/petes/phone-steps-tall.jpg"><img src="img/petes/desk-steps.jpg" alt="Four numbered steps: choose your size, we deliver, fill it up, we pick it up"></picture>
+    <div class="cap"><div class="say">Four steps. Gone.</div><p>Choose a size, get it delivered, fill it up, have it taken away.</p></div></section>
+</div></div>
+
+<section class="work tell paper" id="job"><div class="txt"><h2>The garage got out of hand.</h2><p>People hire a dumpster for a new kitchen, an old roof or a clear-out that grew. They want it gone, and they don’t want to become experts.</p><p>Pete’s is a family business in Meridian, Idaho, going since 2021. The site had to be as quick and straight as ringing Pete.</p></div>
+  <figure class="crop" style="--z:1.3;--x:0;--y:0.23;--d:0.02;--ar:1.45"><img loading="lazy" src="img/petes/desk-top.jpg" alt="The home page headline, Dumpster rentals in Boise Idaho, over a dark photo of rubbish"></figure>
+  <dl class="facts"><div><dt>Client</dt><dd>Pete’s Dumpster Rental</dd></div><div><dt>Based in</dt><dd>Meridian, Idaho</dd></div><div><dt>What we made</dt><dd>Website</dd></div></dl></section>
+
+<section class="work brief paper"><div class="txt"><h2>The brief.</h2><p>Pete’s needed a site as quick as ringing Pete.</p><p>Customers want three answers, do you come to my town, what size do I need and how much, and they want them without a phone call.</p></div>
+  <div><h3>What we did</h3><dl class="swaps"><div><dt>Pricing</dt><dd>Three sizes, each with its two-day price</dd></div><div><dt>Sizing</dt><dd>Sizes also counted in pickup loads</dd></div><div><dt>Local</dt><dd>The headline names the towns, and a map shows where they go</dd></div><div><dt>Process</dt><dd>Four steps, from choosing a size to pickup</dd></div><div><dt>Phones</dt><dd>Prices and the call button on the first screens</dd></div></dl></div></section>
+
+<section class="work tell navy flip"><div class="txt"><h2>Nobody thinks in cubic yards.</h2><p>Dumpsters are sold by the yard: 10, 15, 20. Most of us can’t picture that. Go too small and you’re stuck with half a pile. Go too big and you’ve paid for air.</p><p>And the price usually takes a phone call. That’s one more thing to put off until Saturday.</p></div>
+  <figure class="crop" style="--z:2.3;--x:0;--y:.3;--d:.02;--ar:1.35"><img loading="lazy" src="img/petes/desk-steps.jpg" alt="A yellow truck piled high with rubbish"></figure></section>
+
+<section class="work tell own"><div class="txt"><h2>Answer it before they ring.</h2><p>Three questions decide the job. Do you come here? What size do I need? How much is it?</p><p>We put all three on one page, with nothing to fill in first. The headline even changes to name the towns, so you see yours early.</p></div>
+  <figure class="crop shape" style="--z:1.1;--x:.045;--y:.12;--d:.02"><img loading="lazy" src="img/petes/desk-prices.jpg" alt="The three sizes, cut in the shape of the dumpster"></figure></section>
+
+<section class="work extra"><h2>How big is ten yards?</h2><p>Most people have no idea. So the site also counts in something they know: pickup loads.</p>
+  <div class="loads" id="loads"><div data-n="3"><b>10 yards</b><strong>$250</strong></div><div data-n="4.5"><b>15 yards</b><strong>$300</strong></div><div data-n="6"><b>20 yards</b><strong>$350</strong></div></div></section>
+
+<section class="work turns paper"><h2>Straight answers only.</h2>
+  <div class="turn"><figure class="crop" style="--z:1.25;--x:0.1;--y:0.2;--d:0.02"><img loading="lazy" src="img/petes/desk-towns.jpg" alt="A map with eight towns: Meridian, Eagle, Star, Garden City, Boise, Kuna, Nampa and Caldwell"></figure><div class="note"><h3>Eight towns on a map.</h3><p>From Meridian to Caldwell. Find your name and you know they’ll come.</p></div></div>
+  <div class="turn"><figure class="crop" style="--z:2.1;--x:0.265;--y:0.28;--d:0.02"><img loading="lazy" src="img/petes/desk-prices.jpg" alt="A size card listing the jobs it suits"></figure><div class="note"><h3>Named after your job.</h3><p>Each size says what it’s good for: garage cleanouts, bath remodels, kitchen remodels. You choose by the mess, not the maths.</p></div></div>
+  <div class="turn"><figure class="crop" style="--z:1.7;--x:0.08;--y:0.52;--d:0.01"><img loading="lazy" src="img/petes/desk-prices.jpg" alt="The two-day price at the bottom of each card, with the cost of extra days"></figure><div class="note"><h3>The price is the price.</h3><p>Delivery, pickup and two days are included, and each card says what extra time or weight costs before you ask.</p></div></div></section>
+
+<section class="work pocket"><div><h2>No homework.</h2><p>Town, size, price, book. You can sort out a dumpster on your phone while standing in the garage.</p><p>A round call button stays in the corner all the way down, for anyone who’d still rather talk to Pete.</p><a class="btn" href="https://petesdumpsters.com/" target="_blank" rel="nofollow noopener">Visit the site</a></div>
+  <div class="phones"><img loading="lazy" src="img/petes/phone-top.jpg" alt="Home page on a phone"><img loading="lazy" src="img/petes/phone-prices.jpg" alt="Prices on a phone"><img loading="lazy" src="img/petes/phone-steps.jpg" alt="The steps on a phone"></div></section>
+
+<a class="more" href="./#websites"><span>Back to</span> All websites</a>
+<section class="work lime end"><h2>Your first design is on us.</h2>
+  <div class="acts"><a class="btn" href="https://massive-designs.com/contact/">Get my free design</a><a class="btn alt" href="tel:+17869364483">+1 786 936 4483</a></div>
+  <small>New clients only. One complimentary design concept.</small></section>
+</main>
+<footer style="background:var(--ink)">
+  <div>Texas, United States<br><a href="tel:+17869364483">+1 786 936 4483</a></div>
+  <nav aria-label="Footer"><a href="https://massive-designs.com/privacy-policy/">Privacy Policy</a><a href="https://massive-designs.com/terms-conditions/">Terms and Conditions</a></nav>
+  <div>© 2020-2026 Massive Designs. All rights reserved.</div>
+</footer>
+
+<script>
+/* the name falls into the dumpster, letter by letter, as you scroll */
+{const name=document.querySelector('.name');name.querySelectorAll('b,span:last-child').forEach(w=>w.innerHTML=[...w.textContent].map(c=>`<i>${c}</i>`).join(''));
+const L=[...name.querySelectorAll('i')],bump=document.querySelectorAll('.bump'),n=L.length;
+window.scene=q=>{let hit=0;const em=parseFloat(getComputedStyle(name).fontSize);
+  L.forEach((l,i)=>{const at=i/n*.62,t=seg(q,at,at+.38),top=i%2, // every second letter ends on top of the pile and peeks out
+      x0=name.offsetLeft+l.offsetLeft+l.offsetWidth/2,y0=name.offsetTop+l.offsetTop+l.offsetHeight/2,
+      x1=g.x+g.w*(.13+.74*((i*7)%n)/(n-1)),y1=g.y+g.h*.14+em*(top?-.3:.12);
+    hit+=Math.sin(Math.PI*seg(q,at+.36,at+.44));
+    l.style.transform=t?`translate(${(x1-x0)*t}px,${mix(y0,y1,t*t)-y0-Math.sin(Math.PI*t)*em*.45}px) rotate(${t*((i*53)%90-45)}deg) scale(${mix(1,.86,t)})`:'';l.classList.toggle('off',t>0)});
+  bump.forEach(b=>b.setAttribute('transform',`translate(0 ${hit*5})`))}}
+/* pickup trucks, as many as the site says fit in each size */
+document.querySelectorAll('#loads>div').forEach(d=>{const u=document.createElement('div');u.className='ute';u.setAttribute('role','img');u.setAttribute('aria-label',`About ${d.dataset.n} pickup loads`);
+  for(let k=+d.dataset.n;k>0;k--)u.insertAdjacentHTML('beforeend',`<svg viewBox="0 0 ${k<1?100:200} 84"><path fill="#fff" d="M12 34 20 20 34 25 46 9 62 18 78 7 92 22 99 34Z"/><path fill="#22106a" d="M4 32H104V16Q105 8 113 8H143Q150 8 155 15L167 32 187 37Q196 39 196 48V64H4ZM115 16V32H156L146 16Z"/><circle cx="42" cy="64" r="16" fill="#0b0c0a"/><circle cx="158" cy="64" r="16" fill="#0b0c0a"/><circle cx="42" cy="64" r="6" fill="#fff"/><circle cx="158" cy="64" r="6" fill="#fff"/></svg>`);d.firstChild.after(u)});
+</script>
+<script src="case.js"></script>
+</body>
+</html>

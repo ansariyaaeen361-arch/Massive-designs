@@ -3,7 +3,9 @@ import { SITE_URL } from '../lib/schema';
 import Hero from '../components/home/Hero';
 import Stats from '../components/home/Stats';
 import Services from '../components/home/Services';
+import WhoWeBuildFor from '../components/home/WhoWeBuildFor';
 import WhyChooseUs from '../components/home/WhyChooseUs';
+import FounderNote from '../components/home/FounderNote';
 import PortfolioTeaser from '../components/home/PortfolioTeaser';
 import VideoShowcase from '../components/home/VideoShowcase';
 import Testimonials from '../components/home/Testimonials';
@@ -35,7 +37,9 @@ export default function Home() {
       <Hero />
       <Stats />
       <Services />
+      <WhoWeBuildFor />
       <WhyChooseUs />
+      <FounderNote />
       <PortfolioTeaser />
       <VideoShowcase />
       <Testimonials />

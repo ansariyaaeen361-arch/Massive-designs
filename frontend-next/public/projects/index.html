@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Projects - Massive Designs</title>
+<link rel="canonical" href="https://massive-designs.com/projects/">
+<meta name="description" content="Discover Massive Design's client work in Texas web, app, brand &amp; marketing projects built to elevate businesses and drive results.">
+<link rel="icon" href="https://massive-designs.com/img/logo/logo.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#jump">Skip to the projects</a>
+<header class="bar">
+  <a href="https://massive-designs.com/"><img src="https://massive-designs.com/img/logo/logo.png" alt="Massive Designs home"></a>
+  <nav aria-label="Main" id="links">
+    <a href="https://massive-designs.com/">Home</a><a href="https://massive-designs.com/about/">About</a><a href="https://massive-designs.com/services/">Services</a><a href="#top" aria-current="page">Projects</a><a href="https://massive-designs.com/packages/">Packages</a><a href="https://massive-designs.com/contact/">Contact</a><a href="https://news.massive-designs.com/">Blogs</a><a href="https://massive-designs.com/areas-we-serve/">Areas We Serve</a><a href="https://massive-designs.com/website-audit/">Website Audit</a>
+  </nav>
+  <a class="go" href="https://massive-designs.com/contact/">Get a free design</a>
+  <details class="menu"><summary>Menu</summary></details>
+</header>
+
+<main id="top">
+<div class="trip" id="trip"><div class="stage">
+  <div class="open" id="open">
+    <h1 aria-label="Massive Projects"><span class="line" id="l1" aria-hidden="true">MASSIVE</span><span class="line" id="l2" aria-hidden="true">Projects</span></h1>
+    <div class="foot" id="foot">
+      <p>Logos, print, websites and workwear for small businesses.</p>
+      <div class="acts"><a class="btn" href="https://massive-designs.com/contact/">Get a free design</a><a class="btn alt" href="tel:+17869364483">+1 786 936 4483</a></div>
+    </div>
+  </div>
+  <div class="shots" id="shots">
+    <!-- data-l: where the duck logo sits in the photo: centre x, centre y, width (fractions); data-a: height/width -->
+    <figure class="shot" data-l=".556,.395,.504" data-a=".8869"><img src="https://massive-designs.com/cms/wp-content/uploads/2026/04/merchandise-17.jpg" alt="Duck 'N Dive Pools logo printed on black fabric"><figcaption class="say">It’s a logo.</figcaption></figure>
+    <figure class="shot" data-l=".505,.5,.657" data-a="1.986"><img src="https://massive-designs.com/cms/wp-content/uploads/2026/04/deliveredproducts2.jpg" alt="The same logo on the back of a hoodie being worn"><figcaption class="say">It’s a hoodie.</figcaption></figure>
+    <figure class="shot" data-l=".532,.442,.379" data-a="1.3333"><img src="https://massive-designs.com/cms/wp-content/uploads/2026/04/deliveredproducts4.jpg" alt="The same logo on a blue sign on a truck door"><figcaption class="say">It’s a truck door.</figcaption></figure>
+    <figure class="shot" data-l=".573,.387,.068" data-a=".5964"><img src="https://massive-designs.com/cms/wp-content/uploads/2026/04/deliveredproducts10.jpg" alt="A red pickup carrying the same sign on its tailgate and door"><i class="plate"></i><figcaption class="say">It’s out on the road.</figcaption></figure>
+  </div>
+  <div class="who" id="who" aria-hidden="true"><b>Duck ’N Dive Pools</b><div class="say" id="say"></div></div>
+</div></div>
+
+<nav class="jump" id="jump" aria-label="Project types"></nav>
+<div id="work">
+<section class="work lime" id="websites"><h2>Websites</h2><div class="sites"></div></section>
+<section class="work dark" id="logos"><h2>Logos</h2><div class="stickers"></div></section>
+<section class="work paper" id="print"><h2>Cards &amp; flyers</h2><div class="pile"></div></section>
+<section class="work dark" id="delivered"><h2>Delivered</h2><div class="pile"></div></section>
+<section class="work paper" id="animation"><h2>Animation</h2><div class="reels"></div></section>
+</div>
+<a class="more" id="more" href="#logos"></a>
+<section class="work lime end"><h2>Your first design is on us.</h2>
+  <div class="acts"><a class="btn" href="https://massive-designs.com/contact/">Get my free design</a><a class="btn alt" href="tel:+17869364483">+1 786 936 4483</a></div>
+  <small>New clients only. One complimentary design concept.</small></section>
+</main>
+<footer>
+  <div>Texas, United States<br><a href="tel:+17869364483">+1 786 936 4483</a></div>
+  <nav aria-label="Footer"><a href="https://massive-designs.com/privacy-policy/">Privacy Policy</a><a href="https://massive-designs.com/terms-conditions/">Terms and Conditions</a></nav>
+  <div>© 2020-2026 Massive Designs. All rights reserved.</div>
+</footer>
+<dialog id="box" aria-label="Project"><img id="pic" alt=""><p id="cap"></p><div class="ctl"><button id="prev">Previous</button><button id="next">Next</button><button id="shut">Close</button></div></dialog>
+
+<script>
+const UP='https://massive-designs.com/cms/wp-content/uploads/2026/', $=s=>document.querySelector(s);
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)), seg=(p,a,b)=>clamp((p-a)/(b-a)), mix=(a,b,t)=>a+(b-a)*t, io=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+
+/* ---- the work: number = file number on the live site ---- */
+const LOGOS={1:'Buns and Guns',18:"Momma's Boy Bulldogs",56:'Boombox pigeon mascot',8:'Gwin Panda Gaming',40:"Ginny's Custom Cookies",16:'Hair Boutique',52:'West Coast Custom',10:'Shots N Tequila',2:'Anointed Hands Beauty Salon',20:"That Lady's Cleaning Service",41:"Jose's Filipino BBQ",12:'American Sports Cards',29:'Elk Mechanicals',19:'The Fancy Way Extensions',4:'Trinity Consulting Solutions',58:'Adore Your Yoni LLC',5:'2 Twenty Customs',36:'Pretty boutique',25:'Luminous Touch Detailing',42:'Little Rascals Exotics',37:'Pamela Nails',7:'Stand on Business Solutions',57:'Craft business mascot',44:'Inoboo fragrance',54:'Stoned Gamer',28:'Clara Mae Construction',9:"Bellísima's Salon",55:'Skye Company',22:'Bay Area Exotics',35:'Rocket City',38:'Flawless Beautii',26:'Airlex Fast Services',59:'Ideal Goddess',24:'JnD Car Rental',3:"Brooklyn's Travel",61:'Craft business mascot',39:'Excavator',60:'Melisssa Lashes',30:'East Coast Concrete Solution',6:'TM Trendy Collection',62:'True Beauty',27:'Luminous Touch Detailing'};
+const PRINT={'flyer-16':'Beauty flyer','brandings-14':"Atud & Son's card",'flyer-15':'House of nails flyer','Bcard-1':'Business cards','flyer-4':'Now accepting new clients flyer','Bcard-7':'Business cards','flyer-1':'Self-drive services flyer','brandings-13-2':'Tax brand kit','Bcard-9':'Business cards','flyer-18':'Hair offer flyer','brandings-16':'Fuertes Moving Company card','flyer-8':'Tax solutions flyer','Bcard-3':'Leyton Car Rental card','flyer-9':'Jotform design flyer','brandings-19':'Swift Home card','flyer-12':'Referral program flyer','Bcard-5':'Business cards','flyer-10':'Be our guest flyer','brandings-20':'Home services card','brandings-1':'Tax flyer kit','Bcard-6':'Business cards','flyer-3':'Car rental flyer','flyer-7':'Tax code meanings flyer','Bcard-4':'Business cards','brandings-13-3':'Brand kit','brandings-17':'Clara Mae Construction card','flyer-13':'We offer flyer','Bcard-2':'Business cards','flyer-6':'Documents flyer','brandings-22':'Happy Homes card','flyer-5':'Checklist flyer','Bcard-8':'Business cards','brandings-13-7':'Directions flyer','flyer-2':'Car rental flyer','brandings-15':'Photography card','brandings-13-4':'Brand kit','flyer-11':'Vacation voucher flyer','brandings-21':'Happy Homes card','brandings-13-5':'Tax flyer set'};
+const SITES={14:'Gaming trailer',12:'Happy Homes',9:'Comic book illustration',2:'Yates Services of Memphis',15:'Carpet repair',10:'AI automation',6:'Spa salon',28:'Airlex Fast Services',7:'Dumpster rentals',16:'Home improvement',11:'Jedi Atlantis',8:'Yard care',20:'Customer support outsourcing',3:'Landscaping and tree services',24:'Fitness blog',4:'Drywall and painting',19:'Online courses',27:'Digital marketing agency',5:'Home remodeling',17:'Bookkeeping and accounting',13:'GlobalDesk News',1:'Home repair and plumbing',22:'Vertex Tech Hub',23:'Comparison site',21:'TopFreeTools'};
+const MADE={'merchandise-30':'Wil & Co. Painting shirt','deliveredproducts1':"Duck 'N Dive Pools hoodie",'merchandise-36':'A&C shirt','deliveredproducts3':"Duck 'N Dive Pools door sign",'merchandise-8':'A&C caps','merchandise-13':'Safety Garage Door hoodie','merchandise-28':'Right Home shirt, back','deliveredproducts6':'Wil & Co. Painting hoodie','merchandise-14':'Swift Home hoodie','deliveredproducts7':'Truck door sign','merchandise-35':'A&C shirt, back','merchandise-16':"Duck 'N Dive Pools zip hoodie",'merchandise-11':'Safety Garage Door cap','merchandise-32':'Swift Home shirt','merchandise-20':'Wil & Co. hoodie, front','deliveredproducts9':'Wil & Co. Painting shirt','merchandise-25':'A&C polo','deliveredproducts5':'Photography card, boxed','merchandise-24':'A&C polo','merchandise-29':'Right Home shirt, front','deliveredproducts13':'Truck door sign','merchandise-18':'Embroidered shirt','merchandise-21':'Swift Home polo','merchandise-31':'Wil & Co. shirt, front'};
+const REELS=['animation1-1','animation-2','animation-3','animation-4','animation-5','animation-6','animation-7'];
+const ext={'merchandise-21':'png','merchandise-30':'png','merchandise-31':'png'};
+const logoURL=n=>UP+'04/logo-'+n+(n==5||n==12?'.jpg':'')+'.jpg', imgURL=n=>UP+'04/'+n+'.'+(ext[n]||'jpg');
+const siteURL=n=>UP+(n==10?'04/web-project-10-scaled-e1788909012556':([1,4,6,9,12,14,15,19,20,27,28].includes(+n)?'04':'09')+'/web-project-'+n+(n==21?'':'-scaled'))+'.webp';
+/* object keys that are numbers get sorted, so logos and sites carry an explicit order */
+const LO=[1,18,56,8,40,16,52,10,2,20,41,12,29,19,4,58,5,36,25,42,37,7,57,44,54,28,9,55,22,35,38,26,59,24,3,61,39,60,30,6,62,27];
+/* websites with their own story page: [address, client colour] */
+/* redesigned since the portfolio pictures were taken */
+const FRESH={21:'img/topfreetools/tile.jpg',13:'img/globaldesk/tile.jpg',22:'img/vertex/tile.jpg'};
+const CASES={12:['happy-homes.html','#e81e25'],2:['yates-services.html','#2b62b4'],14:['elevate-vr.html','#060b06'],10:['mental-forge.html','#43127a'],7:['petes-dumpster.html','#0b4a2e'],21:['topfreetools.html','#e4e6e1'],13:['globaldesk.html','#0a2a5c'],22:['vertex-tech-hub.html','#a3161a'],8:['mustard-seed.html','#c6dc45'],1:['aguileras-home-repair.html','#2997e4'],4:['top-notch.html','#e9e7f4'],11:['jedi-atlantis.html','#0b0b14'],16:['baldovinos.html','#fd8259'],3:['santos.html','#fdd406'],19:['atlaslearners.html','#7f3fc8'],28:['airlex.html','#0b2a63'],5:['vip-renovation.html','#0f2b46'],9:['mfm-designs.html','#ffbd12']};
+const SO=[12,21,2,13,14,22,10,7,8,1,4,11,16,15,3,19,28,5,9,6,20,24,27,17,23];
+const SHAPE={print:[1,.6,1.282,.667,1,1,1.333,1,.667,1,.6,1.25,1,1.25,.667,1.25,.667,1.25,.6,1.25,.667,1.333,1.25,.75,1.25,.667,1.25,.667,1.25,.6,1.25,1,1.25,1.333,.647,1.25,1.25,.6,1.25],
+  delivered:[1.214,1.894,1.402,1.333,.562,1.779,1.295,1.333,1.274,1.35,1.779,.766,1.779,1.476,1.035,1.333,1.779,1.333,1.514,1.288,1.333,1.778,.697,1.153]}; // height/width, so nothing jumps while photos load
+const fill=(sel,list)=>{const el=$(sel);for(const [src,name] of list){const b=document.createElement('button'),i=new Image;i.loading='lazy';i.alt=name;i.src=src;b.append(i);b.style.setProperty('--r',(el.children.length*47%11-5)*.8+'deg');el.append(b)}};
+for(const k in SHAPE)queueMicrotask(()=>document.querySelectorAll('#'+k+' img').forEach((i,n)=>i.style.aspectRatio='1/'+SHAPE[k][n]));
+fill('#logos .stickers',LO.map(n=>[logoURL(n),LOGOS[n]]));
+fill('#print .pile',Object.entries(PRINT).map(([n,t])=>[imgURL(n),t]));
+fill('#websites .sites',SO.map(n=>[FRESH[n]||siteURL(n),SITES[n]]));
+const TALL=[[5,6,7],[7,5,6],[6,7,5]],row=[1,1,1]; // three uneven columns that finish level
+[...$('.sites').children].forEach((b,i)=>{const c=i%3,story=CASES[SO[i]];if(story){const a=document.createElement('a');a.href=story[0];a.style.setProperty('--c',story[1]);a.append(...b.childNodes);b.replaceWith(a);b=a}
+  const n=TALL[c][(i/3|0)%3],t=document.createElement('b');b.style.setProperty('--at',`${row[c]}/${c+1}/span ${n}/span 1`);row[c]+=n;t.textContent=SITES[SO[i]];t.setAttribute('aria-hidden','true');b.append(t);if(story)t.insertAdjacentHTML('beforeend','<small>See how we did it</small>')});
+fill('#delivered .pile',Object.entries(MADE).map(([n,t])=>[imgURL(n),t]));
+REELS.forEach((n,i)=>{const b=document.createElement('button');b.setAttribute('aria-label','Play logo animation '+(i+1));
+  b.innerHTML=`<video muted loop playsinline preload="none"></video><span>Play</span>`;const v=b.firstChild;
+  new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){v.preload='metadata';v.src=UP+'04/'+n+'.mp4#t=5';o.disconnect()}},{rootMargin:'600px'}).observe(b);
+  b.onclick=()=>{const go=v.paused;go?v.play():v.pause();b.classList.toggle('playing',go);b.setAttribute('aria-label',(go?'Pause':'Play')+' logo animation '+(i+1))};$('.reels').append(b)});
+
+/* ---- one category at a time ---- */
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches, wait=ms=>new Promise(r=>setTimeout(r,ms));
+const cats=[...document.querySelectorAll('#work>section')], work=$('#work'), link=new Map, pop='cubic-bezier(.16,1,.3,1)';
+let now=null,turn=0;
+cats.forEach(s=>{const h=s.querySelector('h2'),name=h.textContent,a=document.createElement('a');s.hidden=true;s.name_=name;
+  a.href='#'+s.id;a.append(name+' ');a.insertAdjacentHTML('beforeend',`<span>${s.lastElementChild.children.length}</span>`);$('#jump').append(a);link.set(s,a);
+  a.onpointerenter=()=>[...s.querySelectorAll('img')].slice(0,9).forEach(i=>i.loading='eager');
+  h.setAttribute('aria-label',name);h.tabIndex=-1;h.style.outline='none';
+  h.innerHTML=name.split(' ').map(w=>`<span class="w" aria-hidden="true">${[...w].map(c=>`<i>${c=='&'?'&amp;':c}</i>`).join('')}</span>`).join(' ')});
+const stick=()=>$('#jump').offsetHeight+$('.bar').offsetHeight;
+const seen=s=>[...s.lastElementChild.children].filter(b=>{const r=b.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight});
+/* letters fly past the visitor on the way out and land from the front on the way in, like the opening */
+const letters=(s,out)=>{const L=[...s.querySelectorAll('h2 i')],m=(L.length-1)/2;L.forEach((l,i)=>{const far={transform:`translate(${(i-m)*(out?150:90)}px,${out?-60:40}px) scale(${out?4.2:3})`,opacity:0},near={transform:'none',opacity:1};
+  l.animate(out?[near,{opacity:1,offset:.6},far]:[far,{opacity:1,offset:.35},near],{duration:out?300:560,delay:out?0:90+i*26,easing:out?'cubic-bezier(.6,0,.9,.4)':pop,fill:out?'forwards':'backwards'})})};
+async function go(s,{push,top,instant}={}){
+  const me=++turn;
+  if(push&&location.hash!='#'+s.id)history.pushState(null,'','#'+s.id);
+  link.forEach((a,k)=>k==s?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
+  const a=link.get(s);$('#jump').scrollTo({left:a.offsetLeft-(vwNow()-a.offsetWidth)/2,behavior:instant||reduce?'instant':'smooth'});
+  cats.forEach(c=>c.getAnimations({subtree:true}).forEach(x=>x.cancel()));
+  const anim=!instant&&!reduce&&now&&now!=s;
+  if(anim){letters(now,true);seen(now).forEach((b,i)=>b.animate([{},{transform:`translateY(70px) rotate(${i%2?3:-3}deg)`,opacity:0}],{duration:230,delay:Math.min(i,8)*10,easing:'ease-in',fill:'forwards'}));
+    work.style.background=getComputedStyle(now).backgroundColor;await wait(300);if(me!=turn)return}
+  if(now&&now!=s){now.querySelectorAll('video').forEach(v=>{if(!v.paused)v.closest('button').click()});now.getAnimations({subtree:true}).forEach(x=>x.cancel())}
+  cats.forEach(c=>c.hidden=c!=s);now=s;
+  const nx=cats[(cats.indexOf(s)+1)%cats.length];$('#more').href='#'+nx.id;$('#more').innerHTML='<span>Next</span> ';$('#more').append(nx.name_);
+  const y=work.getBoundingClientRect().top-stick();if(top||y<0)scrollTo({top:scrollY+y,behavior:'instant'});
+  if(anim){const h=innerHeight;s.animate([{clipPath:'inset(0 0 calc(100% - 0px) 0)'},{clipPath:`inset(0 0 calc(100% - ${h}px) 0)`}],{duration:420,easing:pop});letters(s,false);
+    seen(s).forEach((b,i)=>b.animate([{transform:`translateY(110px) rotate(${i%2?5:-5}deg)`,opacity:0},{transform:'none',opacity:1}],{duration:520,delay:170+Math.min(i,14)*28,easing:pop,fill:'backwards'}))}
+}
+const vwNow=()=>$('#jump').clientWidth, byHash=()=>cats.find(c=>'#'+c.id==location.hash);
+$('#jump').onclick=e=>{const a=e.target.closest('a');if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();go(cats.find(c=>link.get(c)==a),{push:true})};
+$('#more').onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();const s=cats.find(c=>'#'+c.id==$('#more').hash);go(s,{push:true,top:true}).then(()=>{if(now==s)s.querySelector('h2').focus({preventScroll:true})})};
+addEventListener('popstate',()=>{const s=byHash()||(!location.hash&&cats[0]);if(s&&s!=now)go(s)});
+$('.menu').append($('#links').cloneNode(true));$('.menu nav').removeAttribute('id');
+$('.menu').addEventListener('click',e=>{if(e.target.closest('a'))$('.menu').open=false});
+
+/* ---- viewer ---- */
+let set=[],at=0;
+const show=i=>{at=(i+set.length)%set.length;const im=set[at].querySelector('img');$('#pic').src=im.src;$('#pic').alt=im.alt;$('#cap').textContent=im.alt;$('#box').scrollTop=0;
+  $('#box').className=set[at].closest('.sites')?'tall':set[at].closest('.stickers')?'small':''};
+document.querySelectorAll('.stickers,.pile,.sites').forEach(g=>g.onclick=e=>{const b=e.target.closest('button');if(!b)return;set=[...g.querySelectorAll('button')];show(set.indexOf(b));$('#box').showModal();$('#shut').focus()});
+$('#prev').onclick=()=>show(at-1);$('#next').onclick=()=>show(at+1);$('#shut').onclick=()=>$('#box').close();
+$('#box').onclick=e=>{if(e.target==$('#box'))$('#box').close()};
+$('#box').onkeydown=e=>{if(e.key=='ArrowLeft')show(at-1);if(e.key=='ArrowRight')show(at+1)};
+
+/* ---- into a case study: the tile's colour fills the screen, and the next page starts on that colour ---- */
+$('.sites').addEventListener('click',e=>{const a=e.target.closest('a');if(!a||reduce||e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault();
+  const r=a.getBoundingClientRect(),w=document.createElement('div');w.className='wipe';w.style.setProperty('--c',a.style.getPropertyValue('--c'));document.body.append(w);
+  w.animate([{clipPath:`inset(${r.top}px ${document.documentElement.clientWidth-r.right}px ${innerHeight-r.bottom}px ${r.left}px)`,opacity:0},{opacity:1,offset:.25},{clipPath:'inset(0px)',opacity:1}],{duration:480,easing:'cubic-bezier(.7,0,.2,1)'});
+  setTimeout(()=>location.href=a.href,440)});
+addEventListener('pageshow',()=>document.querySelectorAll('.wipe').forEach(w=>w.remove()));
+
+/* ---- opening: pieces at different depths; scrolling moves the camera ----
+   x,y from centre in screen fractions, w in share of sqrt(screen area), d depth (headline = 1), r tilt */
+const PIECES=[ // desktop [x,y,w]      phone [x,y,w]
+  ['04/logo-18.jpg',        [-.41,-.32,.150],[-.26,-.30,.30],.72,-8],
+  ['04/flyer-16.jpg',       [ .41,-.33,.170],[ .25,-.24,.34],.62, 7],
+  ['04/Bcard-9.jpg',        [-.09,-.37,.180],[ .08,-.40,.34],1.25,-4],
+  ['04/flyer-15.jpg',       [ .17,-.35,.130],[-.36,-.13,.17],1.12, 5],
+  ['04/brandings-16.jpg',   [ .12, .40,.200],[ .30, .22,.28],.80,-6],
+  ['04/logo-16.jpg',        [-.25,-.39,.110],[ .02,-.17,.17],1.3, 9],
+  ['04/merchandise-36.jpg', [ .455,.27,.135],[-.34, .19,.16],.68, 9]];
+const trip=$('#trip'),open_=$('#open'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const pcs=PIECES.map(([u,a,b,d,r])=>{const i=new Image;i.style.opacity=0;i.onload=()=>i.style.opacity=1;i.src=UP+u;i.alt='';i.className='piece'+(b[1]>.1?' low':'');i.style.zIndex=d<1?3:1;open_.append(i);return{i,a,b,d,r}});
+$('#l1').style.zIndex=$('#l2').style.zIndex=2;
+const shots=[...document.querySelectorAll('.shot')].map(el=>{const [x,y,w]=el.dataset.l.split(',').map(Number);return{el,x,y,w,a:+el.dataset.a}});
+const words=shots.map(s=>s.el.querySelector('.say').textContent);
+if(!still)trip.classList.add('live');
+let vw,vh,ph,L,mx=0,my=0,tx=0,ty=0,cur=-1,want=0;
+function size(){vw=document.documentElement.clientWidth;vh=open_.clientHeight;ph=vw/vh<.8;L=ph?vw*.56:Math.min(vw*.3,vh*.5);
+  const u=Math.sqrt(vw*vh);tab=ph&&vw>700;pcs.forEach(p=>{const q=ph?p.b:p.a;p.x=q[0]*vw;p.y=(q[1]+(tab&&q[1]>.1?.035:0))*vh;p.i.style.width=q[2]*u*(tab?.8:1)+'px'});
+  if(!still)shots.forEach((s,i)=>{s.W=i<3?L/s.w:ph?vw*1.25:Math.max(vw,$('.stage').clientHeight/s.a);s.el.style.width=s.W+'px'});want=read();draw()}
+const read=()=>still?0:clamp(-trip.getBoundingClientRect().top/(trip.offsetHeight-innerHeight));
+function draw(){
+  const k1=ph?(vh<740?.25:.3):.25;
+  const p=cur<0?(cur=want):cur, cam=1.34*Math.pow(seg(p,0,.27),.85), fs=parseFloat(getComputedStyle($('#l1')).fontSize), mid=vh*(vh<740?.47:ph?.52:.51);
+  const place=(el,x,y,d,extra)=>{const z=d-cam;if(z<.045){el.style.visibility='hidden';return}const s=d/z;el.style.visibility='';el.style.transform=`translate(${x*s+tx*22/d}px,${y*s+ty*16/d}px) ${extra||''} scale(${s})`};
+  $('#l1').style.top=mid-fs*.5+'px';$('#l2').style.top=mid-fs*.5+'px';
+  place($('#l1'),0,-fs*.44,1);place($('#l2'),0,fs*.44,1);
+  pcs.forEach(q=>place(q.i,q.x,q.y,q.d,`translate(-50%,-50%) rotate(${q.r}deg)`));
+  if(still)return;
+  const f=$('#foot'),fo=1-seg(p,.03,.09);f.style.opacity=fo;f.style.visibility=fo?'':'hidden';
+  /* the logo's fixed spot on screen: everything lines up on it */
+  const cx=vw*.5, cy=vh*(ph?.42:.47);
+  const pin=(s,k)=>`translate(${cx-s.x*s.W*k}px,${cy-s.y*s.W*s.a*k}px) scale(${k})`;
+  { const t=io(seg(p,.02,.27)),s=shots[0],k=mix(k1,1,t); // hoodie waits in the opening, then becomes shot one
+    const x0=vw*(ph?.44:.72),H=s.W*s.a,y0=ph?Math.min(vh*.7,f.offsetTop-20-H*.605*k1):vh*.8;
+    s.el.style.visibility='visible';s.el.style.zIndex=1;
+    s.el.style.transform=`translate(${mix(x0,cx,t)-s.x*s.W*k}px,${mix(y0,cy,t)-s.y*H*k}px) scale(${k}) rotate(${mix(5,0,t)}deg)`;
+    s.el.style.outline=`${6/k}px solid #fff`;s.el.style.outlineOffset='0px';s.el.style.overflow='visible'; }
+  const iris=(s,t,k)=>{s.el.style.visibility=t>0?'visible':'hidden';s.el.style.zIndex=2;s.el.style.clipPath=t<1?`circle(${t*Math.hypot(vw,vh)/k}px at ${s.x*100}% ${s.y*100}%)`:'none'};
+  shots[1].el.style.transform=pin(shots[1],1);iris(shots[1],io(seg(p,.35,.46)),1);
+  shots[2].el.style.transform=pin(shots[2],1);iris(shots[2],io(seg(p,.52,.63)),1);
+  { const s=shots[3],k0=L/(s.w*s.W),t=io(seg(p,.76,.95)),k=Math.exp(mix(Math.log(k0),0,t)),H=s.W*s.a,sh=$('.stage').clientHeight;
+    /* pull back around the logo, then settle so the whole truck is framed */
+    const q=(k0-k)/(k0-1||1), ex=(vw-s.W)/2, ey=(sh-H)/2;
+    const gx=mix(cx,ex+s.x*s.W,q), gy=mix(cy,ey+s.y*H,q);
+    const fit=(v,room)=>room<0?clamp(v,room,0):v, X=fit(gx-s.x*s.W*k,vw-s.W*k), Y=fit(gy-s.y*H*k,sh-H*k);
+    s.el.style.transform=`translate(${X}px,${Y}px) scale(${k})`;iris(s,io(seg(p,.69,.78)),k);
+    if(p>.78)for(const o of shots.slice(0,3))o.el.style.visibility='hidden'; }
+  const n=p<.25?-1:p<.4?0:p<.57?1:p<.73?2:3;
+  $('#who').style.visibility=n<0?'hidden':'visible';if(n>=0&&$('#say').textContent!=words[n])$('#say').textContent=words[n];
+}
+/* settle loop: runs only while the visitor's last scroll or mouse move is still easing out */
+let raf=0;const tick=()=>{cur+=(want-cur)*.16;tx+=(mx-tx)*.1;ty+=(my-ty)*.1;const rest=Math.abs(want-cur)<.0002&&Math.abs(mx-tx)+Math.abs(my-ty)<.004;if(rest)cur=want;draw();raf=rest?0:requestAnimationFrame(tick)};
+const wake=()=>{raf=raf||requestAnimationFrame(tick)};
+if(!still){addEventListener('scroll',()=>{const w=read();if(w!==want){want=w;wake()}},{passive:true});
+  addEventListener('pointermove',e=>{if(e.pointerType=='mouse'&&want<.27){mx=.5-e.clientX/vw;my=.5-e.clientY/vh;wake()}},{passive:true})}
+addEventListener('resize',size);document.fonts.ready.then(size);size();
+go(byHash()||cats[0],{instant:true,top:!!byHash()});
+console.assert(LO.every(n=>LOGOS[n])&&LO.length==Object.keys(LOGOS).length&&SO.every(n=>SITES[n])&&SO.length==Object.keys(SITES).length,'every logo and site needs a name and a place in the order');
+</script>
+</body>
+</html>

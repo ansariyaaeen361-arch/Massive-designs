@@ -32,8 +32,8 @@ export default function Testimonials() {
               What Our <span className="text-primary">Clients Say</span>
             </h2>
             <p className="mt-5 max-w-md text-sm leading-relaxed text-white/50">
-              Our clients have their way to tell everything about our approach. Their words speak of our commitment
-              to excellence and how we make their visions come true.
+              Our clients tell the story better than we can. Read what they say about our approach, our commitment
+              to excellence and the work we did for them.
             </p>
 
             <a
@@ -102,6 +102,39 @@ export default function Testimonials() {
               </a>
             </div>
           </Reveal>
+        </div>
+
+        <div className="quotes">
+          <figure className="rounded-3xl border border-white/10 bg-white/5 p-8">
+            <blockquote>
+              “Massive Designs does excellent and beautiful work. The Designs are pristine, crisp and flawless. I
+              have used this business on several occasions. You will not be disappointed.”
+            </blockquote>
+            <figcaption>
+              <strong>Kyzia Walcott</strong> on Trustpilot
+            </figcaption>
+          </figure>
+          <figure className="rounded-3xl border border-white/10 bg-white/5 p-8">
+            <blockquote>
+              “Great Work,Great Quality,Fast Turnaround,Fair Pricing and a Great owner. Great company to do business
+              with simple!!”
+            </blockquote>
+            <figcaption>
+              <strong>Jay Higher</strong> on Trustpilot
+            </figcaption>
+          </figure>
+          <figure className="rounded-3xl border border-white/10 bg-white/5 p-8">
+            <blockquote>“Great fast excellent work, great communication easy to work with highly recommend”</blockquote>
+            <figcaption>
+              <strong>Jason Cummings</strong> on Trustpilot
+            </figcaption>
+          </figure>
+          <figure className="rounded-3xl border border-white/10 bg-white/5 p-8">
+            <blockquote>“Pleasant and professional thanks.”</blockquote>
+            <figcaption>
+              <strong>Karen</strong> on Trustpilot
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>

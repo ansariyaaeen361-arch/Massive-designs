@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Mental Forge Website - Massive Designs</title>
+<link rel="canonical" href="https://massive-designs.com/projects/mental-forge.html">
+<meta name="description" content="How Massive Designs built the Mental Forge website: AI workshops and automation in North Texas, explained by office task, with one clear first step.">
+<link rel="icon" href="https://massive-designs.com/img/logo/logo.png">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="case.css">
+<style>
+/* the client's own colours: deep purple and gold */
+:root{--c:#43127a;--gold:#ffd877;--night:#0d0420;--page:#eef3fb;--t:var(--gold)}
+/* the photo is placed by its lit screen: --x,--y = where the middle of the screen sits, --w = photo width */
+.guy{--w:max(105vw,min(170vw,270svh));--x:72vw;--y:59svh;width:var(--w);height:calc(var(--w)*.75);left:calc(var(--x) - var(--w)*.718);top:calc(var(--y) - var(--w)*.2955)}
+.shade{position:absolute;inset:0 0 -1px;background:linear-gradient(24deg,#0d0420 2%,#0d0420cc 17%,#0d042000 33%),linear-gradient(#2a0a55d9,#2a0a5500 38%)}
+.intro .btn{background:var(--gold);color:var(--ink)}.intro .btn:hover{background:#fff}
+.name{font-size:min(15.6vw,36vh);top:calc(var(--bar) + 3vh)}
+.name span{display:inline}
+
+.extra{background:var(--c);color:#fff}.extra h2{color:var(--gold)}
+.seats{display:grid;grid-template-columns:repeat(10,1fr);gap:clamp(10px,2vw,32px) clamp(6px,1.6vw,26px);margin-top:clamp(36px,5vw,72px)}
+.seats svg{width:100%;fill:var(--gold);transition:fill .3s}.seats .off{fill:#6c37ad}
+.pocket{background:var(--gold);color:var(--ink)}
+@media(max-width:700px),(max-aspect-ratio:4/5){
+  .guy{--w:min(420vw,190svh);--x:50vw;--y:49svh}
+  .name{font-size:min(25vw,16.5vh)}.name span{display:block}
+  .seats{grid-template-columns:repeat(5,1fr)}
+}
+.gold{background:var(--gold);color:var(--ink)}.own h2{color:var(--gold)}
+.tint img{filter:url(#ink)}
+</style>
+</head>
+<body style="--site:'mentalforge.ai'">
+<a class="skip" href="#job">Skip to the story</a>
+<header class="bar">
+  <a href="https://massive-designs.com/"><img src="https://massive-designs.com/img/logo/logo.png" alt="Massive Designs home"></a>
+  <nav aria-label="Main" id="links">
+    <a href="https://massive-designs.com/">Home</a><a href="https://massive-designs.com/about/">About</a><a href="https://massive-designs.com/services/">Services</a><a href="./#websites" aria-current="true">Projects</a><a href="https://massive-designs.com/packages/">Packages</a><a href="https://massive-designs.com/contact/">Contact</a><a href="https://news.massive-designs.com/">Blogs</a><a href="https://massive-designs.com/areas-we-serve/">Areas We Serve</a><a href="https://massive-designs.com/website-audit/">Website Audit</a>
+  </nav>
+  <a class="go" href="https://massive-designs.com/contact/">Get a free design</a>
+  <details class="menu"><summary>Menu</summary></details>
+</header>
+
+<main>
+<div class="story" id="story"><div class="stage">
+  <div class="first" id="first">
+    <div class="scene" id="scene">
+      <svg class="guy" viewBox="0 0 1600 1200" role="img" aria-label="People at a Mental Forge workshop, facing two big screens that show the Mental Forge website">
+        <defs>
+          <filter id="ink" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="gamma" exponent=".62"/><feFuncG type="gamma" exponent=".62"/><feFuncB type="gamma" exponent=".62"/></feComponentTransfer><feComponentTransfer><feFuncR type="table" tableValues=".04 .17 .46 .8 1"/><feFuncG type="table" tableValues=".01 .04 .2 .55 .88"/><feFuncB type="table" tableValues=".11 .36 .8 .66 .5"/></feComponentTransfer></filter>
+          <filter id="soft" x="-40%" y="-60%" width="180%" height="220%"><feGaussianBlur stdDeviation="26"/></filter>
+          <clipPath id="cl"><use href="#left"/></clipPath><clipPath id="cr"><use href="#hole"/></clipPath>
+        </defs>
+        <image href="img/mental-forge/workshop.webp" width="1600" height="1200" filter="url(#ink)"/>
+        <rect id="dark" width="1600" height="1200" fill="#0d0420" opacity="0"/>
+        <g id="glow" filter="url(#soft)" fill="#c79bff" opacity=".45"><polygon points="648,432 848,419 848,560 648,556"/><polygon points="998,400 1300,381 1300,563 998,559"/></g>
+        <polygon id="left" points="648,432 848,419 848,560 648,556" fill="#43127a"/>
+        <polygon id="hole" data-fit="1.03" data-fill="1149,474,290,150" points="998,400 1300,381 1300,563 998,559" fill="#43127a"/>
+        <g clip-path="url(#cl)"><image href="img/mental-forge/desk-top.jpg" x="640" y="417" width="232" height="145"/></g>
+        <g clip-path="url(#cr)"><image href="img/mental-forge/desk-top.jpg" x="988" y="378" width="322" height="201"/></g>
+      </svg>
+      <div class="shade"></div>
+      <h1 class="name" aria-label="Mental Forge"><span aria-hidden="true">Mental </span><span aria-hidden="true">Forge</span></h1>
+    </div>
+    <div class="intro" id="intro">
+      <p>AI workshops and automation for businesses in North Texas.</p>
+      <div class="acts"><a class="btn" href="https://mentalforge.ai/" target="_blank" rel="nofollow noopener">Visit the site</a><a class="btn" href="./#websites">All websites</a></div>
+    </div>
+  </div>
+  <!-- data-d / data-m: where the camera looks on desktop / phone: from x,y,zoom to x,y,zoom (fractions of the picture) -->
+  <section class="view" data-d=".5,.4,1 .45,.72,1.1" data-m=".5,.2,1 .5,0,1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/mental-forge/phone-top.jpg"><img src="img/mental-forge/desk-top.jpg" alt="Mental Forge home page: a white headline on purple and a gold button that says Join our next workshop"></picture>
+    <div class="cap"><div class="say">First button: take a seat.</div><p>“Join our next workshop” is on the first screen, in gold on purple.</p></div></section>
+  <section class="view" data-d=".5,.4,1 .5,.34,1.25" data-m=".5,.3,1 .5,1,1"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/mental-forge/phone-next.jpg"><img src="img/mental-forge/desk-next.jpg" alt="Workshop page strip with Every 3rd Friday, a countdown and the address in North Richland Hills"></picture>
+    <div class="cap"><div class="say">When. Where. How long left.</div><p>The day, the address and a countdown, together in one purple strip.</p></div></section>
+  <section class="view" data-d=".5,.4,1 .5,.5,1.15" data-m=".5,.2,1 .5,.6,1.08"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/mental-forge/phone-six.jpg"><img src="img/mental-forge/desk-six.jpg" alt="Six cards: emails, content, proposals, customer service, meetings and market research"></picture>
+    <div class="cap"><div class="say">Starts with your to-do list.</div><p>Emails, content, proposals. Six cards about the work, not the software.</p></div></section>
+</div></div>
+
+<section class="work tell paper" id="job"><div class="txt"><h2>Curious, busy, a bit nervous.</h2><p>Mental Forge teaches business owners in North Texas to use AI, then helps build it into their daily work.</p><p>Plenty of the people who’d get the most from it don’t think of themselves as technical. AI can sound like something for somebody else.</p></div>
+  <figure class="crop tint" style="--z:1.25;--x:.03;--y:.27;--d:.02;--ar:1.35"><img loading="lazy" src="img/mental-forge/workshop.webp" alt="A Mental Forge workshop, seen from the back of the room"></figure>
+  <dl class="facts"><div><dt>Client</dt><dd>Mental Forge</dd></div><div><dt>Workshops in</dt><dd>North Richland Hills, Texas</dd></div><div><dt>What we made</dt><dd>Website</dd></div></dl></section>
+
+<section class="work brief paper"><div class="txt"><h2>The brief.</h2><p>Mental Forge sells two things: AI workshops, and automation built into a business.</p><p>The site had to welcome owners who don’t think of themselves as technical, and give them one easy first step.</p></div>
+  <div><h3>What we did</h3><dl class="swaps"><div><dt>Planning</dt><dd>The workshop first, the bigger work after</dd></div><div><dt>Events</dt><dd>Day, address and countdown in one strip</dd></div><div><dt>Services</dt><dd>Six cards about everyday work, not software</dd></div><div><dt>Photos</dt><dd>People around a table, not robots</dd></div><div><dt>Design</dt><dd>Purple, with gold marking the way in</dd></div><div><dt>Phones</dt><dd>The workshop button stays on the first screen</dd></div></dl></div></section>
+
+<section class="work tell gold flip"><div class="txt"><h2>Two offers, one visitor.</h2><p>The company sells workshops, and it also builds automation. One is a seat in a room. The other is a decision about how your whole business runs.</p><p>Push both equally hard and it’s easy to choose neither. Something had to go first.</p></div>
+  <figure class="crop" style="--z:1.2;--x:0.08;--y:0.12;--d:0.01;--ar:1.7"><img loading="lazy" src="img/mental-forge/desk-next.jpg" alt="A purple strip with the next workshop, a countdown and the address"></figure></section>
+
+<section class="work tell own"><div class="txt"><h2>Start with a seat.</h2><p>A workshop is the easy yes. You sit in a room, with other people who have the same questions, and somebody shows you.</p><p>So the first button on the site is an invitation: “Join our next workshop”. The bigger work comes after you know them.</p></div>
+  <figure class="crop shape" style="--z:1.05;--x:0.01;--y:0.1;--d:0.01"><img loading="lazy" src="img/mental-forge/desk-top.jpg" alt="The first screen, on the big screen in the workshop room"></figure></section>
+
+<section class="work turns paper"><h2>Making it feel easy.</h2>
+  <div class="turn"><figure class="crop" style="--z:2.6;--x:0.04;--y:0.52;--d:0.01"><img loading="lazy" src="img/mental-forge/desk-top.jpg" alt="The gold button that says Join our next workshop"></figure><div class="note"><h3>Gold marks the way in.</h3><p>Everything around it is purple, so the gold button stands out. It’s the one that gets you a seat.</p></div></div>
+  <div class="turn"><figure class="crop" style="--z:1.45;--x:0.31;--y:0.08;--d:0.02"><img loading="lazy" src="img/mental-forge/desk-top.jpg" alt="People around a table on a purple background"></figure><div class="note"><h3>People, not robots.</h3><p>The first picture you see is six people around a table, working something out together.</p></div></div>
+  <div class="turn"><figure class="crop" style="--z:1.18;--x:0.07;--y:0.1;--d:0.02"><img loading="lazy" src="img/mental-forge/desk-six.jpg" alt="Cards about faster emails, on-brand content and better proposals"></figure><div class="note"><h3>Your work, not our software.</h3><p>Six cards about emails, proposals and meetings. You see your own to-do list before you see the name of a single AI tool.</p></div></div></section>
+
+<section class="work extra"><h2>Thirty seats. No more.</h2><p>The site gives the limit in plain words, so people know they won’t be lost in a crowd. This is what thirty looks like.</p>
+  <div class="seats" id="seats" role="img" aria-label="Thirty chairs in rows"></div></section>
+
+<section class="work pocket"><div><h2>One seat at a time.</h2><p>You can find out what it’s about, when it is and where to go, and leave with one small thing to do.</p><p>On a phone, the countdown, the day and the address stack into one tall purple panel.</p><a class="btn" href="https://mentalforge.ai/" target="_blank" rel="nofollow noopener">Visit the site</a></div>
+  <div class="phones"><img loading="lazy" src="img/mental-forge/phone-top.jpg" alt="Home page on a phone"><img loading="lazy" src="img/mental-forge/phone-next.jpg" alt="Next workshop panel on a phone"><img loading="lazy" src="img/mental-forge/phone-six.jpg" alt="Workshop topics on a phone"></div></section>
+
+<a class="more" href="./#websites"><span>Back to</span> All websites</a>
+<section class="work lime end"><h2>Your first design is on us.</h2>
+  <div class="acts"><a class="btn" href="https://massive-designs.com/contact/">Get my free design</a><a class="btn alt" href="tel:+17869364483">+1 786 936 4483</a></div>
+  <small>New clients only. One complimentary design concept.</small></section>
+</main>
+<footer style="background:var(--ink)">
+  <div>Texas, United States<br><a href="tel:+17869364483">+1 786 936 4483</a></div>
+  <nav aria-label="Footer"><a href="https://massive-designs.com/privacy-policy/">Privacy Policy</a><a href="https://massive-designs.com/terms-conditions/">Terms and Conditions</a></nav>
+  <div>© 2020-2026 Massive Designs. All rights reserved.</div>
+</footer>
+
+<script>
+/* the room goes dark and the two screens stay lit */
+window.scene=q=>{document.querySelector('#dark').setAttribute('opacity',q*.88);document.querySelector('#glow').setAttribute('opacity',.45+q*.5)};
+/* the chairs fill up as you scroll past them */
+{const box=document.querySelector('#seats');box.innerHTML='<svg viewBox="0 0 100 124" aria-hidden="true"><path d="M13 9Q50-2 87 9L91 58Q50 67 9 58ZM15 71H85L89 82H11ZM12 62 5 122H12L20 62ZM88 62 95 122H88L80 62ZM24 84 32 114H38L31 84ZM76 84 68 114H62L69 84Z"/></svg>'.repeat(30);
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const fill=()=>{const r=box.getBoundingClientRect(),n=30*(innerHeight*.85-r.top)/r.height;[...box.children].forEach((c,i)=>c.classList.toggle('off',i>=n))};addEventListener('scroll',fill,{passive:true});fill()}}
+</script>
+<script src="case.js"></script>
+</body>
+</html>
