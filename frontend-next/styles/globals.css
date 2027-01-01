@@ -631,47 +631,33 @@ html.has-custom-cursor :is(input:not([type="checkbox"]):not([type="radio"]):not(
   cursor: text !important;
 }
 
-.fx-ring,
-.fx-dot {
+.fx-cursor {
   position: fixed;
   top: 0;
   left: 0;
   z-index: 400;
   pointer-events: none;
-  border-radius: 9999px;
   display: none;
+  transition: opacity 0.25s ease;
 }
 
-html.has-custom-cursor .fx-ring,
-html.has-custom-cursor .fx-dot {
+html.has-custom-cursor .fx-cursor {
   display: block;
 }
 
-.fx-ring {
-  width: 30px;
-  height: 30px;
-  border: 1.5px solid var(--color-primary);
-  transition: opacity 0.25s ease;
+.fx-cursor-fill {
+  fill: var(--color-primary);
 }
 
-.fx-dot {
-  width: 5px;
-  height: 5px;
-  background: var(--color-primary);
-  transition: opacity 0.25s ease;
+.fx-cursor.is-hover .fx-cursor-fill {
+  fill: color-mix(in oklab, var(--color-primary) 70%, white);
 }
 
-.fx-ring.is-hover {
-  background-color: color-mix(in oklab, var(--color-primary) 20%, transparent);
-  border-color: var(--color-primary);
+.fx-cursor.is-down .fx-cursor-fill {
+  fill: color-mix(in oklab, var(--color-primary) 60%, black);
 }
 
-.fx-ring.is-down {
-  background-color: color-mix(in oklab, var(--color-primary) 35%, transparent);
-}
-
-.fx-ring.is-text,
-.fx-dot.is-text {
+.fx-cursor.is-text {
   opacity: 0;
 }
 

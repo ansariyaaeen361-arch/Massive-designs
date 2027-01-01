@@ -6,18 +6,16 @@ const TEXT_FIELD = 'input:not([type="checkbox"]):not([type="radio"]):not([type="
 const GLOW = '[class*="bg-white/5"], .glass-tile';
 
 export default function PointerFX() {
-  const dotRef = useRef(null);
-  const ringRef = useRef(null);
+  const cursorRef = useRef(null);
 
   useEffect(() => {
     if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return undefined;
 
-    const dot = dotRef.current;
-    const ring = ringRef.current;
+    const cursor = cursorRef.current;
     const html = document.documentElement;
     html.classList.add('has-custom-cursor');
 
-    gsap.set([dot, ring], { xPercent: -50, yPercent: -50, x: -200, y: -200 });
+    gsap.set(cursor, { x: -200, y: -200 });
 
     let glowEl = null;
     let glowRect = null;
@@ -36,13 +34,10 @@ export default function PointerFX() {
       const refresh = dirty;
       dirty = false;
 
-      gsap.set(dot, { x: e.clientX, y: e.clientY });
-      gsap.set(ring, { x: e.clientX, y: e.clientY });
+      gsap.set(cursor, { x: e.clientX, y: e.clientY });
 
-      ring.classList.toggle('is-hover', !!target?.closest(INTERACTIVE));
-      const isText = !!target?.closest(TEXT_FIELD);
-      ring.classList.toggle('is-text', isText);
-      dot.classList.toggle('is-text', isText);
+      cursor.classList.toggle('is-hover', !!target?.closest(INTERACTIVE));
+      cursor.classList.toggle('is-text', !!target?.closest(TEXT_FIELD));
 
       const glowCard = target?.closest(GLOW);
       if (glowCard) {
@@ -56,16 +51,14 @@ export default function PointerFX() {
     };
 
     const onMove = (e) => {
-      ring.style.opacity = '';
-      dot.style.opacity = '';
+      cursor.style.opacity = '';
       last = e;
       if (!frame) frame = requestAnimationFrame(process);
     };
-    const onDown = () => ring.classList.add('is-down');
-    const onUp = () => ring.classList.remove('is-down');
+    const onDown = () => cursor.classList.add('is-down');
+    const onUp = () => cursor.classList.remove('is-down');
     const onLeave = () => {
-      ring.style.opacity = '0';
-      dot.style.opacity = '0';
+      cursor.style.opacity = '0';
     };
 
     window.addEventListener('mousemove', onMove, { passive: true });
@@ -88,9 +81,16 @@ export default function PointerFX() {
   }, []);
 
   return (
-    <>
-      <div ref={ringRef} aria-hidden="true" className="fx-ring" />
-      <div ref={dotRef} aria-hidden="true" className="fx-dot" />
-    </>
+    <div ref={cursorRef} aria-hidden="true" className="fx-cursor">
+      <svg viewBox="0 0 24 24" width="22" height="22">
+        <path
+          d="M4 2.5 L4 18.2 L8.1 14.6 L11 21.3 L13.9 20 L11 13.3 L17 13.3 Z"
+          className="fx-cursor-fill"
+          stroke="rgba(0,0,0,0.45)"
+          strokeWidth="1.2"
+          strokeLinejoin="round"
+        />
+      </svg>
+    </div>
   );
 }
